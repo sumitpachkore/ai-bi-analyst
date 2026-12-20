@@ -32,6 +32,8 @@ DIMENSIONS = [
     (r"(by|per|on) (day of week|weekday)|weekdays", "CASE CAST(strftime('%w', o.order_date) AS INTEGER) WHEN 0 THEN '7 Sun' WHEN 1 THEN '1 Mon' WHEN 2 THEN '2 Tue' WHEN 3 THEN '3 Wed' WHEN 4 THEN '4 Thu' WHEN 5 THEN '5 Fri' ELSE '6 Sat' END", "weekday", False),
 ]
 
+DIM_WORDS = {"region": "city", "segment": "customer type", "weekday": "day of week"}
+
 MONTHS = {m: i for i, m in enumerate(["january", "february", "march", "april", "may", "june", "july", "august", "september", "october", "november", "december"], 1)}
 
 EXAMPLES = [
@@ -69,11 +71,11 @@ def to_sql(question: str) -> tuple[str, str]:
     for region in REGIONS:
         if re.search(rf"\b{region.lower()}\b", q):
             where.append(f"o.region = '{region}'")
-            explain.append(f"region is {region}")
+            explain.append(f"in {region}")
     for cat in CATALOG:
         if re.search(rf"\b{cat.lower()}\b", q):
             where.append(f"o.category = '{cat}'")
-            explain.append(f"category is {cat}")
+            explain.append(f"{cat} only")
     for seg in SEGMENTS:
         if re.search(rf"\b{seg.lower()}\b", q) and not (dim and dim[2] == "segment"):
             where.append(f"c.segment = '{seg}'")
@@ -82,11 +84,11 @@ def to_sql(question: str) -> tuple[str, str]:
     years = re.findall(r"\b(2024|2025)\b", q)
     if len(years) == 1:
         where.append(f"strftime('%Y', o.order_date) = '{years[0]}'")
-        explain.append(f"year {years[0]}")
+        explain.append(f"in {years[0]}")
     for name, num in MONTHS.items():
         if re.search(rf"\b(in|during) {name}\b", q):
             where.append(f"CAST(strftime('%m', o.order_date) AS INTEGER) = {num}")
-            explain.append(name.title())
+            explain.append(f"in {name.title()}")
 
     top = re.search(r"\b(top|bottom|lowest|worst|least)\s+(\d{1,2})\b", q)
     limit = int(top.group(2)) if top else None
@@ -100,7 +102,7 @@ def to_sql(question: str) -> tuple[str, str]:
         group = f" GROUP BY {d_alias}"
         is_time = d_alias in ("month", "quarter", "year", "weekday")
         order = f" ORDER BY {d_alias}" if is_time and not ranked else f" ORDER BY {m_alias} {'ASC' if ascending else 'DESC'}"
-        explain.insert(0, f"{m_label} by {d_alias}")
+        explain.insert(0, f"{m_label} by {DIM_WORDS.get(d_alias, d_alias)}")
     else:
         select = f"SELECT {m_expr} AS {m_alias}"
         group = order = ""
@@ -114,4 +116,5 @@ def to_sql(question: str) -> tuple[str, str]:
     sql += group + order
     if limit:
         sql += f" LIMIT {limit}"
-    return sql, "Rule-based: " + ", ".join(explain) + "."
+    text = ", ".join(explain)
+    return sql, "Showing " + text + "."

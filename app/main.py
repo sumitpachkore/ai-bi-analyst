@@ -14,7 +14,7 @@ from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel, Field
 
 from app import llm
-from app.db import DB_PATH, SCHEMA, build
+from app.db import CATALOG, DB_PATH, REGIONS, build
 from app.pipeline import AskError, ask, run_sql
 from app.rules import EXAMPLES
 
@@ -58,9 +58,17 @@ def status() -> dict:
     return {"ai": llm.provider() is not None, "provider": llm.provider()}
 
 
-@app.get("/api/schema")
-def schema() -> dict:
-    return {"tables": SCHEMA, "examples": EXAMPLES}
+@app.get("/api/guide")
+def guide() -> dict:
+    """What a business user can ask about, in plain words. Table and column names stay on the server."""
+    return {
+        "period": "January 2024 to December 2025",
+        "measures": ["Revenue", "Orders", "Units sold", "Returns and return rate", "Average order value", "Customers"],
+        "breakdowns": ["City", "Category", "Product", "Customer type (Retail or Business)", "Month, quarter or year"],
+        "cities": REGIONS,
+        "categories": list(CATALOG),
+        "examples": EXAMPLES,
+    }
 
 
 @app.post("/api/ask")

@@ -7,7 +7,7 @@ import time
 from dataclasses import asdict, dataclass, field
 
 from app import llm, rules
-from app.analyze import choose_chart, insights
+from app.analyze import choose_chart, insights, label_for
 from app.db import run_query
 from app.sql_guard import UnsafeSQL, validate
 
@@ -33,7 +33,9 @@ class Answer:
     elapsed_ms: int = 0
 
     def to_dict(self) -> dict:
-        return asdict(self)
+        d = asdict(self)
+        d["labels"] = [label_for(c) for c in self.columns]
+        return d
 
 
 def _execute(sql: str) -> tuple[str, list[str], list[list]]:

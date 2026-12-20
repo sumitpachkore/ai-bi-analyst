@@ -10,15 +10,15 @@
     <header class="top">
       <div>
         <h1>BI Analyst</h1>
-        <p class="sub">Ask a question about the sales data in plain English. You get the SQL, a chart and the key numbers.</p>
+        <p class="sub">Ask a question about your sales in plain English. You get the answer, a chart and the key numbers.</p>
       </div>
       <span id="status" class="badge">Checking…</span>
     </header>
 
     <main class="layout">
-      <aside class="schema" aria-label="Data available">
-        <h2>Data</h2>
-        <div id="schema"></div>
+      <aside class="guide" aria-label="What you can ask about">
+        <h2>What you can ask about</h2>
+        <div id="guide"></div>
       </aside>
 
       <section class="work">
@@ -30,7 +30,7 @@
           </div>
           <div class="row small">
             <div id="examples" class="chips" aria-label="Example questions"></div>
-            <label class="toggle"><input type="checkbox" id="rulesOnly" /> Rules only (no AI)</label>
+            <label class="toggle" id="rulesToggle" hidden><input type="checkbox" id="rulesOnly" /> Answer without AI</label>
           </div>
         </form>
 
@@ -48,13 +48,13 @@
           <div id="notes" class="muted"></div>
           <figure id="chart" class="chart" aria-label="Chart of the result"></figure>
 
-          <details class="sql" open>
-            <summary>SQL <span class="muted">(validated as a single read-only SELECT; you can edit and re-run it)</span></summary>
-            <textarea id="sql" spellcheck="false" rows="5" aria-label="SQL query"></textarea>
-            <button type="button" id="runSql">Run edited SQL</button>
-          </details>
-
           <div class="table-wrap"><table id="table"></table></div>
+
+          <details class="sql">
+            <summary>How this was calculated <span class="muted">(for analysts: the database query, checked as read-only before it ran)</span></summary>
+            <textarea id="sql" spellcheck="false" rows="5" aria-label="SQL query"></textarea>
+            <button type="button" id="runSql">Run edited query</button>
+          </details>
         </article>
       </section>
     </main>

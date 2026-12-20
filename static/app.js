@@ -27,27 +27,28 @@ function short(v, col) {
   return (/revenue|value|price|sales/.test(col) ? "₹" : "") + s;
 }
 
-// ---- status, schema, examples ----
+// ---- status, guide, examples ----
 fetch("/api/status").then((r) => r.json()).then((s) => {
   const b = $("status");
-  b.textContent = s.ai ? `AI on · ${s.provider}` : "AI off · rule-based engine";
+  b.textContent = s.ai ? "AI on" : "AI off · standard questions only";
+  b.title = s.ai ? "Questions are understood by a language model." : "No AI key is set, so only the standard question types are understood.";
   b.classList.toggle("ai", s.ai);
-  if (!s.ai) { $("rulesOnly").checked = true; $("rulesOnly").disabled = true; }
+  $("rulesToggle").hidden = !s.ai;
 });
 
-fetch("/api/schema").then((r) => r.json()).then((d) => {
-  const box = $("schema");
-  for (const [name, t] of Object.entries(d.tables)) {
-    box.append(el("p", { class: "tname mono" }, name), el("p", { class: "tdesc" }, t.description));
-    const tb = el("table");
-    for (const [c, desc] of Object.entries(t.columns)) {
-      const tr = el("tr");
-      tr.append(el("td", {}, c), el("td", {}, desc.split(",")[0]));
-      tr.title = desc;
-      tb.append(tr);
-    }
-    box.append(tb);
-  }
+fetch("/api/guide").then((r) => r.json()).then((d) => {
+  const box = $("guide");
+  const group = (title, items, cls = "") => {
+    box.append(el("h3", {}, title));
+    const ul = el("ul", { class: cls });
+    items.forEach((i) => ul.append(el("li", {}, i)));
+    box.append(ul);
+  };
+  box.append(el("p", { class: "period" }, `Sales from ${d.period}.`));
+  group("Measure", d.measures);
+  group("Break down by", d.breakdowns);
+  group("Cities", d.cities, "inline");
+  group("Categories", d.categories, "inline");
   for (const q of d.examples) {
     const b = el("button", { type: "button" }, q);
     b.onclick = () => { $("q").value = q; submit(); };
@@ -84,7 +85,7 @@ $("runSql").onclick = () => call("/api/sql", { sql: $("sql").value });
 // ---- rendering ----
 function render(a) {
   $("result").hidden = false;
-  const eng = { ai: "AI · generated SQL", rules: "Rule-based · no AI", manual: "Your SQL" }[a.engine];
+  const eng = { ai: "Answered by AI", rules: "Standard answer", manual: "Your query" }[a.engine];
   $("engine").textContent = eng;
   $("engine").classList.toggle("ai", a.engine === "ai");
   $("meta").textContent = `${a.rows.length} row${a.rows.length === 1 ? "" : "s"} · ${a.elapsed_ms} ms`;
@@ -101,7 +102,7 @@ function render(a) {
 function renderTable(a) {
   const t = $("table");
   const head = el("tr");
-  a.columns.forEach((c) => head.append(el("th", { scope: "col" }, c)));
+  a.columns.forEach((c, i) => head.append(el("th", { scope: "col" }, (a.labels || a.columns)[i])));
   const thead = el("thead"); thead.append(head);
   const tbody = el("tbody");
   for (const row of a.rows) {
@@ -124,7 +125,8 @@ function renderChart(a) {
   box.replaceChildren();
   const c = a.chart;
   if (c.type === "stat") {
-    box.append(el("div", { class: "stat" }, fmt(a.rows[0][0], a.columns[0])), el("div", { class: "muted" }, a.columns[0].replaceAll("_", " ")));
+    box.hidden = false;
+    box.append(el("div", { class: "stat" }, fmt(a.rows[0][0], a.columns[0])), el("div", { class: "muted" }, a.labels[0]));
     return;
   }
   if (c.type !== "bar" && c.type !== "line") { box.hidden = true; return; }
@@ -135,7 +137,7 @@ function renderChart(a) {
   const max = Math.max(...pts.map((p) => p.y), 0) * 1.08 || 1;
   const min = Math.min(0, ...pts.map((p) => p.y));
   const yPos = (v) => T + (H - T - B) * (1 - (v - min) / (max - min));
-  const s = svg("svg", { viewBox: `0 0 ${W} ${H}`, role: "img", "aria-label": `${c.type} chart of ${c.y} by ${c.x}` });
+  const s = svg("svg", { viewBox: `0 0 ${W} ${H}`, role: "img", "aria-label": `${c.type} chart of ${a.labels[yi]} by ${a.labels[xi]}` });
 
   for (let i = 0; i <= 4; i++) {
     const v = min + ((max - min) * i) / 4, y = yPos(v);

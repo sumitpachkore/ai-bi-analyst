@@ -103,9 +103,12 @@ def test_ai_failure_falls_back_to_rules(monkeypatch):
 # ---- API ----
 def test_api():
     assert client.get("/api/status").status_code == 200
-    assert "orders" in client.get("/api/schema").json()["tables"]
+    g = client.get("/api/guide").json()
+    assert "Pune" in g["cities"] and g["examples"]
+    assert "customer_id" not in str(g) and "order_date" not in str(g)
     r = client.post("/api/ask", json={"question": "Return rate by category", "mode": "rules"})
     assert r.status_code == 200 and r.json()["chart"]["type"] == "bar"
+    assert r.json()["labels"] == ["Category", "Return rate (%)"]
     assert client.post("/api/sql", json={"sql": "DELETE FROM orders"}).status_code == 400
     assert client.post("/api/sql", json={"sql": "SELECT COUNT(*) AS n FROM orders"}).json()["rows"][0][0] > 0
     assert client.post("/api/ask", json={"question": "", "mode": "rules"}).status_code == 400

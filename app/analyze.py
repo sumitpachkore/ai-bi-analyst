@@ -8,6 +8,22 @@ _TIME_NAMES = {"month", "quarter", "year", "date", "day", "week", "weekday", "or
 _TIME_VALUE = re.compile(r"^\d{4}(-(\d{2}|Q[1-4]))?(-\d{2})?$")
 
 
+_LABELS = {
+    "revenue": "Revenue", "orders": "Orders", "units": "Units sold", "returns": "Returns",
+    "return_rate_pct": "Return rate (%)", "avg_order_value": "Average order value", "customers": "Customers",
+    "region": "City", "category": "Category", "product": "Product", "segment": "Customer type",
+    "month": "Month", "quarter": "Quarter", "year": "Year", "weekday": "Day of week",
+}
+
+
+def label_for(col: str) -> str:
+    """Plain-English name for a result column (model-written aliases get a readable fallback)."""
+    if col in _LABELS:
+        return _LABELS[col]
+    words = col.replace("_pct", " (%)").replace("_", " ").strip()
+    return words[:1].upper() + words[1:]
+
+
 def _is_num(v) -> bool:
     return isinstance(v, (int, float)) and not isinstance(v, bool)
 
@@ -46,7 +62,7 @@ def insights(columns: list[str], rows: list[list], chart: dict) -> list[str]:
     if t == "empty":
         return ["The query returned no rows."]
     if t == "stat":
-        return [f"{columns[0].replace('_', ' ').capitalize()}: {fmt(rows[0][0], columns[0])}."]
+        return [f"{label_for(columns[0])}: {fmt(rows[0][0], columns[0])}."]
     if t not in ("bar", "line"):
         return [f"{len(rows)} rows returned."]
 
@@ -55,7 +71,7 @@ def insights(columns: list[str], rows: list[list], chart: dict) -> list[str]:
     if not pts:
         return ["No numeric values to summarise."]
     y = chart["y"]
-    label = y.replace("_pct", "").replace("_", " ")
+    label = label_for(y).replace(" (%)", "").lower()
     total = sum(v for _, v in pts)
     hi = max(pts, key=lambda p: p[1])
     lo = min(pts, key=lambda p: p[1])
@@ -73,7 +89,7 @@ def insights(columns: list[str], rows: list[list], chart: dict) -> list[str]:
         if first[1]:
             change = (last[1] - first[1]) / abs(first[1]) * 100
             direction = "up" if change > 0 else "down"
-            out.append(f"{label.capitalize()} went {direction} {abs(change):.1f}% from {first[0]} ({fmt(first[1], y)}) to {last[0]} ({fmt(last[1], y)}).")
+            out.append(f"{label[:1].upper() + label[1:]} went {direction} {abs(change):.1f}% from {first[0]} ({fmt(first[1], y)}) to {last[0]} ({fmt(last[1], y)}).")
         out.append(f"Peak: {hi[0]} at {fmt(hi[1], y)}. Lowest: {lo[0]} at {fmt(lo[1], y)}.")
         # Compare the most recent 3 periods with the 3 before them, when there is enough data.
         if len(pts) >= 6:
