@@ -60,7 +60,7 @@ def ask(question: str, mode: str = "auto", summarise: bool = True) -> Answer:
                 sql, explanation = llm.question_to_sql(question, error)
             except Exception as e:
                 log.warning("model call failed: %s", e)
-                notes.append("The AI step failed, so the rule-based engine answered instead.")
+                notes.append(f"The AI step failed ({llm.describe_error(e)}), so the rule-based engine answered instead.")
                 use_ai = False
                 break
             if not sql:

@@ -73,6 +73,32 @@ def _call(system: str, user: str, json_mode: bool) -> str:
     raise RuntimeError("No model key configured.")
 
 
+def describe_error(e: Exception) -> str:
+    """A short, key-free reason for a failed model call, for the UI and the check command."""
+    if isinstance(e, httpx.HTTPStatusError):
+        code = e.response.status_code
+        try:
+            msg = e.response.json().get("error", {}).get("message", "")
+        except Exception:
+            msg = ""
+        hints = {
+            400: "the key or request was rejected",
+            401: "the key is not valid",
+            403: "the key is not allowed to use this API",
+            404: "the model name was not found; check LLM_MODEL",
+            429: "rate limit or free quota reached; wait a minute",
+        }
+        reason = hints.get(code, "the model service returned an error")
+        return f"HTTP {code}: {reason}" + (f" ({msg[:160]})" if msg else "")
+    if isinstance(e, httpx.TimeoutException):
+        return "the model took too long to answer"
+    if isinstance(e, httpx.TransportError):
+        return "could not reach the model service; check the internet connection"
+    if isinstance(e, (json.JSONDecodeError, KeyError, IndexError)):
+        return "the model's reply was not in the expected format"
+    return type(e).__name__
+
+
 def question_to_sql(question: str, previous_error: str | None = None) -> tuple[str, str]:
     user = f"Question: {question}"
     if previous_error:
@@ -84,3 +110,21 @@ def question_to_sql(question: str, previous_error: str | None = None) -> tuple[s
 def summarise(question: str, sql: str, columns: list[str], rows: list[list]) -> str:
     sample = json.dumps({"columns": columns, "rows": rows[:40]}, default=str)
     return _call(SUMMARY_SYSTEM, f"Question: {question}\nSQL: {sql}\nResult: {sample}", json_mode=False).strip()
+
+
+if __name__ == "__main__":
+    # python -m app.llm  -> checks that the key works with one small request. Never prints the key.
+    import sys
+
+    p = provider()
+    if p is None:
+        print("No key found. Put GEMINI_API_KEY=... in the .env file in the project folder, then run this again.")
+        sys.exit(1)
+    model = os.getenv("LLM_MODEL", "gemini-2.5-flash" if p == "gemini" else "gpt-4o-mini")
+    print(f"Provider: {p} · model: {model} · testing…")
+    try:
+        sql, why = question_to_sql("Total revenue by region")
+    except Exception as e:
+        print("FAILED:", describe_error(e))
+        sys.exit(1)
+    print("OK. The model wrote:", sql)

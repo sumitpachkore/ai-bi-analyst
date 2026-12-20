@@ -36,8 +36,16 @@ python -m venv .venv
 
 Open http://localhost:8010. API docs are at `/api/docs`.
 
-To use a model, copy `.env.example`, set `GEMINI_API_KEY` (or `OPENAI_API_KEY`) in your environment, and restart. Keys are read only
-on the server. Model calls are limited per address (`AI_REQUESTS_PER_MINUTE`, default 10); over the limit, the rule engine answers.
+To use Gemini: copy `.env.example` to `.env`, paste your key after `GEMINI_API_KEY=`, then check it and restart the server.
+`.env` is git-ignored, so the key never reaches GitHub. Keys are read only on the server.
+
+```powershell
+Copy-Item .env.example .env      # then open .env and paste the key
+.venv\Scripts\python -m app.llm   # one test request; prints OK or the reason it failed
+```
+
+Model calls are limited per address (`AI_REQUESTS_PER_MINUTE`, default 10); over the limit, the rule engine answers. If a model call
+fails, the page says why and the rule engine answers instead.
 
 ## Scheduled reports
 
