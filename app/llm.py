@@ -13,7 +13,7 @@ import httpx
 
 from app.db import schema_text
 
-TIMEOUT = 20.0
+TIMEOUT = 45.0
 
 
 def provider() -> str | None:
@@ -38,13 +38,14 @@ Rules:
 - If the question cannot be answered from this schema, return {{"sql": "", "explanation": "why not"}}."""
 
 SUMMARY_SYSTEM = """You are a business analyst. Given a question, the SQL that answered it and the result rows, write 2-3 plain sentences
-that answer the question. Use only numbers that appear in the rows. No preamble, no markdown."""
+that answer the question. Use only numbers that appear in the rows. Write money in Indian rupees with the ₹ sign, Indian digit
+grouping and no decimals (e.g. ₹4,07,932); round percentages to one decimal. No preamble, no markdown."""
 
 
 def _call(system: str, user: str, json_mode: bool) -> str:
     p = provider()
     if p == "gemini":
-        model = os.getenv("LLM_MODEL", "gemini-2.5-flash")
+        model = os.getenv("LLM_MODEL", "gemini-3.5-flash-lite")
         body = {
             "systemInstruction": {"parts": [{"text": system}]},
             "contents": [{"role": "user", "parts": [{"text": user}]}],
@@ -120,7 +121,7 @@ if __name__ == "__main__":
     if p is None:
         print("No key found. Put GEMINI_API_KEY=... in the .env file in the project folder, then run this again.")
         sys.exit(1)
-    model = os.getenv("LLM_MODEL", "gemini-2.5-flash" if p == "gemini" else "gpt-4o-mini")
+    model = os.getenv("LLM_MODEL", "gemini-3.5-flash-lite" if p == "gemini" else "gpt-4o-mini")
     print(f"Provider: {p} · model: {model} · testing…")
     try:
         sql, why = question_to_sql("Total revenue by region")

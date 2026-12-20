@@ -67,12 +67,26 @@ def test_chart_choice():
     assert choose_chart(["month", "revenue"], [["2024-01", 1], ["2024-02", 2], ["2024-03", 3]])["type"] == "line"
     assert choose_chart(["region", "revenue"], [["Pune", 3], ["Delhi", 1]])["type"] == "bar"
     assert choose_chart(["a", "b"], [])["type"] == "empty"
+    one = choose_chart(["product", "revenue_growth"], [["Smartwatch", 407932.0]])
+    assert one == {"type": "stat", "x": "product", "y": "revenue_growth"}
+    assert "100.0%" not in " ".join(insights(["product", "revenue_growth"], [["Smartwatch", 407932.0]], one))
 
 
 def test_insights_numbers():
     cols, rows = ["region", "revenue"], [["Pune", 300.0], ["Delhi", 100.0]]
     text = " ".join(insights(cols, rows, choose_chart(cols, rows)))
     assert "Pune" in text and "75.0%" in text and "3.0×" in text
+
+
+def test_two_labels_and_indian_format():
+    cols = ["region", "year", "total_revenue"]
+    rows = [["Delhi", "2024", 514714.0], ["Delhi", "2025", 821228.0], ["Pune", "2024", 690909.0]]
+    chart = choose_chart(cols, rows)
+    assert chart == {"type": "bar", "x": "region", "y": "total_revenue", "x2": "year"}
+    text = " ".join(insights(cols, rows, chart))
+    assert "Delhi 2025 at ₹8,21,228" in text and "of the total" not in text
+    # A numeric year is still a label, not the measure.
+    assert choose_chart(["year", "orders"], [[2024, 10], [2025, 12]])["y"] == "orders"
 
 
 # ---- AI path (model mocked: no network) ----

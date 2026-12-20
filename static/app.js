@@ -126,13 +126,16 @@ function renderChart(a) {
   const c = a.chart;
   if (c.type === "stat") {
     box.hidden = false;
-    box.append(el("div", { class: "stat" }, fmt(a.rows[0][0], a.columns[0])), el("div", { class: "muted" }, a.labels[0]));
+    const yi = a.columns.indexOf(c.y);
+    const caption = c.x ? `${a.rows[0][a.columns.indexOf(c.x)]} · ${a.labels[yi]}` : a.labels[yi];
+    box.append(el("div", { class: "stat" }, fmt(a.rows[0][yi], c.y)), el("div", { class: "muted" }, caption));
     return;
   }
   if (c.type !== "bar" && c.type !== "line") { box.hidden = true; return; }
   box.hidden = false;
   const xi = a.columns.indexOf(c.x), yi = a.columns.indexOf(c.y);
-  const pts = a.rows.filter((r) => r[yi] !== null).map((r) => ({ x: String(r[xi]), y: Number(r[yi]) }));
+  const x2 = c.x2 ? a.columns.indexOf(c.x2) : -1;
+  const pts = a.rows.filter((r) => r[yi] !== null).map((r) => ({ x: String(r[xi]) + (x2 >= 0 ? " " + r[x2] : ""), y: Number(r[yi]) }));
   const W = 760, H = 300, L = 64, R = 12, T = 16, B = c.type === "bar" ? 70 : 40;
   const max = Math.max(...pts.map((p) => p.y), 0) * 1.08 || 1;
   const min = Math.min(0, ...pts.map((p) => p.y));

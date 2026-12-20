@@ -53,6 +53,15 @@ class SqlIn(BaseModel):
     sql: str = Field(max_length=4000)
 
 
+@app.middleware("http")
+async def no_stale_pages(request: Request, call_next):
+    # The page and its script are small: always revalidate so an update is never hidden by the browser cache.
+    response = await call_next(request)
+    if request.url.path == "/" or request.url.path.startswith("/static/"):
+        response.headers["Cache-Control"] = "no-cache"
+    return response
+
+
 @app.get("/api/status")
 def status() -> dict:
     return {"ai": llm.provider() is not None, "provider": llm.provider()}

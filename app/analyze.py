@@ -28,12 +28,25 @@ def _is_num(v) -> bool:
     return isinstance(v, (int, float)) and not isinstance(v, bool)
 
 
+def _indian(n: float) -> str:
+    """12345678 -> 1,23,45,678 (Indian digit grouping, as the page shows it)."""
+    sign, s = ("-" if n < 0 else ""), str(int(round(abs(n))))
+    if len(s) > 3:
+        head, tail = s[:-3], s[-3:]
+        groups = []
+        while len(head) > 2:
+            groups.insert(0, head[-2:])
+            head = head[:-2]
+        s = ",".join(([head] if head else []) + groups) + "," + tail
+    return sign + s
+
+
 def fmt(v: float, col: str = "") -> str:
     if "pct" in col or "rate" in col:
-        return f"{v:,.2f}%"
-    if any(k in col for k in ("revenue", "value", "price", "sales")):
-        return f"₹{v:,.0f}"
-    return f"{v:,.0f}" if float(v).is_integer() else f"{v:,.2f}"
+        return f"{v:.2f}%"
+    if any(k in col for k in ("revenue", "value", "price", "sales", "amount")):
+        return "₹" + _indian(v)
+    return _indian(v) if float(v).is_integer() else f"{v:,.2f}"
 
 
 def choose_chart(columns: list[str], rows: list[list]) -> dict:
@@ -42,17 +55,26 @@ def choose_chart(columns: list[str], rows: list[list]) -> dict:
         return {"type": "empty"}
     if len(rows) == 1 and len(columns) == 1 and _is_num(rows[0][0]):
         return {"type": "stat", "y": columns[0]}
+    if len(rows) == 1 and len(columns) == 2 and not _is_num(rows[0][0]) and _is_num(rows[0][1]):
+        return {"type": "stat", "x": columns[0], "y": columns[1]}  # one winner: show it as a headline, not a lone bar
     if len(columns) >= 2:
-        num_cols = [i for i in range(len(columns)) if all(_is_num(r[i]) or r[i] is None for r in rows)]
+        # A year or month column is a label even when it holds numbers.
+        num_cols = [
+            i for i in range(len(columns))
+            if columns[i].lower() not in _TIME_NAMES and all(_is_num(r[i]) or r[i] is None for r in rows)
+        ]
         label_cols = [i for i in range(len(columns)) if i not in num_cols]
         if label_cols and num_cols:
             x, y = label_cols[0], num_cols[0]
             xs = [str(r[x]) for r in rows]
             is_time = columns[x].lower() in _TIME_NAMES or all(_TIME_VALUE.match(v) for v in xs)
-            if is_time and len(rows) >= 3:
+            if len(label_cols) == 1 and is_time and len(rows) >= 3:
                 return {"type": "line", "x": columns[x], "y": columns[y]}
             if len(rows) <= 30:
-                return {"type": "bar", "x": columns[x], "y": columns[y]}
+                chart = {"type": "bar", "x": columns[x], "y": columns[y]}
+                if len(label_cols) > 1:  # e.g. city and year: name each bar "Delhi 2025"
+                    chart["x2"] = columns[label_cols[1]]
+                return chart
     return {"type": "table"}
 
 
@@ -62,12 +84,15 @@ def insights(columns: list[str], rows: list[list], chart: dict) -> list[str]:
     if t == "empty":
         return ["The query returned no rows."]
     if t == "stat":
+        if "x" in chart:
+            return [f"{rows[0][0]}: {label_for(chart['y']).lower()} of {fmt(rows[0][1], chart['y'])}."]
         return [f"{label_for(columns[0])}: {fmt(rows[0][0], columns[0])}."]
     if t not in ("bar", "line"):
         return [f"{len(rows)} rows returned."]
 
     xi, yi = columns.index(chart["x"]), columns.index(chart["y"])
-    pts = [(str(r[xi]), float(r[yi])) for r in rows if r[yi] is not None]
+    x2 = columns.index(chart["x2"]) if chart.get("x2") else None
+    pts = [(str(r[xi]) + (f" {r[x2]}" if x2 is not None else ""), float(r[yi])) for r in rows if r[yi] is not None]
     if not pts:
         return ["No numeric values to summarise."]
     y = chart["y"]
@@ -75,7 +100,7 @@ def insights(columns: list[str], rows: list[list], chart: dict) -> list[str]:
     total = sum(v for _, v in pts)
     hi = max(pts, key=lambda p: p[1])
     lo = min(pts, key=lambda p: p[1])
-    additive = not any(k in y for k in ("pct", "rate", "avg", "average"))
+    additive = len(pts) > 1 and x2 is None and not any(k in y for k in ("pct", "rate", "avg", "average", "growth", "change", "diff", "share", "ratio"))
     out: list[str] = []
 
     if t == "bar":
