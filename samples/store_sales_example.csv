@@ -1,0 +1,1488 @@
+Invoice No,Invoice Date,Store,Item,Category,Qty,Rate,Amount,Payment Mode
+INV-00001,01/04/2024,Nashik,Earbuds,Accessories,2,1499,"₹2,998.00",UPI
+INV-00002,01/04/2024,Nashik,Galaxy M15,Mobiles,1,12999,"₹12,999.00",UPI
+INV-00003,01/04/2024,Nashik,Earbuds,Accessories,2,1499,"₹2,998.00",UPI
+INV-00004,02/04/2024,Nashik,Charger 33W,Accessories,1,899,₹899.00,UPI
+INV-00005,02/04/2024,Nashik,Redmi 13C,Mobiles,1,8999,"₹8,999.00",UPI
+INV-00006,02/04/2024,Nashik,Nord CE4,Mobiles,1,24999,"₹24,999.00",UPI
+INV-00007,02/04/2024,Pune - Hinjewadi,Phone Cover,Accessories,1,299,₹299.00,Cash
+INV-00008,03/04/2024,Pune - FC Road,Redmi 13C,Mobiles,1,8999,"₹8,999.00",Cash
+INV-00009,04/04/2024,Kolhapur,Charger 33W,Accessories,1,899,₹899.00,UPI
+INV-00010,04/04/2024,Pune - Hinjewadi,Earbuds,Accessories,1,1499,"₹1,499.00",UPI
+INV-00011,04/04/2024,Nagpur,IdeaPad Slim 3,Laptops,1,38990,"₹38,990.00",Cash
+INV-00012,04/04/2024,Pune - Hinjewadi,Galaxy M15,Mobiles,1,12999,"₹12,999.00",UPI
+INV-00013,05/04/2024,Nashik,Earbuds,Accessories,1,1499,"₹1,499.00",Card
+INV-00014,05/04/2024,Kolhapur,Galaxy M15,Mobiles,2,12999,"₹25,998.00",Cash
+INV-00015,05/04/2024,Pune - FC Road,Redmi 13C,Mobiles,1,8999,"₹8,999.00",UPI
+INV-00016,05/04/2024,Nashik,Galaxy M15,Mobiles,1,12999,"₹12,999.00",UPI
+INV-00017,05/04/2024,Pune - Hinjewadi,Phone Cover,Accessories,1,299,₹299.00,Card
+INV-00018,06/04/2024,Nashik,IdeaPad Slim 3,Laptops,1,38990,"₹38,990.00",UPI
+INV-00019,06/04/2024,Pune - FC Road,Phone Cover,Accessories,1,299,₹299.00,Cash
+INV-00020,06/04/2024,Pune - Hinjewadi,Charger 33W,Accessories,3,899,"₹2,697.00",UPI
+INV-00021,07/04/2024,Pune - Hinjewadi,Vivobook 15,Laptops,1,42990,"₹42,990.00",Card
+INV-00022,08/04/2024,Pune - FC Road,Redmi 13C,Mobiles,3,8999,"₹26,997.00",UPI
+INV-00023,08/04/2024,Pune - Hinjewadi,Nord CE4,Mobiles,1,24999,"₹24,999.00",UPI
+INV-00024,08/04/2024,Pune - FC Road,Redmi 13C,Mobiles,1,8999,"₹8,999.00",Cash
+INV-00025,08/04/2024,Kolhapur,Charger 33W,Accessories,1,899,899,Card
+INV-00026,09/04/2024,Nagpur,Nord CE4,Mobiles,1,24999,"₹24,999.00",UPI
+INV-00027,09/04/2024,Pune - FC Road,Earbuds,Accessories,3,1499,"₹4,497.00",UPI
+INV-00028,10/04/2024,Nashik,Charger 33W,Accessories,3,899,2697,Cash
+INV-00029,10/04/2024,Nashik,Earbuds,Accessories,1,1499,"₹1,499.00",Cash
+INV-00030,10/04/2024,Nagpur,Phone Cover,Accessories,2,299,598,UPI
+INV-00031,10/04/2024,Pune - Hinjewadi,Phone Cover,Accessories,2,299,₹598.00,UPI
+INV-00032,11/04/2024,Pune - Hinjewadi,Earbuds,Accessories,1,1499,1499,Cash
+INV-00033,11/04/2024,Pune - Hinjewadi,Vivobook 15,Laptops,1,42990,"₹42,990.00",Cash
+INV-00034,11/04/2024,Pune - FC Road,Nord CE4,Mobiles,3,24999,"₹74,997.00",Cash
+INV-00035,11/04/2024,Pune - Hinjewadi,Earbuds,Accessories,2,1499,"₹2,998.00",UPI
+INV-00036,11/04/2024,Pune - FC Road,Earbuds,Accessories,1,1499,"₹1,499.00",Card
+INV-00037,11/04/2024,Pune - FC Road,Phone Cover,Accessories,2,299,598,UPI
+INV-00038,12/04/2024,Pune - FC Road,Nord CE4,Mobiles,2,24999,49998,Card
+INV-00039,12/04/2024,Pune - FC Road,Charger 33W,Accessories,1,899,₹899.00,UPI
+INV-00040,12/04/2024,Nagpur,Earbuds,Accessories,1,1499,1499,UPI
+INV-00041,13/04/2024,Nagpur,Phone Cover,Accessories,1,299,₹299.00,UPI
+INV-00042,13/04/2024,Nagpur,Vivobook 15,Laptops,2,42990,"₹85,980.00",Card
+INV-00043,13/04/2024,Pune - Hinjewadi,Phone Cover,Accessories,1,299,₹299.00,Card
+INV-00044,13/04/2024,Pune - FC Road,Phone Cover,Accessories,1,299,299,Card
+INV-00045,14/04/2024,Pune - Hinjewadi,Earbuds,Accessories,1,1499,"₹1,499.00",Card
+INV-00046,14/04/2024,Pune - FC Road,Earbuds,Accessories,2,1499,"₹2,998.00",UPI
+INV-00047,14/04/2024,Kolhapur,Phone Cover,Accessories,1,299,₹299.00,UPI
+INV-00048,14/04/2024,Pune - FC Road,Nord CE4,Mobiles,3,24999,"₹74,997.00",Cash
+INV-00049,15/04/2024,Kolhapur,Earbuds,Accessories,1,1499,1499,Cash
+INV-00050,15/04/2024,Pune - FC Road,IdeaPad Slim 3,Laptops,2,38990,"₹77,980.00",Card
+INV-00051,16/04/2024,Nashik,Nord CE4,Mobiles,1,24999,"₹24,999.00",UPI
+INV-00052,16/04/2024,Pune - Hinjewadi,IdeaPad Slim 3,Laptops,2,38990,"₹77,980.00",Cash
+INV-00053,16/04/2024,Pune - Hinjewadi,Vivobook 15,Laptops,1,42990,42990,Card
+INV-00054,16/04/2024,Pune - Hinjewadi,Nord CE4,Mobiles,2,24999,"₹49,998.00",Card
+INV-00055,17/04/2024,Pune - Hinjewadi,Nord CE4,Mobiles,1,24999,"₹24,999.00",UPI
+INV-00056,17/04/2024,Pune - FC Road,Nord CE4,Mobiles,1,24999,"₹24,999.00",UPI
+INV-00057,17/04/2024,Kolhapur,IdeaPad Slim 3,Laptops,1,38990,"₹38,990.00",UPI
+INV-00058,18/04/2024,Nashik,Redmi 13C,Mobiles,2,8999,17998,Cash
+INV-00059,18/04/2024,Nagpur,Nord CE4,Mobiles,2,24999,"₹49,998.00",UPI
+INV-00060,18/04/2024,Pune - FC Road,Nord CE4,Mobiles,1,24999,24999,UPI
+INV-00061,18/04/2024,Pune - FC Road,Charger 33W,Accessories,1,899,899,UPI
+INV-00062,19/04/2024,Nagpur,Charger 33W,Accessories,1,899,₹899.00,UPI
+INV-00063,19/04/2024,Pune - Hinjewadi,Vivobook 15,Laptops,1,42990,"₹42,990.00",Cash
+INV-00064,20/04/2024,Pune - FC Road,Earbuds,Accessories,1,1499,"₹1,499.00",Cash
+INV-00065,20/04/2024,Pune - Hinjewadi,Charger 33W,Accessories,1,899,₹899.00,UPI
+INV-00066,20/04/2024,Nagpur,Earbuds,Accessories,2,1499,"₹2,998.00",Card
+INV-00067,20/04/2024,Pune - Hinjewadi,Phone Cover,Accessories,2,299,₹598.00,UPI
+INV-00068,21/04/2024,Kolhapur,Phone Cover,Accessories,1,299,₹299.00,UPI
+INV-00069,21/04/2024,Pune - FC Road,Earbuds,Accessories,1,1499,1499,UPI
+INV-00070,21/04/2024,Nashik,Nord CE4,Mobiles,2,24999,49998,Cash
+INV-00071,21/04/2024,Pune - FC Road,Phone Cover,Accessories,1,299,₹299.00,Card
+INV-00072,21/04/2024,Nashik,Galaxy M15,Mobiles,3,12999,38997,UPI
+INV-00073,22/04/2024,Pune - Hinjewadi,Galaxy M15,Mobiles,1,12999,"₹12,999.00",UPI
+INV-00074,22/04/2024,Nagpur,Phone Cover,Accessories,1,299,₹299.00,UPI
+INV-00075,22/04/2024,Pune - Hinjewadi,Redmi 13C,Mobiles,1,8999,"₹8,999.00",Cash
+INV-00076,23/04/2024,Kolhapur,Phone Cover,Accessories,2,299,₹598.00,Card
+INV-00077,23/04/2024,Nagpur,Phone Cover,Accessories,3,299,₹897.00,UPI
+INV-00078,23/04/2024,Nagpur,Nord CE4,Mobiles,2,24999,"₹49,998.00",UPI
+INV-00079,24/04/2024,Kolhapur,IdeaPad Slim 3,Laptops,2,38990,"₹77,980.00",UPI
+INV-00080,24/04/2024,Pune - FC Road,Redmi 13C,Mobiles,1,8999,"₹8,999.00",Card
+INV-00081,24/04/2024,Pune - FC Road,Phone Cover,Accessories,1,299,₹299.00,Cash
+INV-00082,24/04/2024,Nashik,Redmi 13C,Mobiles,1,8999,"₹8,999.00",UPI
+INV-00083,25/04/2024,Pune - FC Road,Charger 33W,Accessories,1,899,899,Card
+INV-00084,25/04/2024,Pune - FC Road,Charger 33W,Accessories,1,899,899,UPI
+INV-00085,25/04/2024,Pune - Hinjewadi,Phone Cover,Accessories,1,299,₹299.00,Cash
+INV-00086,26/04/2024,Pune - FC Road,Earbuds,Accessories,1,1499,"₹1,499.00",UPI
+INV-00087,26/04/2024,Pune - FC Road,Phone Cover,Accessories,1,299,299,Card
+INV-00088,27/04/2024,Pune - Hinjewadi,IdeaPad Slim 3,Laptops,1,38990,"₹38,990.00",Cash
+INV-00089,27/04/2024,Pune - FC Road,Phone Cover,Accessories,3,299,₹897.00,UPI
+INV-00090,27/04/2024,Nagpur,IdeaPad Slim 3,Laptops,1,38990,"₹38,990.00",Cash
+INV-00091,28/04/2024,Pune - FC Road,IdeaPad Slim 3,Laptops,1,38990,"₹38,990.00",UPI
+INV-00092,28/04/2024,Pune - Hinjewadi,Earbuds,Accessories,1,1499,1499,UPI
+INV-00093,28/04/2024,Nagpur,Galaxy M15,Mobiles,1,12999,"₹12,999.00",Card
+INV-00094,28/04/2024,Pune - Hinjewadi,Galaxy M15,Mobiles,1,12999,"₹12,999.00",Cash
+INV-00095,29/04/2024,Pune - Hinjewadi,IdeaPad Slim 3,Laptops,2,38990,"₹77,980.00",Card
+INV-00096,29/04/2024,Nagpur,Nord CE4,Mobiles,1,24999,24999,UPI
+INV-00097,29/04/2024,Kolhapur,Redmi 13C,Mobiles,2,8999,"₹17,998.00",UPI
+INV-00098,29/04/2024,Pune - Hinjewadi,Vivobook 15,Laptops,1,42990,"₹42,990.00",Card
+INV-00099,30/04/2024,Nashik,Vivobook 15,Laptops,2,42990,85980,UPI
+INV-00100,30/04/2024,Pune - FC Road,Nord CE4,Mobiles,1,24999,"₹24,999.00",Cash
+INV-00101,30/04/2024,Pune - Hinjewadi,Phone Cover,Accessories,1,299,₹299.00,Cash
+INV-00102,01/05/2024,Nashik,Charger 33W,Accessories,1,899,₹899.00,Card
+INV-00103,01/05/2024,Kolhapur,Nord CE4,Mobiles,1,24999,"₹24,999.00",Card
+INV-00104,01/05/2024,Pune - Hinjewadi,Charger 33W,Accessories,2,899,1798,UPI
+INV-00105,02/05/2024,Pune - FC Road,Earbuds,Accessories,1,1499,"₹1,499.00",UPI
+INV-00106,02/05/2024,Nagpur,Nord CE4,Mobiles,1,24999,"₹24,999.00",Card
+INV-00107,02/05/2024,Nagpur,Nord CE4,Mobiles,1,24999,"₹24,999.00",Card
+INV-00108,02/05/2024,Nashik,Galaxy M15,Mobiles,1,12999,"₹12,999.00",UPI
+INV-00109,02/05/2024,Pune - Hinjewadi,Redmi 13C,Mobiles,1,8999,"₹8,999.00",Cash
+INV-00110,03/05/2024,Nagpur,Redmi 13C,Mobiles,1,8999,8999,Card
+INV-00111,03/05/2024,Nashik,Galaxy M15,Mobiles,2,12999,25998,Card
+INV-00112,03/05/2024,Pune - FC Road,IdeaPad Slim 3,Laptops,1,38990,"₹38,990.00",UPI
+INV-00113,03/05/2024,Pune - FC Road,Vivobook 15,Laptops,1,42990,42990,UPI
+INV-00114,03/05/2024,Pune - FC Road,Redmi 13C,Mobiles,1,8999,"₹8,999.00",Cash
+INV-00115,04/05/2024,Pune - FC Road,Charger 33W,Accessories,1,899,₹899.00,UPI
+INV-00116,04/05/2024,Nashik,Redmi 13C,Mobiles,1,8999,"₹8,999.00",Card
+INV-00117,05/05/2024,Pune - FC Road,Earbuds,Accessories,1,1499,"₹1,499.00",Card
+INV-00118,05/05/2024,Kolhapur,Charger 33W,Accessories,1,899,₹899.00,Card
+INV-00119,05/05/2024,Pune - FC Road,Redmi 13C,Mobiles,1,8999,8999,UPI
+INV-00120,06/05/2024,Pune - FC Road,Phone Cover,Accessories,1,299,₹299.00,Cash
+INV-00121,06/05/2024,Pune - FC Road,Phone Cover,Accessories,1,299,₹299.00,UPI
+INV-00122,06/05/2024,Pune - FC Road,Redmi 13C,Mobiles,1,8999,8999,Card
+INV-00123,06/05/2024,Pune - FC Road,Earbuds,Accessories,1,1499,1499,UPI
+INV-00124,06/05/2024,Pune - FC Road,IdeaPad Slim 3,Laptops,1,38990,38990,UPI
+INV-00125,07/05/2024,Kolhapur,Nord CE4,Mobiles,2,24999,49998,UPI
+INV-00126,07/05/2024,Pune - Hinjewadi,Redmi 13C,Mobiles,1,8999,"₹8,999.00",Cash
+INV-00127,07/05/2024,Pune - Hinjewadi,Charger 33W,Accessories,2,899,1798,UPI
+INV-00128,08/05/2024,Kolhapur,Galaxy M15,Mobiles,1,12999,"₹12,999.00",UPI
+INV-00129,08/05/2024,Pune - FC Road,Galaxy M15,Mobiles,2,12999,"₹25,998.00",Card
+INV-00130,08/05/2024,Pune - Hinjewadi,Nord CE4,Mobiles,2,24999,"₹49,998.00",Card
+INV-00131,09/05/2024,Pune - FC Road,Charger 33W,Accessories,1,899,₹899.00,UPI
+INV-00132,09/05/2024,Pune - Hinjewadi,Nord CE4,Mobiles,1,24999,"₹24,999.00",Cash
+INV-00133,09/05/2024,Pune - Hinjewadi,IdeaPad Slim 3,Laptops,1,38990,38990,Cash
+INV-00134,09/05/2024,Nashik,Nord CE4,Mobiles,1,24999,24999,UPI
+INV-00135,09/05/2024,Pune - Hinjewadi,Redmi 13C,Mobiles,1,8999,8999,Card
+INV-00136,10/05/2024,Pune - Hinjewadi,Charger 33W,Accessories,2,899,"₹1,798.00",UPI
+INV-00137,10/05/2024,Pune - FC Road,Phone Cover,Accessories,1,299,₹299.00,UPI
+INV-00138,10/05/2024,Nashik,Galaxy M15,Mobiles,1,12999,12999,UPI
+INV-00139,10/05/2024,Pune - FC Road,Redmi 13C,Mobiles,1,8999,"₹8,999.00",Cash
+INV-00140,11/05/2024,Pune - FC Road,Redmi 13C,Mobiles,1,8999,"₹8,999.00",Card
+INV-00141,11/05/2024,Pune - Hinjewadi,Vivobook 15,Laptops,1,42990,"₹42,990.00",UPI
+INV-00142,11/05/2024,Pune - FC Road,Phone Cover,Accessories,1,299,299,Cash
+INV-00143,11/05/2024,Pune - Hinjewadi,Charger 33W,Accessories,1,899,₹899.00,UPI
+INV-00144,12/05/2024,Pune - FC Road,Redmi 13C,Mobiles,1,8999,8999,UPI
+INV-00145,12/05/2024,Nagpur,Redmi 13C,Mobiles,1,8999,"₹8,999.00",Card
+INV-00146,12/05/2024,Pune - FC Road,IdeaPad Slim 3,Laptops,1,38990,38990,Card
+INV-00147,12/05/2024,Pune - FC Road,IdeaPad Slim 3,Laptops,2,38990,"₹77,980.00",UPI
+INV-00148,12/05/2024,Nashik,Vivobook 15,Laptops,1,42990,"₹42,990.00",UPI
+INV-00149,13/05/2024,Pune - FC Road,Earbuds,Accessories,1,1499,"₹1,499.00",Cash
+INV-00150,13/05/2024,Pune - FC Road,Nord CE4,Mobiles,1,24999,"₹24,999.00",Cash
+INV-00151,13/05/2024,Pune - FC Road,Galaxy M15,Mobiles,1,12999,"₹12,999.00",Card
+INV-00152,13/05/2024,Nashik,Earbuds,Accessories,1,1499,1499,UPI
+INV-00153,13/05/2024,Pune - FC Road,Earbuds,Accessories,1,1499,"₹1,499.00",Cash
+INV-00154,14/05/2024,Nashik,Charger 33W,Accessories,3,899,"₹2,697.00",Cash
+INV-00155,14/05/2024,Pune - Hinjewadi,Redmi 13C,Mobiles,2,8999,17998,UPI
+INV-00156,14/05/2024,Kolhapur,Galaxy M15,Mobiles,1,12999,"₹12,999.00",Card
+INV-00157,14/05/2024,Pune - Hinjewadi,Redmi 13C,Mobiles,1,8999,8999,UPI
+INV-00158,15/05/2024,Pune - Hinjewadi,Galaxy M15,Mobiles,1,12999,"₹12,999.00",UPI
+INV-00159,15/05/2024,Pune - FC Road,Galaxy M15,Mobiles,1,12999,"₹12,999.00",Card
+INV-00160,15/05/2024,Pune - FC Road,Earbuds,Accessories,1,1499,1499,Card
+INV-00161,15/05/2024,Kolhapur,Nord CE4,Mobiles,2,24999,"₹49,998.00",UPI
+INV-00162,16/05/2024,Pune - FC Road,Earbuds,Accessories,1,1499,"₹1,499.00",Card
+INV-00163,16/05/2024,Pune - FC Road,Redmi 13C,Mobiles,1,8999,8999,Cash
+INV-00164,16/05/2024,Pune - FC Road,Redmi 13C,Mobiles,3,8999,26997,UPI
+INV-00165,16/05/2024,Nashik,Charger 33W,Accessories,1,899,₹899.00,Cash
+INV-00166,17/05/2024,Pune - Hinjewadi,Galaxy M15,Mobiles,1,12999,"₹12,999.00",UPI
+INV-00167,17/05/2024,Nashik,Galaxy M15,Mobiles,1,12999,"₹12,999.00",Card
+INV-00168,17/05/2024,Pune - Hinjewadi,Charger 33W,Accessories,1,899,₹899.00,Cash
+INV-00169,18/05/2024,Pune - FC Road,Galaxy M15,Mobiles,1,12999,"₹12,999.00",UPI
+INV-00170,18/05/2024,Pune - FC Road,Nord CE4,Mobiles,1,24999,24999,Card
+INV-00171,18/05/2024,Nashik,Earbuds,Accessories,1,1499,"₹1,499.00",UPI
+INV-00172,19/05/2024,Pune - FC Road,Earbuds,Accessories,1,1499,1499,Cash
+INV-00173,19/05/2024,Pune - FC Road,Charger 33W,Accessories,1,899,899,Card
+INV-00174,19/05/2024,Nashik,Nord CE4,Mobiles,3,24999,"₹74,997.00",UPI
+INV-00175,19/05/2024,Nashik,Redmi 13C,Mobiles,1,8999,"₹8,999.00",Cash
+INV-00176,19/05/2024,Pune - FC Road,Charger 33W,Accessories,1,899,899,UPI
+INV-00177,20/05/2024,Nashik,Charger 33W,Accessories,3,899,"₹2,697.00",UPI
+INV-00178,20/05/2024,Nagpur,Nord CE4,Mobiles,1,24999,"₹24,999.00",Cash
+INV-00179,20/05/2024,Nagpur,Galaxy M15,Mobiles,1,12999,"₹12,999.00",Card
+INV-00180,20/05/2024,Nagpur,Nord CE4,Mobiles,1,24999,"₹24,999.00",Cash
+INV-00181,20/05/2024,Nagpur,Nord CE4,Mobiles,2,24999,49998,UPI
+INV-00182,20/05/2024,Pune - Hinjewadi,Galaxy M15,Mobiles,1,12999,"₹12,999.00",UPI
+INV-00183,20/05/2024,Pune - FC Road,Redmi 13C,Mobiles,1,8999,"₹8,999.00",Cash
+INV-00184,21/05/2024,Pune - FC Road,Charger 33W,Accessories,1,899,₹899.00,Card
+INV-00185,21/05/2024,Pune - FC Road,Redmi 13C,Mobiles,2,8999,"₹17,998.00",UPI
+INV-00186,21/05/2024,Pune - Hinjewadi,Redmi 13C,Mobiles,2,8999,17998,Cash
+INV-00187,22/05/2024,Pune - Hinjewadi,IdeaPad Slim 3,Laptops,1,38990,"₹38,990.00",Card
+INV-00188,22/05/2024,Kolhapur,Phone Cover,Accessories,1,299,₹299.00,UPI
+INV-00189,22/05/2024,Pune - FC Road,Redmi 13C,Mobiles,1,8999,"₹8,999.00",UPI
+INV-00190,22/05/2024,Pune - Hinjewadi,Nord CE4,Mobiles,1,24999,"₹24,999.00",Card
+INV-00191,22/05/2024,Nashik,Earbuds,Accessories,1,1499,"₹1,499.00",Card
+INV-00192,23/05/2024,Nashik,Phone Cover,Accessories,2,299,₹598.00,UPI
+INV-00193,23/05/2024,Pune - FC Road,Redmi 13C,Mobiles,1,8999,"₹8,999.00",Cash
+INV-00194,23/05/2024,Nashik,Charger 33W,Accessories,1,899,₹899.00,Cash
+INV-00195,24/05/2024,Pune - FC Road,Redmi 13C,Mobiles,1,8999,"₹8,999.00",UPI
+INV-00196,24/05/2024,Pune - Hinjewadi,Earbuds,Accessories,2,1499,2998,Card
+INV-00197,24/05/2024,Kolhapur,Redmi 13C,Mobiles,1,8999,8999,Card
+INV-00198,25/05/2024,Nashik,Redmi 13C,Mobiles,1,8999,8999,Cash
+INV-00199,25/05/2024,Kolhapur,Charger 33W,Accessories,1,899,₹899.00,UPI
+INV-00200,26/05/2024,Pune - Hinjewadi,Redmi 13C,Mobiles,1,8999,8999,UPI
+INV-00201,26/05/2024,Nashik,Earbuds,Accessories,1,1499,"₹1,499.00",UPI
+INV-00202,26/05/2024,Pune - FC Road,Earbuds,Accessories,2,1499,2998,UPI
+INV-00203,26/05/2024,Pune - FC Road,Vivobook 15,Laptops,1,42990,"₹42,990.00",UPI
+INV-00204,27/05/2024,Pune - FC Road,Earbuds,Accessories,2,1499,"₹2,998.00",UPI
+INV-00205,27/05/2024,Pune - Hinjewadi,Nord CE4,Mobiles,1,24999,"₹24,999.00",UPI
+INV-00206,27/05/2024,Kolhapur,Galaxy M15,Mobiles,1,12999,12999,Card
+INV-00207,27/05/2024,Pune - Hinjewadi,IdeaPad Slim 3,Laptops,1,38990,"₹38,990.00",UPI
+INV-00208,27/05/2024,Nagpur,Nord CE4,Mobiles,1,24999,"₹24,999.00",UPI
+INV-00209,27/05/2024,Pune - FC Road,Charger 33W,Accessories,1,899,₹899.00,UPI
+INV-00210,28/05/2024,Nagpur,Galaxy M15,Mobiles,1,12999,"₹12,999.00",Card
+INV-00211,28/05/2024,Pune - FC Road,Phone Cover,Accessories,1,299,299,UPI
+INV-00212,28/05/2024,Nashik,IdeaPad Slim 3,Laptops,1,38990,"₹38,990.00",UPI
+INV-00213,30/05/2024,Pune - Hinjewadi,Earbuds,Accessories,1,1499,"₹1,499.00",Card
+INV-00214,30/05/2024,Pune - Hinjewadi,IdeaPad Slim 3,Laptops,1,38990,"₹38,990.00",Cash
+INV-00215,30/05/2024,Kolhapur,Nord CE4,Mobiles,1,24999,"₹24,999.00",UPI
+INV-00216,30/05/2024,Nagpur,IdeaPad Slim 3,Laptops,1,38990,38990,UPI
+INV-00217,31/05/2024,Pune - FC Road,Galaxy M15,Mobiles,1,12999,12999,Card
+INV-00218,31/05/2024,Pune - Hinjewadi,Charger 33W,Accessories,1,899,₹899.00,UPI
+INV-00219,31/05/2024,Nagpur,Charger 33W,Accessories,1,899,899,UPI
+INV-00220,01/06/2024,Pune - Hinjewadi,Earbuds,Accessories,1,1499,"₹1,499.00",UPI
+INV-00221,01/06/2024,Kolhapur,Redmi 13C,Mobiles,1,8999,8999,UPI
+INV-00222,01/06/2024,Pune - FC Road,IdeaPad Slim 3,Laptops,1,38990,"₹38,990.00",Cash
+INV-00223,01/06/2024,Kolhapur,Charger 33W,Accessories,1,899,₹899.00,Cash
+INV-00224,02/06/2024,Pune - FC Road,Galaxy M15,Mobiles,2,12999,"₹25,998.00",Cash
+INV-00225,02/06/2024,Pune - FC Road,Earbuds,Accessories,1,1499,1499,UPI
+INV-00226,02/06/2024,Nashik,Vivobook 15,Laptops,1,42990,"₹42,990.00",UPI
+INV-00227,02/06/2024,Nagpur,Phone Cover,Accessories,2,299,598,UPI
+INV-00228,03/06/2024,Pune - FC Road,Phone Cover,Accessories,1,299,₹299.00,UPI
+INV-00229,03/06/2024,Nashik,IdeaPad Slim 3,Laptops,1,38990,38990,Cash
+INV-00230,03/06/2024,Pune - Hinjewadi,Charger 33W,Accessories,1,899,₹899.00,UPI
+INV-00231,03/06/2024,Pune - Hinjewadi,Vivobook 15,Laptops,1,42990,"₹42,990.00",UPI
+INV-00232,03/06/2024,Kolhapur,Nord CE4,Mobiles,1,24999,24999,UPI
+INV-00233,04/06/2024,Pune - FC Road,Phone Cover,Accessories,1,299,₹299.00,Cash
+INV-00234,04/06/2024,Kolhapur,Charger 33W,Accessories,1,899,₹899.00,UPI
+INV-00235,04/06/2024,Nashik,Redmi 13C,Mobiles,1,8999,"₹8,999.00",Cash
+INV-00236,05/06/2024,Kolhapur,Galaxy M15,Mobiles,1,12999,"₹12,999.00",Cash
+INV-00237,05/06/2024,Kolhapur,Earbuds,Accessories,1,1499,1499,UPI
+INV-00238,05/06/2024,Kolhapur,Vivobook 15,Laptops,1,42990,"₹42,990.00",UPI
+INV-00239,06/06/2024,Pune - FC Road,Phone Cover,Accessories,1,299,299,Card
+INV-00240,06/06/2024,Nagpur,Charger 33W,Accessories,1,899,₹899.00,Card
+INV-00241,06/06/2024,Pune - FC Road,Redmi 13C,Mobiles,1,8999,"₹8,999.00",Card
+INV-00242,06/06/2024,Pune - FC Road,Charger 33W,Accessories,1,899,899,UPI
+INV-00243,07/06/2024,Nashik,Charger 33W,Accessories,1,899,₹899.00,Cash
+INV-00244,07/06/2024,Nagpur,Galaxy M15,Mobiles,2,12999,"₹25,998.00",Cash
+INV-00245,08/06/2024,Pune - FC Road,Phone Cover,Accessories,1,299,₹299.00,UPI
+INV-00246,08/06/2024,Nagpur,Charger 33W,Accessories,1,899,₹899.00,UPI
+INV-00247,08/06/2024,Pune - Hinjewadi,Charger 33W,Accessories,1,899,₹899.00,UPI
+INV-00248,08/06/2024,Nashik,Phone Cover,Accessories,1,299,299,Cash
+INV-00249,09/06/2024,Nagpur,Nord CE4,Mobiles,1,24999,"₹24,999.00",UPI
+INV-00250,09/06/2024,Pune - Hinjewadi,Charger 33W,Accessories,1,899,899,UPI
+INV-00251,09/06/2024,Pune - FC Road,Earbuds,Accessories,1,1499,"₹1,499.00",UPI
+INV-00252,10/06/2024,Pune - Hinjewadi,Charger 33W,Accessories,1,899,899,Card
+INV-00253,10/06/2024,Nashik,IdeaPad Slim 3,Laptops,1,38990,"₹38,990.00",UPI
+INV-00254,10/06/2024,Nagpur,Phone Cover,Accessories,1,299,299,UPI
+INV-00255,10/06/2024,Pune - FC Road,Charger 33W,Accessories,1,899,₹899.00,Card
+INV-00256,11/06/2024,Pune - Hinjewadi,Charger 33W,Accessories,1,899,₹899.00,UPI
+INV-00257,11/06/2024,Nagpur,Galaxy M15,Mobiles,1,12999,"₹12,999.00",Cash
+INV-00258,11/06/2024,Pune - FC Road,Galaxy M15,Mobiles,1,12999,"₹12,999.00",Cash
+INV-00259,11/06/2024,Pune - Hinjewadi,Vivobook 15,Laptops,1,42990,"₹42,990.00",Cash
+INV-00260,12/06/2024,Pune - Hinjewadi,Redmi 13C,Mobiles,1,8999,"₹8,999.00",UPI
+INV-00261,12/06/2024,Kolhapur,Redmi 13C,Mobiles,1,8999,"₹8,999.00",UPI
+INV-00262,12/06/2024,Nashik,Phone Cover,Accessories,1,299,₹299.00,UPI
+INV-00263,12/06/2024,Pune - FC Road,Nord CE4,Mobiles,1,24999,"₹24,999.00",UPI
+INV-00264,12/06/2024,Nashik,Vivobook 15,Laptops,1,42990,42990,Cash
+INV-00265,12/06/2024,Pune - FC Road,IdeaPad Slim 3,Laptops,1,38990,"₹38,990.00",Cash
+INV-00266,13/06/2024,Nashik,Redmi 13C,Mobiles,1,8999,"₹8,999.00",UPI
+INV-00267,13/06/2024,Nagpur,Phone Cover,Accessories,1,299,₹299.00,Card
+INV-00268,13/06/2024,Kolhapur,Redmi 13C,Mobiles,1,8999,"₹8,999.00",UPI
+INV-00269,13/06/2024,Pune - Hinjewadi,Charger 33W,Accessories,1,899,₹899.00,UPI
+INV-00270,13/06/2024,Pune - FC Road,Charger 33W,Accessories,1,899,₹899.00,UPI
+INV-00271,13/06/2024,Nagpur,Redmi 13C,Mobiles,1,8999,"₹8,999.00",UPI
+INV-00272,14/06/2024,Nagpur,Vivobook 15,Laptops,1,42990,42990,UPI
+INV-00273,14/06/2024,Kolhapur,Nord CE4,Mobiles,1,24999,"₹24,999.00",Cash
+INV-00274,15/06/2024,Pune - FC Road,IdeaPad Slim 3,Laptops,1,38990,"₹38,990.00",UPI
+INV-00275,15/06/2024,Nagpur,Galaxy M15,Mobiles,1,12999,"₹12,999.00",Card
+INV-00276,15/06/2024,Pune - Hinjewadi,Charger 33W,Accessories,1,899,₹899.00,UPI
+INV-00277,15/06/2024,Nashik,Redmi 13C,Mobiles,1,8999,"₹8,999.00",Card
+INV-00278,16/06/2024,Pune - FC Road,Charger 33W,Accessories,1,899,₹899.00,UPI
+INV-00279,17/06/2024,Pune - Hinjewadi,Phone Cover,Accessories,1,299,299,UPI
+INV-00280,17/06/2024,Kolhapur,Phone Cover,Accessories,2,299,₹598.00,UPI
+INV-00281,17/06/2024,Pune - FC Road,Nord CE4,Mobiles,1,24999,24999,Card
+INV-00282,17/06/2024,Pune - FC Road,Redmi 13C,Mobiles,1,8999,"₹8,999.00",UPI
+INV-00283,18/06/2024,Nagpur,IdeaPad Slim 3,Laptops,1,38990,38990,Card
+INV-00284,18/06/2024,Pune - Hinjewadi,Redmi 13C,Mobiles,1,8999,"₹8,999.00",UPI
+INV-00285,18/06/2024,Pune - FC Road,Redmi 13C,Mobiles,1,8999,"₹8,999.00",Cash
+INV-00286,19/06/2024,Pune - FC Road,Earbuds,Accessories,1,1499,"₹1,499.00",Cash
+INV-00287,19/06/2024,Pune - FC Road,Earbuds,Accessories,1,1499,"₹1,499.00",Cash
+INV-00288,19/06/2024,Pune - FC Road,Phone Cover,Accessories,1,299,₹299.00,Cash
+INV-00289,19/06/2024,Nagpur,Nord CE4,Mobiles,1,24999,24999,UPI
+INV-00290,20/06/2024,Pune - FC Road,Redmi 13C,Mobiles,1,8999,"₹8,999.00",Cash
+INV-00291,20/06/2024,Pune - FC Road,Charger 33W,Accessories,1,899,₹899.00,UPI
+INV-00292,20/06/2024,Kolhapur,Vivobook 15,Laptops,1,42990,"₹42,990.00",Cash
+INV-00293,20/06/2024,Kolhapur,Galaxy M15,Mobiles,1,12999,12999,Cash
+INV-00294,20/06/2024,Pune - FC Road,Charger 33W,Accessories,1,899,₹899.00,UPI
+INV-00295,20/06/2024,Kolhapur,Galaxy M15,Mobiles,2,12999,"₹25,998.00",UPI
+INV-00296,20/06/2024,Pune - FC Road,Vivobook 15,Laptops,2,42990,85980,Cash
+INV-00297,21/06/2024,Pune - Hinjewadi,Phone Cover,Accessories,1,299,299,UPI
+INV-00298,21/06/2024,Nagpur,Redmi 13C,Mobiles,1,8999,"₹8,999.00",UPI
+INV-00299,21/06/2024,Nashik,Galaxy M15,Mobiles,2,12999,"₹25,998.00",UPI
+INV-00300,21/06/2024,Nagpur,Earbuds,Accessories,1,1499,"₹1,499.00",Card
+INV-00301,21/06/2024,Pune - FC Road,Redmi 13C,Mobiles,1,8999,"₹8,999.00",Cash
+INV-00302,22/06/2024,Pune - FC Road,Charger 33W,Accessories,1,899,₹899.00,Card
+INV-00303,22/06/2024,Nashik,Galaxy M15,Mobiles,1,12999,"₹12,999.00",UPI
+INV-00304,23/06/2024,Nagpur,Earbuds,Accessories,1,1499,"₹1,499.00",UPI
+INV-00305,23/06/2024,Pune - Hinjewadi,Vivobook 15,Laptops,2,42990,"₹85,980.00",UPI
+INV-00306,23/06/2024,Pune - Hinjewadi,Vivobook 15,Laptops,2,42990,"₹85,980.00",Cash
+INV-00307,24/06/2024,Pune - FC Road,Galaxy M15,Mobiles,1,12999,"₹12,999.00",Card
+INV-00308,24/06/2024,Pune - Hinjewadi,Earbuds,Accessories,1,1499,"₹1,499.00",UPI
+INV-00309,24/06/2024,Nagpur,Galaxy M15,Mobiles,1,12999,"₹12,999.00",Cash
+INV-00310,25/06/2024,Pune - FC Road,Charger 33W,Accessories,1,899,₹899.00,UPI
+INV-00311,25/06/2024,Nagpur,Phone Cover,Accessories,2,299,₹598.00,UPI
+INV-00312,25/06/2024,Pune - FC Road,Redmi 13C,Mobiles,3,8999,"₹26,997.00",UPI
+INV-00313,25/06/2024,Pune - FC Road,IdeaPad Slim 3,Laptops,1,38990,"₹38,990.00",Cash
+INV-00314,26/06/2024,Pune - FC Road,Nord CE4,Mobiles,1,24999,"₹24,999.00",Cash
+INV-00315,26/06/2024,Pune - FC Road,Galaxy M15,Mobiles,1,12999,"₹12,999.00",UPI
+INV-00316,26/06/2024,Pune - FC Road,Redmi 13C,Mobiles,1,8999,"₹8,999.00",UPI
+INV-00317,26/06/2024,Pune - FC Road,Phone Cover,Accessories,1,299,299,UPI
+INV-00318,26/06/2024,Pune - Hinjewadi,Phone Cover,Accessories,1,299,₹299.00,UPI
+INV-00319,27/06/2024,Kolhapur,Nord CE4,Mobiles,1,24999,24999,Cash
+INV-00320,27/06/2024,Pune - FC Road,Nord CE4,Mobiles,2,24999,"₹49,998.00",Card
+INV-00321,27/06/2024,Nagpur,Nord CE4,Mobiles,1,24999,"₹24,999.00",Cash
+INV-00322,27/06/2024,Pune - FC Road,Nord CE4,Mobiles,1,24999,"₹24,999.00",Card
+INV-00323,27/06/2024,Nagpur,IdeaPad Slim 3,Laptops,1,38990,38990,Cash
+INV-00324,28/06/2024,Nagpur,Earbuds,Accessories,1,1499,"₹1,499.00",Card
+INV-00325,28/06/2024,Pune - FC Road,Phone Cover,Accessories,2,299,₹598.00,UPI
+INV-00326,28/06/2024,Nashik,Redmi 13C,Mobiles,1,8999,"₹8,999.00",UPI
+INV-00327,28/06/2024,Nagpur,Nord CE4,Mobiles,1,24999,"₹24,999.00",Card
+INV-00328,29/06/2024,Pune - FC Road,Phone Cover,Accessories,1,299,₹299.00,UPI
+INV-00329,30/06/2024,Pune - FC Road,Phone Cover,Accessories,1,299,₹299.00,UPI
+INV-00330,30/06/2024,Nashik,Earbuds,Accessories,2,1499,"₹2,998.00",Card
+INV-00331,30/06/2024,Pune - Hinjewadi,Redmi 13C,Mobiles,2,8999,"₹17,998.00",UPI
+INV-00332,30/06/2024,Pune - FC Road,Redmi 13C,Mobiles,1,8999,"₹8,999.00",Cash
+INV-00333,01/07/2024,Nagpur,Phone Cover,Accessories,2,299,598,UPI
+INV-00334,01/07/2024,Pune - FC Road,Redmi 13C,Mobiles,3,8999,26997,Card
+INV-00335,01/07/2024,Pune - FC Road,Earbuds,Accessories,1,1499,"₹1,499.00",Card
+INV-00336,01/07/2024,Kolhapur,Nord CE4,Mobiles,1,24999,"₹24,999.00",Card
+INV-00337,02/07/2024,Pune - FC Road,IdeaPad Slim 3,Laptops,1,38990,"₹38,990.00",Cash
+INV-00338,02/07/2024,Nashik,Earbuds,Accessories,1,1499,"₹1,499.00",Card
+INV-00339,03/07/2024,Nashik,Redmi 13C,Mobiles,1,8999,"₹8,999.00",UPI
+INV-00340,03/07/2024,Nashik,Nord CE4,Mobiles,2,24999,"₹49,998.00",UPI
+INV-00341,04/07/2024,Nagpur,Vivobook 15,Laptops,1,42990,"₹42,990.00",Cash
+INV-00342,04/07/2024,Pune - Hinjewadi,Phone Cover,Accessories,1,299,₹299.00,Cash
+INV-00343,05/07/2024,Nagpur,Phone Cover,Accessories,1,299,₹299.00,UPI
+INV-00344,05/07/2024,Kolhapur,Redmi 13C,Mobiles,1,8999,"₹8,999.00",Card
+INV-00345,05/07/2024,Pune - Hinjewadi,Galaxy M15,Mobiles,1,12999,12999,Cash
+INV-00346,05/07/2024,Pune - FC Road,Charger 33W,Accessories,2,899,"₹1,798.00",UPI
+INV-00347,06/07/2024,Nagpur,Vivobook 15,Laptops,1,42990,"₹42,990.00",Cash
+INV-00348,06/07/2024,Nashik,Earbuds,Accessories,1,1499,1499,UPI
+INV-00349,06/07/2024,Nashik,Nord CE4,Mobiles,1,24999,"₹24,999.00",Cash
+INV-00350,06/07/2024,Kolhapur,Phone Cover,Accessories,1,299,299,Card
+INV-00351,07/07/2024,Pune - FC Road,Nord CE4,Mobiles,1,24999,24999,UPI
+INV-00352,07/07/2024,Kolhapur,Nord CE4,Mobiles,1,24999,"₹24,999.00",UPI
+INV-00353,07/07/2024,Pune - Hinjewadi,Galaxy M15,Mobiles,2,12999,"₹25,998.00",Card
+INV-00354,07/07/2024,Pune - Hinjewadi,Charger 33W,Accessories,1,899,₹899.00,Card
+INV-00355,08/07/2024,Nashik,Charger 33W,Accessories,1,899,₹899.00,UPI
+INV-00356,08/07/2024,Kolhapur,Galaxy M15,Mobiles,1,12999,"₹12,999.00",Cash
+INV-00357,08/07/2024,Pune - Hinjewadi,IdeaPad Slim 3,Laptops,3,38990,"₹116,970.00",UPI
+INV-00358,09/07/2024,Kolhapur,Galaxy M15,Mobiles,1,12999,"₹12,999.00",Cash
+INV-00359,09/07/2024,Nashik,Charger 33W,Accessories,1,899,₹899.00,Card
+INV-00360,09/07/2024,Kolhapur,Earbuds,Accessories,1,1499,"₹1,499.00",UPI
+INV-00361,10/07/2024,Pune - FC Road,Galaxy M15,Mobiles,1,12999,12999,UPI
+INV-00362,10/07/2024,Kolhapur,Vivobook 15,Laptops,1,42990,42990,Cash
+INV-00363,10/07/2024,Pune - Hinjewadi,Phone Cover,Accessories,2,299,₹598.00,UPI
+INV-00364,11/07/2024,Pune - FC Road,Phone Cover,Accessories,1,299,₹299.00,Cash
+INV-00365,11/07/2024,Pune - FC Road,Phone Cover,Accessories,2,299,₹598.00,Cash
+INV-00366,11/07/2024,Pune - FC Road,Earbuds,Accessories,1,1499,"₹1,499.00",UPI
+INV-00367,12/07/2024,Pune - FC Road,Earbuds,Accessories,1,1499,"₹1,499.00",UPI
+INV-00368,13/07/2024,Nashik,Vivobook 15,Laptops,2,42990,"₹85,980.00",UPI
+INV-00369,13/07/2024,Kolhapur,Nord CE4,Mobiles,1,24999,24999,UPI
+INV-00370,13/07/2024,Pune - Hinjewadi,Charger 33W,Accessories,1,899,₹899.00,UPI
+INV-00371,13/07/2024,Nagpur,Redmi 13C,Mobiles,1,8999,"₹8,999.00",Card
+INV-00372,13/07/2024,Nashik,Earbuds,Accessories,1,1499,"₹1,499.00",UPI
+INV-00373,13/07/2024,Nashik,Charger 33W,Accessories,1,899,₹899.00,UPI
+INV-00374,13/07/2024,Pune - FC Road,Galaxy M15,Mobiles,1,12999,"₹12,999.00",Card
+INV-00375,14/07/2024,Pune - FC Road,Nord CE4,Mobiles,1,24999,"₹24,999.00",UPI
+INV-00376,15/07/2024,Kolhapur,Galaxy M15,Mobiles,1,12999,"₹12,999.00",Card
+INV-00377,15/07/2024,Nagpur,IdeaPad Slim 3,Laptops,1,38990,"₹38,990.00",UPI
+INV-00378,16/07/2024,Pune - FC Road,Earbuds,Accessories,1,1499,"₹1,499.00",Cash
+INV-00379,16/07/2024,Nashik,Redmi 13C,Mobiles,3,8999,"₹26,997.00",UPI
+INV-00380,17/07/2024,Kolhapur,Galaxy M15,Mobiles,1,12999,"₹12,999.00",Card
+INV-00381,17/07/2024,Pune - Hinjewadi,Charger 33W,Accessories,1,899,₹899.00,Cash
+INV-00382,17/07/2024,Nagpur,Redmi 13C,Mobiles,1,8999,"₹8,999.00",UPI
+INV-00383,17/07/2024,Nagpur,Earbuds,Accessories,1,1499,"₹1,499.00",Card
+INV-00384,18/07/2024,Pune - Hinjewadi,Galaxy M15,Mobiles,1,12999,12999,UPI
+INV-00385,19/07/2024,Pune - Hinjewadi,Galaxy M15,Mobiles,1,12999,"₹12,999.00",UPI
+INV-00386,19/07/2024,Kolhapur,Vivobook 15,Laptops,1,42990,"₹42,990.00",UPI
+INV-00387,19/07/2024,Pune - FC Road,Nord CE4,Mobiles,1,24999,24999,UPI
+INV-00388,19/07/2024,Pune - FC Road,Charger 33W,Accessories,1,899,899,UPI
+INV-00389,20/07/2024,Pune - FC Road,Redmi 13C,Mobiles,1,8999,"₹8,999.00",UPI
+INV-00390,20/07/2024,Pune - FC Road,Galaxy M15,Mobiles,2,12999,25998,Cash
+INV-00391,20/07/2024,Pune - FC Road,Galaxy M15,Mobiles,1,12999,12999,Card
+INV-00392,21/07/2024,Nagpur,Charger 33W,Accessories,1,899,899,UPI
+INV-00393,21/07/2024,Nashik,IdeaPad Slim 3,Laptops,1,38990,"₹38,990.00",Cash
+INV-00394,21/07/2024,Pune - FC Road,IdeaPad Slim 3,Laptops,1,38990,"₹38,990.00",Card
+INV-00395,21/07/2024,Pune - FC Road,Nord CE4,Mobiles,1,24999,"₹24,999.00",UPI
+INV-00396,21/07/2024,Pune - Hinjewadi,Earbuds,Accessories,1,1499,"₹1,499.00",Cash
+INV-00397,22/07/2024,Nagpur,Phone Cover,Accessories,1,299,₹299.00,Card
+INV-00398,22/07/2024,Nashik,Charger 33W,Accessories,2,899,"₹1,798.00",UPI
+INV-00399,22/07/2024,Nagpur,Nord CE4,Mobiles,1,24999,"₹24,999.00",UPI
+INV-00400,22/07/2024,Nagpur,IdeaPad Slim 3,Laptops,1,38990,"₹38,990.00",Cash
+INV-00401,22/07/2024,Kolhapur,Earbuds,Accessories,1,1499,1499,UPI
+INV-00402,23/07/2024,Pune - Hinjewadi,Redmi 13C,Mobiles,1,8999,8999,Cash
+INV-00403,23/07/2024,Nashik,Phone Cover,Accessories,1,299,299,UPI
+INV-00404,23/07/2024,Kolhapur,Earbuds,Accessories,1,1499,"₹1,499.00",UPI
+INV-00405,23/07/2024,Nagpur,Earbuds,Accessories,1,1499,1499,Cash
+INV-00406,23/07/2024,Nashik,Redmi 13C,Mobiles,3,8999,"₹26,997.00",UPI
+INV-00407,24/07/2024,Pune - FC Road,Redmi 13C,Mobiles,1,8999,"₹8,999.00",Card
+INV-00408,24/07/2024,Nashik,Earbuds,Accessories,1,1499,"₹1,499.00",UPI
+INV-00409,24/07/2024,Nagpur,Vivobook 15,Laptops,1,42990,"₹42,990.00",UPI
+INV-00410,24/07/2024,Pune - FC Road,Redmi 13C,Mobiles,1,8999,8999,UPI
+INV-00411,25/07/2024,Pune - FC Road,Charger 33W,Accessories,2,899,"₹1,798.00",Cash
+INV-00412,25/07/2024,Pune - FC Road,Galaxy M15,Mobiles,1,12999,"₹12,999.00",UPI
+INV-00413,25/07/2024,Pune - Hinjewadi,Galaxy M15,Mobiles,1,12999,"₹12,999.00",Card
+INV-00414,26/07/2024,Nagpur,Earbuds,Accessories,1,1499,1499,UPI
+INV-00415,26/07/2024,Pune - FC Road,Charger 33W,Accessories,3,899,"₹2,697.00",Card
+INV-00416,26/07/2024,Pune - FC Road,Vivobook 15,Laptops,1,42990,"₹42,990.00",UPI
+INV-00417,27/07/2024,Nashik,Phone Cover,Accessories,1,299,299,UPI
+INV-00418,27/07/2024,Nagpur,Nord CE4,Mobiles,1,24999,24999,Cash
+INV-00419,27/07/2024,Nashik,Nord CE4,Mobiles,1,24999,24999,UPI
+INV-00420,28/07/2024,Pune - Hinjewadi,Charger 33W,Accessories,1,899,₹899.00,UPI
+INV-00421,28/07/2024,Pune - FC Road,Nord CE4,Mobiles,2,24999,49998,UPI
+INV-00422,28/07/2024,Kolhapur,Nord CE4,Mobiles,2,24999,49998,Card
+INV-00423,28/07/2024,Pune - FC Road,IdeaPad Slim 3,Laptops,1,38990,"₹38,990.00",Cash
+INV-00424,29/07/2024,Pune - FC Road,Phone Cover,Accessories,1,299,₹299.00,Card
+INV-00425,30/07/2024,Pune - Hinjewadi,Vivobook 15,Laptops,1,42990,"₹42,990.00",UPI
+INV-00426,30/07/2024,Nashik,Phone Cover,Accessories,1,299,₹299.00,Card
+INV-00427,30/07/2024,Nagpur,IdeaPad Slim 3,Laptops,1,38990,"₹38,990.00",UPI
+INV-00428,31/07/2024,Pune - Hinjewadi,Redmi 13C,Mobiles,1,8999,"₹8,999.00",UPI
+INV-00429,31/07/2024,Kolhapur,Phone Cover,Accessories,1,299,₹299.00,UPI
+INV-00430,31/07/2024,Nashik,IdeaPad Slim 3,Laptops,2,38990,"₹77,980.00",Cash
+INV-00431,01/08/2024,Pune - Hinjewadi,Nord CE4,Mobiles,1,24999,"₹24,999.00",UPI
+INV-00432,01/08/2024,Pune - FC Road,Earbuds,Accessories,1,1499,"₹1,499.00",Cash
+INV-00433,02/08/2024,Pune - Hinjewadi,Charger 33W,Accessories,1,899,₹899.00,Cash
+INV-00434,02/08/2024,Nagpur,Redmi 13C,Mobiles,3,8999,"₹26,997.00",UPI
+INV-00435,02/08/2024,Nashik,Vivobook 15,Laptops,1,42990,"₹42,990.00",Card
+INV-00436,03/08/2024,Nashik,Phone Cover,Accessories,1,299,₹299.00,UPI
+INV-00437,03/08/2024,Pune - Hinjewadi,IdeaPad Slim 3,Laptops,2,38990,"₹77,980.00",UPI
+INV-00438,03/08/2024,Nashik,Phone Cover,Accessories,1,299,₹299.00,UPI
+INV-00439,03/08/2024,Pune - FC Road,IdeaPad Slim 3,Laptops,1,38990,38990,UPI
+INV-00440,04/08/2024,Nashik,Redmi 13C,Mobiles,1,8999,"₹8,999.00",UPI
+INV-00441,04/08/2024,Kolhapur,Earbuds,Accessories,1,1499,"₹1,499.00",UPI
+INV-00442,04/08/2024,Nagpur,Phone Cover,Accessories,2,299,₹598.00,Cash
+INV-00443,04/08/2024,Pune - FC Road,Phone Cover,Accessories,1,299,299,Cash
+INV-00444,04/08/2024,Pune - FC Road,Phone Cover,Accessories,2,299,598,Cash
+INV-00445,05/08/2024,Pune - FC Road,Earbuds,Accessories,1,1499,1499,Cash
+INV-00446,05/08/2024,Pune - Hinjewadi,Galaxy M15,Mobiles,1,12999,12999,UPI
+INV-00447,05/08/2024,Nashik,Earbuds,Accessories,2,1499,"₹2,998.00",Cash
+INV-00448,05/08/2024,Pune - FC Road,Vivobook 15,Laptops,2,42990,"₹85,980.00",Cash
+INV-00449,05/08/2024,Pune - Hinjewadi,IdeaPad Slim 3,Laptops,1,38990,38990,Card
+INV-00450,06/08/2024,Nashik,IdeaPad Slim 3,Laptops,1,38990,"₹38,990.00",Card
+INV-00451,06/08/2024,Pune - FC Road,Earbuds,Accessories,1,1499,"₹1,499.00",UPI
+INV-00452,06/08/2024,Nashik,Nord CE4,Mobiles,1,24999,24999,UPI
+INV-00453,06/08/2024,Pune - Hinjewadi,Galaxy M15,Mobiles,1,12999,"₹12,999.00",Cash
+INV-00454,07/08/2024,Kolhapur,Earbuds,Accessories,1,1499,"₹1,499.00",UPI
+INV-00455,07/08/2024,Pune - FC Road,Phone Cover,Accessories,1,299,₹299.00,Cash
+INV-00456,07/08/2024,Kolhapur,Nord CE4,Mobiles,1,24999,24999,UPI
+INV-00457,08/08/2024,Nashik,IdeaPad Slim 3,Laptops,2,38990,77980,UPI
+INV-00458,08/08/2024,Nagpur,Galaxy M15,Mobiles,1,12999,"₹12,999.00",UPI
+INV-00459,08/08/2024,Pune - Hinjewadi,Charger 33W,Accessories,3,899,"₹2,697.00",UPI
+INV-00460,08/08/2024,Nagpur,Nord CE4,Mobiles,1,24999,"₹24,999.00",Cash
+INV-00461,09/08/2024,Pune - FC Road,Earbuds,Accessories,2,1499,2998,UPI
+INV-00462,09/08/2024,Nashik,Nord CE4,Mobiles,1,24999,"₹24,999.00",Cash
+INV-00463,09/08/2024,Pune - FC Road,IdeaPad Slim 3,Laptops,1,38990,38990,Cash
+INV-00464,09/08/2024,Pune - FC Road,Redmi 13C,Mobiles,1,8999,"₹8,999.00",Cash
+INV-00465,09/08/2024,Nagpur,Vivobook 15,Laptops,3,42990,"₹128,970.00",UPI
+INV-00466,10/08/2024,Pune - FC Road,Charger 33W,Accessories,2,899,"₹1,798.00",UPI
+INV-00467,10/08/2024,Pune - FC Road,Phone Cover,Accessories,1,299,299,Card
+INV-00468,11/08/2024,Nagpur,Nord CE4,Mobiles,1,24999,"₹24,999.00",UPI
+INV-00469,12/08/2024,Nashik,Earbuds,Accessories,1,1499,1499,UPI
+INV-00470,12/08/2024,Nashik,Galaxy M15,Mobiles,1,12999,12999,UPI
+INV-00471,12/08/2024,Pune - Hinjewadi,Galaxy M15,Mobiles,2,12999,"₹25,998.00",Cash
+INV-00472,12/08/2024,Nashik,Galaxy M15,Mobiles,1,12999,"₹12,999.00",Card
+INV-00473,13/08/2024,Nashik,IdeaPad Slim 3,Laptops,1,38990,"₹38,990.00",Cash
+INV-00474,13/08/2024,Pune - FC Road,Nord CE4,Mobiles,1,24999,24999,UPI
+INV-00475,13/08/2024,Pune - Hinjewadi,Redmi 13C,Mobiles,1,8999,8999,Cash
+INV-00476,13/08/2024,Pune - FC Road,Nord CE4,Mobiles,1,24999,24999,Cash
+INV-00477,13/08/2024,Nagpur,Nord CE4,Mobiles,1,24999,24999,Cash
+INV-00478,14/08/2024,Pune - FC Road,Phone Cover,Accessories,3,299,₹897.00,Cash
+INV-00479,14/08/2024,Nagpur,Redmi 13C,Mobiles,1,8999,"₹8,999.00",Cash
+INV-00480,14/08/2024,Pune - FC Road,Nord CE4,Mobiles,1,24999,24999,UPI
+INV-00481,15/08/2024,Kolhapur,Earbuds,Accessories,1,1499,"₹1,499.00",Cash
+INV-00482,15/08/2024,Nagpur,Earbuds,Accessories,2,1499,2998,UPI
+INV-00483,15/08/2024,Pune - Hinjewadi,Nord CE4,Mobiles,1,24999,24999,Cash
+INV-00484,16/08/2024,Kolhapur,Vivobook 15,Laptops,1,42990,"₹42,990.00",UPI
+INV-00485,16/08/2024,Pune - Hinjewadi,Earbuds,Accessories,1,1499,"₹1,499.00",Cash
+INV-00486,16/08/2024,Pune - Hinjewadi,Nord CE4,Mobiles,1,24999,24999,UPI
+INV-00487,17/08/2024,Nagpur,Earbuds,Accessories,1,1499,"₹1,499.00",Cash
+INV-00488,17/08/2024,Pune - FC Road,Galaxy M15,Mobiles,1,12999,"₹12,999.00",Cash
+INV-00489,17/08/2024,Pune - Hinjewadi,IdeaPad Slim 3,Laptops,2,38990,"₹77,980.00",Card
+INV-00490,17/08/2024,Nashik,IdeaPad Slim 3,Laptops,1,38990,"₹38,990.00",Card
+INV-00491,18/08/2024,Kolhapur,Redmi 13C,Mobiles,2,8999,"₹17,998.00",Cash
+INV-00492,18/08/2024,Kolhapur,Galaxy M15,Mobiles,1,12999,12999,Cash
+INV-00493,18/08/2024,Pune - FC Road,Earbuds,Accessories,1,1499,1499,Cash
+INV-00494,18/08/2024,Pune - Hinjewadi,Nord CE4,Mobiles,1,24999,24999,Card
+INV-00495,19/08/2024,Pune - FC Road,Vivobook 15,Laptops,2,42990,85980,UPI
+INV-00496,19/08/2024,Pune - Hinjewadi,Nord CE4,Mobiles,1,24999,"₹24,999.00",UPI
+INV-00497,19/08/2024,Kolhapur,Phone Cover,Accessories,1,299,₹299.00,Cash
+INV-00498,19/08/2024,Pune - FC Road,Redmi 13C,Mobiles,1,8999,"₹8,999.00",Card
+INV-00499,20/08/2024,Nagpur,Redmi 13C,Mobiles,1,8999,"₹8,999.00",UPI
+INV-00500,20/08/2024,Kolhapur,Charger 33W,Accessories,3,899,"₹2,697.00",UPI
+INV-00501,20/08/2024,Pune - FC Road,Charger 33W,Accessories,1,899,₹899.00,UPI
+INV-00502,20/08/2024,Pune - Hinjewadi,Redmi 13C,Mobiles,1,8999,"₹8,999.00",UPI
+INV-00503,21/08/2024,Kolhapur,Charger 33W,Accessories,1,899,₹899.00,Cash
+INV-00504,21/08/2024,Pune - FC Road,Galaxy M15,Mobiles,1,12999,"₹12,999.00",Card
+INV-00505,21/08/2024,Pune - FC Road,IdeaPad Slim 3,Laptops,2,38990,"₹77,980.00",Cash
+INV-00506,22/08/2024,Pune - FC Road,Phone Cover,Accessories,1,299,₹299.00,UPI
+INV-00507,22/08/2024,Pune - FC Road,Nord CE4,Mobiles,1,24999,24999,Cash
+INV-00508,22/08/2024,Kolhapur,Charger 33W,Accessories,1,899,₹899.00,UPI
+INV-00509,22/08/2024,Nashik,Phone Cover,Accessories,2,299,₹598.00,Card
+INV-00510,23/08/2024,Kolhapur,Charger 33W,Accessories,1,899,₹899.00,Cash
+INV-00511,23/08/2024,Nagpur,Phone Cover,Accessories,2,299,₹598.00,UPI
+INV-00512,23/08/2024,Nagpur,Vivobook 15,Laptops,1,42990,42990,Cash
+INV-00513,23/08/2024,Pune - FC Road,Charger 33W,Accessories,1,899,899,Cash
+INV-00514,24/08/2024,Nashik,Phone Cover,Accessories,1,299,₹299.00,UPI
+INV-00515,24/08/2024,Nagpur,Charger 33W,Accessories,1,899,899,UPI
+INV-00516,24/08/2024,Pune - FC Road,Galaxy M15,Mobiles,2,12999,25998,UPI
+INV-00517,24/08/2024,Nagpur,Charger 33W,Accessories,1,899,₹899.00,Cash
+INV-00518,24/08/2024,Pune - Hinjewadi,Earbuds,Accessories,1,1499,"₹1,499.00",UPI
+INV-00519,25/08/2024,Pune - Hinjewadi,Phone Cover,Accessories,1,299,₹299.00,UPI
+INV-00520,25/08/2024,Pune - FC Road,Phone Cover,Accessories,1,299,₹299.00,UPI
+INV-00521,26/08/2024,Nagpur,Galaxy M15,Mobiles,1,12999,"₹12,999.00",Cash
+INV-00522,26/08/2024,Pune - FC Road,Vivobook 15,Laptops,1,42990,42990,Card
+INV-00523,26/08/2024,Pune - FC Road,IdeaPad Slim 3,Laptops,1,38990,38990,Cash
+INV-00524,26/08/2024,Nagpur,Vivobook 15,Laptops,1,42990,"₹42,990.00",Card
+INV-00525,27/08/2024,Kolhapur,Redmi 13C,Mobiles,1,8999,"₹8,999.00",UPI
+INV-00526,27/08/2024,Nagpur,Vivobook 15,Laptops,1,42990,"₹42,990.00",UPI
+INV-00527,28/08/2024,Kolhapur,Charger 33W,Accessories,1,899,₹899.00,UPI
+INV-00528,28/08/2024,Nagpur,Nord CE4,Mobiles,1,24999,"₹24,999.00",Card
+INV-00529,28/08/2024,Pune - Hinjewadi,IdeaPad Slim 3,Laptops,2,38990,"₹77,980.00",UPI
+INV-00530,28/08/2024,Kolhapur,Phone Cover,Accessories,1,299,₹299.00,Cash
+INV-00531,29/08/2024,Nashik,Earbuds,Accessories,1,1499,1499,UPI
+INV-00532,29/08/2024,Pune - Hinjewadi,Redmi 13C,Mobiles,2,8999,"₹17,998.00",UPI
+INV-00533,30/08/2024,Nagpur,Charger 33W,Accessories,2,899,"₹1,798.00",UPI
+INV-00534,30/08/2024,Pune - Hinjewadi,IdeaPad Slim 3,Laptops,2,38990,"₹77,980.00",UPI
+INV-00535,30/08/2024,Pune - Hinjewadi,Nord CE4,Mobiles,1,24999,"₹24,999.00",Cash
+INV-00536,31/08/2024,Pune - FC Road,Galaxy M15,Mobiles,1,12999,"₹12,999.00",Card
+INV-00537,31/08/2024,Pune - FC Road,Phone Cover,Accessories,1,299,₹299.00,Cash
+INV-00538,31/08/2024,Kolhapur,Vivobook 15,Laptops,1,42990,"₹42,990.00",Cash
+INV-00539,01/09/2024,Pune - Hinjewadi,Nord CE4,Mobiles,1,24999,"₹24,999.00",UPI
+INV-00540,01/09/2024,Pune - FC Road,Nord CE4,Mobiles,2,24999,"₹49,998.00",Card
+INV-00541,01/09/2024,Nashik,Nord CE4,Mobiles,1,24999,24999,Card
+INV-00542,02/09/2024,Pune - FC Road,IdeaPad Slim 3,Laptops,1,38990,38990,UPI
+INV-00543,02/09/2024,Pune - FC Road,IdeaPad Slim 3,Laptops,2,38990,"₹77,980.00",UPI
+INV-00544,02/09/2024,Nagpur,Phone Cover,Accessories,1,299,299,UPI
+INV-00545,02/09/2024,Pune - FC Road,Nord CE4,Mobiles,1,24999,"₹24,999.00",UPI
+INV-00546,02/09/2024,Nagpur,Vivobook 15,Laptops,1,42990,42990,Card
+INV-00547,03/09/2024,Pune - FC Road,Earbuds,Accessories,2,1499,2998,UPI
+INV-00548,03/09/2024,Nagpur,Charger 33W,Accessories,1,899,899,UPI
+INV-00549,03/09/2024,Pune - FC Road,Galaxy M15,Mobiles,1,12999,12999,UPI
+INV-00550,04/09/2024,Nashik,Nord CE4,Mobiles,1,24999,"₹24,999.00",UPI
+INV-00551,04/09/2024,Pune - Hinjewadi,Phone Cover,Accessories,1,299,₹299.00,UPI
+INV-00552,04/09/2024,Nashik,Earbuds,Accessories,1,1499,"₹1,499.00",UPI
+INV-00553,05/09/2024,Kolhapur,Galaxy M15,Mobiles,1,12999,12999,UPI
+INV-00554,05/09/2024,Nashik,Galaxy M15,Mobiles,2,12999,"₹25,998.00",UPI
+INV-00555,05/09/2024,Nagpur,Galaxy M15,Mobiles,1,12999,12999,UPI
+INV-00556,05/09/2024,Kolhapur,Charger 33W,Accessories,1,899,₹899.00,Cash
+INV-00557,06/09/2024,Pune - FC Road,Redmi 13C,Mobiles,1,8999,"₹8,999.00",Cash
+INV-00558,06/09/2024,Pune - Hinjewadi,Galaxy M15,Mobiles,2,12999,25998,UPI
+INV-00559,06/09/2024,Pune - FC Road,Phone Cover,Accessories,1,299,₹299.00,UPI
+INV-00560,06/09/2024,Pune - Hinjewadi,Nord CE4,Mobiles,1,24999,"₹24,999.00",Cash
+INV-00561,07/09/2024,Kolhapur,Phone Cover,Accessories,1,299,₹299.00,Cash
+INV-00562,07/09/2024,Pune - FC Road,Nord CE4,Mobiles,2,24999,"₹49,998.00",UPI
+INV-00563,07/09/2024,Nashik,Redmi 13C,Mobiles,1,8999,"₹8,999.00",UPI
+INV-00564,07/09/2024,Pune - Hinjewadi,Redmi 13C,Mobiles,1,8999,"₹8,999.00",Cash
+INV-00565,08/09/2024,Nashik,Earbuds,Accessories,2,1499,2998,UPI
+INV-00566,08/09/2024,Nagpur,IdeaPad Slim 3,Laptops,1,38990,"₹38,990.00",UPI
+INV-00567,08/09/2024,Nagpur,Earbuds,Accessories,1,1499,"₹1,499.00",UPI
+INV-00568,08/09/2024,Kolhapur,Nord CE4,Mobiles,1,24999,"₹24,999.00",UPI
+INV-00569,09/09/2024,Nagpur,Earbuds,Accessories,1,1499,"₹1,499.00",UPI
+INV-00570,09/09/2024,Pune - FC Road,Earbuds,Accessories,1,1499,1499,UPI
+INV-00571,09/09/2024,Nashik,Charger 33W,Accessories,1,899,899,UPI
+INV-00572,10/09/2024,Pune - FC Road,Galaxy M15,Mobiles,1,12999,12999,UPI
+INV-00573,10/09/2024,Kolhapur,Galaxy M15,Mobiles,1,12999,"₹12,999.00",Cash
+INV-00574,10/09/2024,Pune - Hinjewadi,Earbuds,Accessories,3,1499,4497,Card
+INV-00575,10/09/2024,Nashik,Charger 33W,Accessories,2,899,1798,UPI
+INV-00576,10/09/2024,Pune - FC Road,IdeaPad Slim 3,Laptops,2,38990,77980,Cash
+INV-00577,10/09/2024,Pune - FC Road,Charger 33W,Accessories,1,899,899,Cash
+INV-00578,11/09/2024,Nashik,Vivobook 15,Laptops,2,42990,85980,Card
+INV-00579,11/09/2024,Pune - FC Road,Nord CE4,Mobiles,1,24999,24999,UPI
+INV-00580,11/09/2024,Pune - FC Road,Galaxy M15,Mobiles,1,12999,12999,Card
+INV-00581,11/09/2024,Kolhapur,Charger 33W,Accessories,1,899,899,UPI
+INV-00582,12/09/2024,Pune - Hinjewadi,Phone Cover,Accessories,1,299,₹299.00,UPI
+INV-00583,12/09/2024,Nashik,Nord CE4,Mobiles,2,24999,"₹49,998.00",Card
+INV-00584,13/09/2024,Kolhapur,Earbuds,Accessories,1,1499,"₹1,499.00",Card
+INV-00585,13/09/2024,Nashik,Nord CE4,Mobiles,1,24999,"₹24,999.00",UPI
+INV-00586,13/09/2024,Pune - FC Road,Galaxy M15,Mobiles,1,12999,"₹12,999.00",Cash
+INV-00587,13/09/2024,Pune - FC Road,Galaxy M15,Mobiles,1,12999,"₹12,999.00",UPI
+INV-00588,13/09/2024,Pune - Hinjewadi,Earbuds,Accessories,1,1499,1499,Cash
+INV-00589,14/09/2024,Pune - Hinjewadi,Nord CE4,Mobiles,2,24999,49998,Cash
+INV-00590,14/09/2024,Pune - Hinjewadi,IdeaPad Slim 3,Laptops,2,38990,77980,UPI
+INV-00591,14/09/2024,Nashik,Redmi 13C,Mobiles,1,8999,"₹8,999.00",Cash
+INV-00592,14/09/2024,Nagpur,Phone Cover,Accessories,1,299,₹299.00,Card
+INV-00593,14/09/2024,Nashik,Galaxy M15,Mobiles,1,12999,"₹12,999.00",Card
+INV-00594,15/09/2024,Nashik,Galaxy M15,Mobiles,1,12999,"₹12,999.00",Card
+INV-00595,15/09/2024,Pune - Hinjewadi,IdeaPad Slim 3,Laptops,2,38990,"₹77,980.00",UPI
+INV-00596,15/09/2024,Pune - Hinjewadi,Nord CE4,Mobiles,1,24999,"₹24,999.00",UPI
+
+INV-00597,16/09/2024,Kolhapur,Galaxy M15,Mobiles,1,12999,"₹12,999.00",Cash
+INV-00598,16/09/2024,Kolhapur,Nord CE4,Mobiles,2,24999,"₹49,998.00",UPI
+INV-00599,16/09/2024,Pune - FC Road,Phone Cover,Accessories,3,299,₹897.00,UPI
+INV-00600,17/09/2024,Nashik,Galaxy M15,Mobiles,1,12999,12999,Card
+INV-00601,17/09/2024,Pune - Hinjewadi,Phone Cover,Accessories,1,299,299,Card
+INV-00602,18/09/2024,Pune - FC Road,Redmi 13C,Mobiles,1,8999,8999,Cash
+INV-00603,18/09/2024,Nashik,Earbuds,Accessories,1,1499,1499,Card
+INV-00604,18/09/2024,Pune - Hinjewadi,Charger 33W,Accessories,3,899,"₹2,697.00",Card
+INV-00605,18/09/2024,Nashik,Galaxy M15,Mobiles,2,12999,"₹25,998.00",Cash
+INV-00606,19/09/2024,Pune - FC Road,Galaxy M15,Mobiles,1,12999,"₹12,999.00",Card
+INV-00607,19/09/2024,Pune - Hinjewadi,Charger 33W,Accessories,1,899,899,UPI
+INV-00608,20/09/2024,Pune - Hinjewadi,Phone Cover,Accessories,1,299,₹299.00,Card
+INV-00609,20/09/2024,Pune - Hinjewadi,Charger 33W,Accessories,2,899,"₹1,798.00",UPI
+INV-00610,20/09/2024,Kolhapur,Nord CE4,Mobiles,1,24999,"₹24,999.00",Cash
+INV-00611,21/09/2024,Nashik,IdeaPad Slim 3,Laptops,2,38990,"₹77,980.00",Card
+INV-00612,21/09/2024,Nashik,Phone Cover,Accessories,1,299,₹299.00,UPI
+INV-00613,21/09/2024,Nagpur,Charger 33W,Accessories,2,899,1798,Card
+INV-00614,21/09/2024,Nagpur,Galaxy M15,Mobiles,1,12999,"₹12,999.00",Card
+INV-00615,21/09/2024,Pune - FC Road,Charger 33W,Accessories,1,899,₹899.00,Card
+INV-00616,22/09/2024,Nashik,Earbuds,Accessories,1,1499,"₹1,499.00",Cash
+INV-00617,22/09/2024,Pune - FC Road,Phone Cover,Accessories,1,299,299,UPI
+INV-00618,22/09/2024,Nagpur,Charger 33W,Accessories,2,899,1798,Card
+INV-00619,22/09/2024,Pune - Hinjewadi,IdeaPad Slim 3,Laptops,1,38990,38990,Cash
+INV-00620,23/09/2024,Nashik,Phone Cover,Accessories,1,299,₹299.00,UPI
+INV-00621,23/09/2024,Nagpur,Galaxy M15,Mobiles,1,12999,12999,Cash
+INV-00622,23/09/2024,Pune - Hinjewadi,Nord CE4,Mobiles,1,24999,24999,UPI
+INV-00623,23/09/2024,Kolhapur,Earbuds,Accessories,1,1499,"₹1,499.00",UPI
+INV-00624,24/09/2024,Kolhapur,Redmi 13C,Mobiles,1,8999,8999,UPI
+INV-00625,24/09/2024,Nashik,Redmi 13C,Mobiles,1,8999,8999,UPI
+INV-00626,24/09/2024,Pune - Hinjewadi,Redmi 13C,Mobiles,1,8999,"₹8,999.00",UPI
+INV-00627,24/09/2024,Pune - Hinjewadi,Vivobook 15,Laptops,1,42990,"₹42,990.00",Card
+INV-00628,24/09/2024,Pune - Hinjewadi,Redmi 13C,Mobiles,2,8999,17998,Cash
+INV-00629,24/09/2024,Kolhapur,Galaxy M15,Mobiles,1,12999,"₹12,999.00",Card
+INV-00630,25/09/2024,Pune - FC Road,Nord CE4,Mobiles,1,24999,"₹24,999.00",UPI
+INV-00631,25/09/2024,Nagpur,Nord CE4,Mobiles,1,24999,24999,UPI
+INV-00632,25/09/2024,Kolhapur,Earbuds,Accessories,1,1499,1499,UPI
+INV-00633,25/09/2024,Pune - FC Road,IdeaPad Slim 3,Laptops,1,38990,"₹38,990.00",Cash
+INV-00634,26/09/2024,Pune - FC Road,Charger 33W,Accessories,3,899,"₹2,697.00",UPI
+INV-00635,26/09/2024,Pune - Hinjewadi,Charger 33W,Accessories,2,899,1798,UPI
+INV-00636,27/09/2024,Pune - Hinjewadi,Redmi 13C,Mobiles,1,8999,8999,UPI
+INV-00637,27/09/2024,Pune - FC Road,Vivobook 15,Laptops,1,42990,42990,UPI
+INV-00638,27/09/2024,Pune - FC Road,Charger 33W,Accessories,1,899,₹899.00,UPI
+INV-00639,28/09/2024,Pune - Hinjewadi,Nord CE4,Mobiles,1,24999,24999,Card
+INV-00640,28/09/2024,Nashik,Redmi 13C,Mobiles,1,8999,8999,UPI
+INV-00641,28/09/2024,Kolhapur,Redmi 13C,Mobiles,1,8999,"₹8,999.00",UPI
+INV-00642,28/09/2024,Pune - Hinjewadi,Vivobook 15,Laptops,1,42990,42990,UPI
+INV-00643,29/09/2024,Pune - FC Road,Redmi 13C,Mobiles,2,8999,"₹17,998.00",UPI
+INV-00644,29/09/2024,Nashik,Vivobook 15,Laptops,1,42990,"₹42,990.00",Card
+INV-00645,29/09/2024,Pune - Hinjewadi,Phone Cover,Accessories,1,299,₹299.00,Card
+INV-00646,30/09/2024,Pune - FC Road,Vivobook 15,Laptops,1,42990,"₹42,990.00",Card
+INV-00647,30/09/2024,Kolhapur,Earbuds,Accessories,1,1499,1499,UPI
+INV-00648,01/10/2024,Nagpur,Nord CE4,Mobiles,2,24999,"₹49,998.00",UPI
+INV-00649,01/10/2024,Pune - FC Road,Redmi 13C,Mobiles,2,8999,"₹17,998.00",UPI
+INV-00650,01/10/2024,Nashik,IdeaPad Slim 3,Laptops,1,38990,"₹38,990.00",Card
+INV-00651,02/10/2024,Pune - FC Road,Redmi 13C,Mobiles,1,8999,8999,UPI
+INV-00652,02/10/2024,Pune - Hinjewadi,Earbuds,Accessories,1,1499,"₹1,499.00",Card
+INV-00653,02/10/2024,Nashik,IdeaPad Slim 3,Laptops,1,38990,"₹38,990.00",UPI
+INV-00654,02/10/2024,Nashik,Phone Cover,Accessories,1,299,299,UPI
+INV-00655,02/10/2024,Pune - FC Road,Phone Cover,Accessories,1,299,₹299.00,UPI
+INV-00656,02/10/2024,Pune - FC Road,Nord CE4,Mobiles,2,24999,"₹49,998.00",UPI
+INV-00657,02/10/2024,Pune - Hinjewadi,Earbuds,Accessories,1,1499,"₹1,499.00",UPI
+INV-00658,03/10/2024,Pune - FC Road,Redmi 13C,Mobiles,2,8999,17998,Cash
+INV-00659,03/10/2024,Nashik,Galaxy M15,Mobiles,1,12999,"₹12,999.00",Cash
+INV-00660,03/10/2024,Nashik,Earbuds,Accessories,1,1499,"₹1,499.00",UPI
+INV-00661,03/10/2024,Nashik,Charger 33W,Accessories,3,899,2697,UPI
+INV-00662,03/10/2024,Nagpur,IdeaPad Slim 3,Laptops,2,38990,77980,UPI
+INV-00663,03/10/2024,Nagpur,Earbuds,Accessories,2,1499,"₹2,998.00",UPI
+INV-00664,03/10/2024,Pune - FC Road,Charger 33W,Accessories,1,899,899,Cash
+INV-00665,03/10/2024,Pune - Hinjewadi,Earbuds,Accessories,1,1499,"₹1,499.00",Card
+INV-00666,04/10/2024,Pune - Hinjewadi,Vivobook 15,Laptops,1,42990,"₹42,990.00",UPI
+INV-00667,04/10/2024,Pune - Hinjewadi,Nord CE4,Mobiles,2,24999,49998,UPI
+INV-00668,04/10/2024,Nagpur,IdeaPad Slim 3,Laptops,1,38990,"₹38,990.00",Cash
+INV-00669,04/10/2024,Kolhapur,Galaxy M15,Mobiles,1,12999,"₹12,999.00",UPI
+INV-00670,04/10/2024,Kolhapur,Redmi 13C,Mobiles,1,8999,"₹8,999.00",Card
+INV-00671,04/10/2024,Nagpur,IdeaPad Slim 3,Laptops,1,38990,"₹38,990.00",UPI
+INV-00672,04/10/2024,Pune - FC Road,Charger 33W,Accessories,1,899,899,Card
+INV-00673,05/10/2024,Nagpur,Earbuds,Accessories,1,1499,1499,UPI
+INV-00674,05/10/2024,Nashik,Redmi 13C,Mobiles,1,8999,8999,UPI
+INV-00675,05/10/2024,Pune - FC Road,Phone Cover,Accessories,1,299,₹299.00,UPI
+INV-00676,06/10/2024,Kolhapur,Nord CE4,Mobiles,1,24999,"₹24,999.00",Cash
+INV-00677,06/10/2024,Pune - Hinjewadi,Vivobook 15,Laptops,1,42990,"₹42,990.00",Card
+INV-00678,06/10/2024,Pune - FC Road,Earbuds,Accessories,1,1499,1499,Card
+INV-00679,06/10/2024,Pune - FC Road,Redmi 13C,Mobiles,1,8999,8999,UPI
+INV-00680,06/10/2024,Nagpur,Phone Cover,Accessories,1,299,₹299.00,UPI
+INV-00681,06/10/2024,Pune - Hinjewadi,IdeaPad Slim 3,Laptops,1,38990,"₹38,990.00",Cash
+INV-00682,07/10/2024,Pune - FC Road,Redmi 13C,Mobiles,1,8999,8999,Cash
+INV-00683,07/10/2024,Pune - FC Road,Phone Cover,Accessories,1,299,₹299.00,Cash
+INV-00684,07/10/2024,Nashik,IdeaPad Slim 3,Laptops,2,38990,"₹77,980.00",UPI
+INV-00685,07/10/2024,Nashik,Nord CE4,Mobiles,1,24999,"₹24,999.00",UPI
+INV-00686,07/10/2024,Nagpur,IdeaPad Slim 3,Laptops,1,38990,"₹38,990.00",UPI
+INV-00687,07/10/2024,Pune - FC Road,Earbuds,Accessories,1,1499,1499,Card
+INV-00688,07/10/2024,Nagpur,Redmi 13C,Mobiles,1,8999,"₹8,999.00",UPI
+INV-00689,08/10/2024,Pune - FC Road,Earbuds,Accessories,1,1499,1499,UPI
+INV-00690,08/10/2024,Pune - FC Road,Earbuds,Accessories,2,1499,"₹2,998.00",UPI
+INV-00691,08/10/2024,Pune - Hinjewadi,Galaxy M15,Mobiles,1,12999,"₹12,999.00",UPI
+INV-00692,08/10/2024,Nashik,Redmi 13C,Mobiles,1,8999,"₹8,999.00",Card
+INV-00693,08/10/2024,Pune - FC Road,Galaxy M15,Mobiles,1,12999,"₹12,999.00",Cash
+INV-00694,08/10/2024,Kolhapur,Redmi 13C,Mobiles,1,8999,"₹8,999.00",UPI
+INV-00695,09/10/2024,Pune - FC Road,Galaxy M15,Mobiles,1,12999,"₹12,999.00",Cash
+INV-00696,09/10/2024,Pune - FC Road,Nord CE4,Mobiles,3,24999,"₹74,997.00",UPI
+INV-00697,09/10/2024,Nashik,Phone Cover,Accessories,2,299,₹598.00,UPI
+INV-00698,09/10/2024,Pune - FC Road,Earbuds,Accessories,1,1499,"₹1,499.00",Cash
+INV-00699,09/10/2024,Pune - Hinjewadi,Galaxy M15,Mobiles,1,12999,12999,UPI
+INV-00700,09/10/2024,Pune - FC Road,Earbuds,Accessories,1,1499,1499,UPI
+INV-00701,09/10/2024,Pune - FC Road,Vivobook 15,Laptops,1,42990,"₹42,990.00",Cash
+INV-00702,09/10/2024,Pune - FC Road,Earbuds,Accessories,1,1499,"₹1,499.00",Card
+INV-00703,09/10/2024,Nagpur,Galaxy M15,Mobiles,1,12999,12999,UPI
+INV-00704,10/10/2024,Pune - FC Road,Earbuds,Accessories,1,1499,1499,Cash
+INV-00705,10/10/2024,Pune - FC Road,Redmi 13C,Mobiles,1,8999,"₹8,999.00",Cash
+INV-00706,10/10/2024,Nashik,Earbuds,Accessories,2,1499,"₹2,998.00",Cash
+INV-00707,10/10/2024,Pune - FC Road,Charger 33W,Accessories,1,899,899,UPI
+INV-00708,10/10/2024,Pune - FC Road,Charger 33W,Accessories,3,899,"₹2,697.00",UPI
+INV-00709,10/10/2024,Pune - FC Road,Earbuds,Accessories,1,1499,"₹1,499.00",Card
+INV-00710,11/10/2024,Nagpur,Charger 33W,Accessories,2,899,"₹1,798.00",Cash
+INV-00711,11/10/2024,Nagpur,Vivobook 15,Laptops,1,42990,"₹42,990.00",UPI
+INV-00712,11/10/2024,Nagpur,IdeaPad Slim 3,Laptops,1,38990,38990,Card
+INV-00713,11/10/2024,Nashik,Galaxy M15,Mobiles,2,12999,25998,UPI
+INV-00714,11/10/2024,Nagpur,Galaxy M15,Mobiles,1,12999,"₹12,999.00",UPI
+INV-00715,11/10/2024,Pune - FC Road,Nord CE4,Mobiles,2,24999,"₹49,998.00",Cash
+INV-00716,12/10/2024,Nagpur,Vivobook 15,Laptops,1,42990,"₹42,990.00",Card
+INV-00717,12/10/2024,Pune - Hinjewadi,Galaxy M15,Mobiles,1,12999,"₹12,999.00",UPI
+INV-00718,12/10/2024,Pune - Hinjewadi,Charger 33W,Accessories,1,899,₹899.00,UPI
+INV-00719,12/10/2024,Pune - FC Road,Charger 33W,Accessories,3,899,2697,Cash
+INV-00720,12/10/2024,Pune - FC Road,Galaxy M15,Mobiles,1,12999,"₹12,999.00",UPI
+INV-00721,13/10/2024,Pune - Hinjewadi,IdeaPad Slim 3,Laptops,1,38990,"₹38,990.00",Card
+INV-00722,13/10/2024,Nashik,Charger 33W,Accessories,1,899,899,Cash
+INV-00723,13/10/2024,Nashik,Galaxy M15,Mobiles,1,12999,12999,UPI
+INV-00724,13/10/2024,Nagpur,Redmi 13C,Mobiles,3,8999,26997,UPI
+INV-00725,13/10/2024,Pune - Hinjewadi,Phone Cover,Accessories,1,299,299,Cash
+INV-00726,14/10/2024,Nashik,Galaxy M15,Mobiles,2,12999,25998,UPI
+INV-00727,14/10/2024,Pune - FC Road,Vivobook 15,Laptops,1,42990,"₹42,990.00",UPI
+INV-00728,14/10/2024,Pune - FC Road,Earbuds,Accessories,1,1499,"₹1,499.00",Cash
+INV-00729,14/10/2024,Kolhapur,IdeaPad Slim 3,Laptops,1,38990,"₹38,990.00",UPI
+INV-00730,14/10/2024,Pune - FC Road,Galaxy M15,Mobiles,1,12999,"₹12,999.00",Card
+INV-00731,14/10/2024,Pune - FC Road,Vivobook 15,Laptops,1,42990,"₹42,990.00",UPI
+INV-00732,15/10/2024,Nagpur,Redmi 13C,Mobiles,1,8999,"₹8,999.00",Cash
+INV-00733,15/10/2024,Kolhapur,Galaxy M15,Mobiles,1,12999,"₹12,999.00",UPI
+INV-00734,15/10/2024,Pune - FC Road,Phone Cover,Accessories,1,299,₹299.00,Cash
+INV-00735,15/10/2024,Pune - FC Road,Charger 33W,Accessories,1,899,₹899.00,Card
+INV-00736,15/10/2024,Pune - Hinjewadi,Earbuds,Accessories,1,1499,1499,Card
+INV-00737,15/10/2024,Nagpur,Redmi 13C,Mobiles,2,8999,"₹17,998.00",Card
+INV-00738,16/10/2024,Pune - FC Road,Nord CE4,Mobiles,1,24999,"₹24,999.00",UPI
+INV-00739,16/10/2024,Pune - Hinjewadi,Galaxy M15,Mobiles,1,12999,12999,UPI
+INV-00740,16/10/2024,Kolhapur,IdeaPad Slim 3,Laptops,3,38990,116970,UPI
+INV-00741,16/10/2024,Nagpur,Redmi 13C,Mobiles,1,8999,"₹8,999.00",Cash
+INV-00742,16/10/2024,Nashik,Nord CE4,Mobiles,1,24999,"₹24,999.00",UPI
+INV-00743,16/10/2024,Kolhapur,Galaxy M15,Mobiles,1,12999,"₹12,999.00",UPI
+INV-00744,16/10/2024,Nagpur,Earbuds,Accessories,1,1499,1499,Cash
+INV-00745,17/10/2024,Pune - FC Road,Charger 33W,Accessories,1,899,899,UPI
+INV-00746,17/10/2024,Nashik,Charger 33W,Accessories,1,899,₹899.00,UPI
+INV-00747,17/10/2024,Nagpur,Galaxy M15,Mobiles,2,12999,"₹25,998.00",Card
+INV-00748,17/10/2024,Pune - FC Road,Phone Cover,Accessories,2,299,₹598.00,Card
+INV-00749,17/10/2024,Kolhapur,Galaxy M15,Mobiles,1,12999,12999,UPI
+INV-00750,17/10/2024,Pune - FC Road,Nord CE4,Mobiles,1,24999,"₹24,999.00",Cash
+INV-00751,17/10/2024,Nagpur,Redmi 13C,Mobiles,1,8999,"₹8,999.00",UPI
+INV-00752,17/10/2024,Pune - FC Road,Nord CE4,Mobiles,1,24999,"₹24,999.00",UPI
+INV-00753,18/10/2024,Pune - Hinjewadi,Redmi 13C,Mobiles,1,8999,8999,Cash
+INV-00754,18/10/2024,Pune - FC Road,Redmi 13C,Mobiles,1,8999,"₹8,999.00",Card
+INV-00755,18/10/2024,Pune - Hinjewadi,Earbuds,Accessories,1,1499,"₹1,499.00",UPI
+INV-00756,18/10/2024,Pune - Hinjewadi,Earbuds,Accessories,1,1499,1499,Cash
+INV-00757,18/10/2024,Kolhapur,Earbuds,Accessories,1,1499,"₹1,499.00",UPI
+INV-00758,18/10/2024,Nagpur,Vivobook 15,Laptops,1,42990,42990,UPI
+INV-00759,18/10/2024,Nashik,Earbuds,Accessories,2,1499,2998,UPI
+INV-00760,18/10/2024,Kolhapur,Charger 33W,Accessories,1,899,899,Cash
+INV-00761,19/10/2024,Pune - Hinjewadi,Galaxy M15,Mobiles,2,12999,"₹25,998.00",Cash
+INV-00762,19/10/2024,Pune - FC Road,Charger 33W,Accessories,1,899,₹899.00,Card
+INV-00763,19/10/2024,Kolhapur,Phone Cover,Accessories,1,299,₹299.00,UPI
+INV-00764,19/10/2024,Pune - FC Road,IdeaPad Slim 3,Laptops,1,38990,38990,Cash
+INV-00765,20/10/2024,Pune - FC Road,Nord CE4,Mobiles,1,24999,"₹24,999.00",UPI
+INV-00766,20/10/2024,Nagpur,Earbuds,Accessories,2,1499,2998,UPI
+INV-00767,20/10/2024,Pune - Hinjewadi,Phone Cover,Accessories,3,299,897,Card
+INV-00768,20/10/2024,Pune - FC Road,Earbuds,Accessories,1,1499,"₹1,499.00",UPI
+INV-00769,21/10/2024,Pune - Hinjewadi,Redmi 13C,Mobiles,2,8999,"₹17,998.00",UPI
+INV-00770,21/10/2024,Pune - Hinjewadi,Earbuds,Accessories,1,1499,"₹1,499.00",Card
+INV-00771,21/10/2024,Nashik,Vivobook 15,Laptops,1,42990,42990,Cash
+INV-00772,21/10/2024,Kolhapur,Vivobook 15,Laptops,1,42990,"₹42,990.00",UPI
+INV-00773,21/10/2024,Pune - FC Road,Charger 33W,Accessories,1,899,899,UPI
+INV-00774,21/10/2024,Nagpur,Galaxy M15,Mobiles,2,12999,"₹25,998.00",UPI
+INV-00775,21/10/2024,Pune - Hinjewadi,Phone Cover,Accessories,1,299,299,UPI
+INV-00776,21/10/2024,Pune - Hinjewadi,Galaxy M15,Mobiles,2,12999,25998,UPI
+INV-00777,21/10/2024,Kolhapur,Phone Cover,Accessories,2,299,₹598.00,Card
+INV-00778,21/10/2024,Pune - FC Road,Nord CE4,Mobiles,1,24999,24999,Cash
+INV-00779,22/10/2024,Nashik,Vivobook 15,Laptops,1,42990,"₹42,990.00",UPI
+INV-00780,22/10/2024,Nagpur,Charger 33W,Accessories,3,899,"₹2,697.00",UPI
+INV-00781,22/10/2024,Nagpur,Nord CE4,Mobiles,1,24999,24999,Cash
+INV-00782,22/10/2024,Pune - Hinjewadi,Redmi 13C,Mobiles,1,8999,"₹8,999.00",UPI
+INV-00783,22/10/2024,Nashik,Earbuds,Accessories,1,1499,"₹1,499.00",UPI
+INV-00784,22/10/2024,Pune - FC Road,Nord CE4,Mobiles,1,24999,"₹24,999.00",UPI
+INV-00785,22/10/2024,Nagpur,Charger 33W,Accessories,1,899,899,UPI
+INV-00786,22/10/2024,Nagpur,Earbuds,Accessories,1,1499,"₹1,499.00",UPI
+INV-00787,22/10/2024,Pune - FC Road,Earbuds,Accessories,3,1499,4497,Card
+INV-00788,23/10/2024,Pune - Hinjewadi,Phone Cover,Accessories,1,299,299,UPI
+INV-00789,23/10/2024,Pune - FC Road,Earbuds,Accessories,1,1499,"₹1,499.00",Card
+INV-00790,23/10/2024,Nashik,Galaxy M15,Mobiles,1,12999,"₹12,999.00",Card
+INV-00791,23/10/2024,Nagpur,Earbuds,Accessories,3,1499,"₹4,497.00",Cash
+INV-00792,23/10/2024,Pune - Hinjewadi,Charger 33W,Accessories,1,899,₹899.00,UPI
+INV-00793,23/10/2024,Pune - Hinjewadi,Galaxy M15,Mobiles,1,12999,"₹12,999.00",Card
+INV-00794,23/10/2024,Pune - Hinjewadi,Phone Cover,Accessories,1,299,299,UPI
+INV-00795,24/10/2024,Kolhapur,Earbuds,Accessories,1,1499,1499,Card
+INV-00796,24/10/2024,Nashik,Nord CE4,Mobiles,1,24999,"₹24,999.00",Card
+INV-00797,24/10/2024,Pune - FC Road,Charger 33W,Accessories,2,899,"₹1,798.00",Card
+INV-00798,24/10/2024,Kolhapur,Nord CE4,Mobiles,1,24999,"₹24,999.00",Cash
+INV-00799,25/10/2024,Kolhapur,Nord CE4,Mobiles,1,24999,24999,UPI
+INV-00800,25/10/2024,Nashik,Phone Cover,Accessories,2,299,598,UPI
+INV-00801,25/10/2024,Pune - FC Road,Redmi 13C,Mobiles,1,8999,"₹8,999.00",UPI
+INV-00802,25/10/2024,Pune - Hinjewadi,Redmi 13C,Mobiles,1,8999,8999,Cash
+INV-00803,25/10/2024,Kolhapur,Redmi 13C,Mobiles,1,8999,"₹8,999.00",Card
+INV-00804,25/10/2024,Nagpur,Galaxy M15,Mobiles,1,12999,"₹12,999.00",Cash
+INV-00805,25/10/2024,Nashik,Galaxy M15,Mobiles,1,12999,12999,UPI
+INV-00806,26/10/2024,Pune - FC Road,Earbuds,Accessories,2,1499,"₹2,998.00",UPI
+INV-00807,26/10/2024,Pune - FC Road,Redmi 13C,Mobiles,1,8999,"₹8,999.00",Cash
+INV-00808,26/10/2024,Pune - FC Road,Nord CE4,Mobiles,2,24999,"₹49,998.00",UPI
+INV-00809,26/10/2024,Nagpur,Earbuds,Accessories,1,1499,"₹1,499.00",Card
+INV-00810,26/10/2024,Nashik,Nord CE4,Mobiles,2,24999,49998,Cash
+INV-00811,26/10/2024,Pune - Hinjewadi,Redmi 13C,Mobiles,1,8999,"₹8,999.00",UPI
+INV-00812,27/10/2024,Pune - Hinjewadi,Redmi 13C,Mobiles,1,8999,"₹8,999.00",UPI
+INV-00813,27/10/2024,Pune - Hinjewadi,Galaxy M15,Mobiles,1,12999,"₹12,999.00",Card
+INV-00814,27/10/2024,Nagpur,IdeaPad Slim 3,Laptops,1,38990,38990,UPI
+INV-00815,27/10/2024,Pune - Hinjewadi,Nord CE4,Mobiles,1,24999,"₹24,999.00",UPI
+INV-00816,27/10/2024,Pune - Hinjewadi,Earbuds,Accessories,1,1499,"₹1,499.00",UPI
+INV-00817,27/10/2024,Pune - FC Road,IdeaPad Slim 3,Laptops,1,38990,"₹38,990.00",UPI
+INV-00818,27/10/2024,Nagpur,Phone Cover,Accessories,1,299,₹299.00,Card
+INV-00819,27/10/2024,Pune - Hinjewadi,Earbuds,Accessories,1,1499,1499,Card
+INV-00820,27/10/2024,Pune - FC Road,IdeaPad Slim 3,Laptops,1,38990,"₹38,990.00",UPI
+INV-00821,28/10/2024,Nagpur,Phone Cover,Accessories,1,299,₹299.00,Cash
+INV-00822,28/10/2024,Pune - Hinjewadi,Charger 33W,Accessories,1,899,899,Cash
+INV-00823,28/10/2024,Pune - FC Road,IdeaPad Slim 3,Laptops,1,38990,38990,Card
+INV-00824,28/10/2024,Pune - Hinjewadi,Phone Cover,Accessories,1,299,₹299.00,UPI
+INV-00825,28/10/2024,Pune - FC Road,Redmi 13C,Mobiles,1,8999,"₹8,999.00",Card
+INV-00826,28/10/2024,Pune - Hinjewadi,Nord CE4,Mobiles,2,24999,"₹49,998.00",Cash
+INV-00827,28/10/2024,Pune - FC Road,Galaxy M15,Mobiles,2,12999,"₹25,998.00",Cash
+INV-00828,28/10/2024,Pune - Hinjewadi,Galaxy M15,Mobiles,1,12999,"₹12,999.00",Card
+INV-00829,29/10/2024,Pune - Hinjewadi,Phone Cover,Accessories,2,299,598,Cash
+INV-00830,29/10/2024,Nagpur,Nord CE4,Mobiles,1,24999,"₹24,999.00",UPI
+INV-00831,29/10/2024,Nashik,Charger 33W,Accessories,1,899,899,UPI
+INV-00832,30/10/2024,Pune - Hinjewadi,Vivobook 15,Laptops,2,42990,"₹85,980.00",UPI
+INV-00833,30/10/2024,Nagpur,Redmi 13C,Mobiles,1,8999,"₹8,999.00",UPI
+INV-00834,30/10/2024,Kolhapur,Charger 33W,Accessories,2,899,"₹1,798.00",UPI
+INV-00835,30/10/2024,Kolhapur,Phone Cover,Accessories,1,299,₹299.00,UPI
+INV-00836,31/10/2024,Pune - FC Road,Earbuds,Accessories,1,1499,1499,Cash
+INV-00837,31/10/2024,Nagpur,IdeaPad Slim 3,Laptops,1,38990,"₹38,990.00",Card
+INV-00838,31/10/2024,Nashik,Galaxy M15,Mobiles,2,12999,25998,Card
+INV-00839,31/10/2024,Pune - FC Road,Galaxy M15,Mobiles,1,12999,"₹12,999.00",Cash
+INV-00840,31/10/2024,Kolhapur,Nord CE4,Mobiles,1,24999,"₹24,999.00",UPI
+INV-00841,31/10/2024,Pune - Hinjewadi,Vivobook 15,Laptops,1,42990,"₹42,990.00",Card
+INV-00842,31/10/2024,Pune - FC Road,Phone Cover,Accessories,1,299,₹299.00,Card
+INV-00843,31/10/2024,Pune - Hinjewadi,IdeaPad Slim 3,Laptops,1,38990,"₹38,990.00",UPI
+INV-00844,31/10/2024,Kolhapur,Redmi 13C,Mobiles,1,8999,"₹8,999.00",Card
+INV-00845,31/10/2024,Nashik,Phone Cover,Accessories,1,299,299,Card
+INV-00846,01/11/2024,Nashik,Phone Cover,Accessories,1,299,₹299.00,Cash
+INV-00847,01/11/2024,Pune - FC Road,Nord CE4,Mobiles,1,24999,24999,UPI
+INV-00848,01/11/2024,Pune - FC Road,Redmi 13C,Mobiles,1,8999,"₹8,999.00",UPI
+INV-00849,01/11/2024,Pune - FC Road,Phone Cover,Accessories,1,299,₹299.00,UPI
+INV-00850,01/11/2024,Kolhapur,Galaxy M15,Mobiles,1,12999,"₹12,999.00",UPI
+INV-00851,01/11/2024,Nagpur,Charger 33W,Accessories,2,899,"₹1,798.00",UPI
+INV-00852,01/11/2024,Pune - FC Road,Earbuds,Accessories,2,1499,"₹2,998.00",UPI
+INV-00853,01/11/2024,Kolhapur,Nord CE4,Mobiles,1,24999,"₹24,999.00",Card
+INV-00854,01/11/2024,Kolhapur,IdeaPad Slim 3,Laptops,1,38990,38990,UPI
+INV-00855,01/11/2024,Nagpur,Charger 33W,Accessories,1,899,₹899.00,UPI
+INV-00856,02/11/2024,Nashik,IdeaPad Slim 3,Laptops,3,38990,"₹116,970.00",UPI
+INV-00857,02/11/2024,Kolhapur,Galaxy M15,Mobiles,1,12999,"₹12,999.00",Cash
+INV-00858,02/11/2024,Nashik,Earbuds,Accessories,1,1499,"₹1,499.00",UPI
+INV-00859,02/11/2024,Pune - Hinjewadi,Nord CE4,Mobiles,1,24999,"₹24,999.00",Card
+INV-00860,02/11/2024,Pune - FC Road,Earbuds,Accessories,1,1499,"₹1,499.00",UPI
+INV-00861,02/11/2024,Pune - Hinjewadi,Galaxy M15,Mobiles,1,12999,"₹12,999.00",Card
+INV-00862,03/11/2024,Kolhapur,Nord CE4,Mobiles,3,24999,"₹74,997.00",UPI
+INV-00863,03/11/2024,Nagpur,IdeaPad Slim 3,Laptops,1,38990,"₹38,990.00",UPI
+INV-00864,03/11/2024,Pune - Hinjewadi,Redmi 13C,Mobiles,1,8999,"₹8,999.00",Card
+INV-00865,03/11/2024,Kolhapur,Redmi 13C,Mobiles,1,8999,"₹8,999.00",UPI
+INV-00866,04/11/2024,Pune - Hinjewadi,Charger 33W,Accessories,2,899,"₹1,798.00",UPI
+INV-00867,04/11/2024,Pune - FC Road,Earbuds,Accessories,1,1499,"₹1,499.00",UPI
+INV-00868,04/11/2024,Pune - FC Road,Earbuds,Accessories,1,1499,"₹1,499.00",Card
+INV-00869,04/11/2024,Pune - Hinjewadi,Galaxy M15,Mobiles,1,12999,"₹12,999.00",UPI
+INV-00870,04/11/2024,Pune - Hinjewadi,Nord CE4,Mobiles,1,24999,24999,Cash
+INV-00871,04/11/2024,Nashik,Charger 33W,Accessories,1,899,₹899.00,Card
+INV-00872,04/11/2024,Kolhapur,Redmi 13C,Mobiles,1,8999,"₹8,999.00",UPI
+INV-00873,04/11/2024,Nashik,Nord CE4,Mobiles,1,24999,"₹24,999.00",Card
+INV-00874,05/11/2024,Pune - FC Road,Nord CE4,Mobiles,2,24999,"₹49,998.00",Card
+INV-00875,05/11/2024,Nashik,Nord CE4,Mobiles,1,24999,"₹24,999.00",UPI
+INV-00876,05/11/2024,Pune - FC Road,Earbuds,Accessories,1,1499,"₹1,499.00",Cash
+INV-00877,05/11/2024,Nagpur,Nord CE4,Mobiles,2,24999,"₹49,998.00",UPI
+INV-00878,05/11/2024,Nashik,Vivobook 15,Laptops,1,42990,"₹42,990.00",Card
+INV-00879,06/11/2024,Pune - FC Road,IdeaPad Slim 3,Laptops,1,38990,"₹38,990.00",Card
+INV-00880,06/11/2024,Pune - Hinjewadi,Redmi 13C,Mobiles,1,8999,"₹8,999.00",Cash
+INV-00881,06/11/2024,Nashik,Vivobook 15,Laptops,2,42990,85980,Card
+INV-00882,06/11/2024,Nagpur,IdeaPad Slim 3,Laptops,1,38990,"₹38,990.00",UPI
+INV-00883,06/11/2024,Nashik,Nord CE4,Mobiles,1,24999,24999,UPI
+INV-00884,06/11/2024,Pune - FC Road,Charger 33W,Accessories,1,899,₹899.00,Cash
+INV-00885,07/11/2024,Kolhapur,Charger 33W,Accessories,1,899,₹899.00,Card
+INV-00886,07/11/2024,Nagpur,Charger 33W,Accessories,1,899,899,Card
+INV-00887,07/11/2024,Pune - Hinjewadi,Nord CE4,Mobiles,1,24999,"₹24,999.00",Cash
+INV-00888,07/11/2024,Pune - FC Road,Earbuds,Accessories,1,1499,1499,UPI
+INV-00889,07/11/2024,Nashik,Vivobook 15,Laptops,1,42990,"₹42,990.00",UPI
+INV-00890,07/11/2024,Pune - Hinjewadi,Redmi 13C,Mobiles,1,8999,"₹8,999.00",Cash
+INV-00891,08/11/2024,Nagpur,Earbuds,Accessories,1,1499,"₹1,499.00",UPI
+INV-00892,08/11/2024,Pune - FC Road,Charger 33W,Accessories,1,899,899,UPI
+INV-00893,08/11/2024,Pune - Hinjewadi,Vivobook 15,Laptops,2,42990,"₹85,980.00",Cash
+INV-00894,08/11/2024,Pune - FC Road,Nord CE4,Mobiles,1,24999,"₹24,999.00",UPI
+INV-00895,08/11/2024,Pune - FC Road,Redmi 13C,Mobiles,2,8999,"₹17,998.00",Cash
+INV-00896,08/11/2024,Pune - Hinjewadi,Earbuds,Accessories,2,1499,"₹2,998.00",Cash
+INV-00897,08/11/2024,Pune - FC Road,Vivobook 15,Laptops,1,42990,"₹42,990.00",Cash
+INV-00898,08/11/2024,Nashik,Galaxy M15,Mobiles,1,12999,"₹12,999.00",UPI
+INV-00899,08/11/2024,Pune - FC Road,Nord CE4,Mobiles,1,24999,"₹24,999.00",UPI
+INV-00900,08/11/2024,Nashik,Earbuds,Accessories,1,1499,"₹1,499.00",Cash
+INV-00901,09/11/2024,Pune - FC Road,Phone Cover,Accessories,1,299,₹299.00,Card
+INV-00902,09/11/2024,Pune - FC Road,Galaxy M15,Mobiles,2,12999,"₹25,998.00",Cash
+INV-00903,09/11/2024,Pune - Hinjewadi,IdeaPad Slim 3,Laptops,1,38990,"₹38,990.00",UPI
+INV-00904,09/11/2024,Pune - Hinjewadi,Redmi 13C,Mobiles,1,8999,"₹8,999.00",Card
+INV-00905,09/11/2024,Nashik,Charger 33W,Accessories,1,899,₹899.00,Card
+INV-00906,09/11/2024,Pune - Hinjewadi,Nord CE4,Mobiles,1,24999,"₹24,999.00",Card
+INV-00907,09/11/2024,Nagpur,Redmi 13C,Mobiles,3,8999,26997,UPI
+INV-00908,09/11/2024,Kolhapur,Redmi 13C,Mobiles,1,8999,"₹8,999.00",UPI
+INV-00909,09/11/2024,Kolhapur,Galaxy M15,Mobiles,1,12999,"₹12,999.00",Cash
+INV-00910,10/11/2024,Pune - Hinjewadi,Phone Cover,Accessories,1,299,₹299.00,Cash
+INV-00911,10/11/2024,Pune - Hinjewadi,Nord CE4,Mobiles,1,24999,24999,Cash
+INV-00912,10/11/2024,Pune - FC Road,Phone Cover,Accessories,1,299,₹299.00,Cash
+INV-00913,10/11/2024,Pune - Hinjewadi,Charger 33W,Accessories,1,899,₹899.00,Cash
+INV-00914,10/11/2024,Kolhapur,Earbuds,Accessories,1,1499,"₹1,499.00",Cash
+INV-00915,10/11/2024,Nashik,Redmi 13C,Mobiles,1,8999,"₹8,999.00",Card
+INV-00916,10/11/2024,Pune - Hinjewadi,Galaxy M15,Mobiles,1,12999,12999,Cash
+INV-00917,10/11/2024,Kolhapur,Earbuds,Accessories,1,1499,"₹1,499.00",Card
+INV-00918,10/11/2024,Nashik,Charger 33W,Accessories,1,899,899,UPI
+INV-00919,11/11/2024,Nagpur,Nord CE4,Mobiles,1,24999,24999,Cash
+INV-00920,11/11/2024,Nashik,Nord CE4,Mobiles,1,24999,"₹24,999.00",UPI
+INV-00921,11/11/2024,Nashik,Galaxy M15,Mobiles,1,12999,"₹12,999.00",UPI
+INV-00922,11/11/2024,Nagpur,Phone Cover,Accessories,2,299,₹598.00,Cash
+INV-00923,11/11/2024,Nashik,Phone Cover,Accessories,3,299,897,UPI
+INV-00924,12/11/2024,Kolhapur,Nord CE4,Mobiles,1,24999,24999,UPI
+INV-00925,12/11/2024,Nashik,Redmi 13C,Mobiles,1,8999,8999,UPI
+INV-00926,12/11/2024,Nashik,Earbuds,Accessories,1,1499,1499,UPI
+INV-00927,12/11/2024,Nashik,IdeaPad Slim 3,Laptops,1,38990,"₹38,990.00",UPI
+INV-00928,13/11/2024,Nagpur,Nord CE4,Mobiles,1,24999,"₹24,999.00",Cash
+INV-00929,13/11/2024,Kolhapur,Nord CE4,Mobiles,2,24999,49998,Card
+INV-00930,13/11/2024,Pune - FC Road,Charger 33W,Accessories,1,899,₹899.00,Cash
+INV-00931,13/11/2024,Pune - Hinjewadi,Redmi 13C,Mobiles,2,8999,"₹17,998.00",UPI
+INV-00932,13/11/2024,Pune - Hinjewadi,Nord CE4,Mobiles,1,24999,24999,UPI
+INV-00933,13/11/2024,Nagpur,IdeaPad Slim 3,Laptops,1,38990,38990,UPI
+INV-00934,14/11/2024,Pune - FC Road,Galaxy M15,Mobiles,1,12999,"₹12,999.00",Cash
+INV-00935,14/11/2024,Nagpur,Charger 33W,Accessories,1,899,₹899.00,Cash
+INV-00936,14/11/2024,Nashik,Redmi 13C,Mobiles,1,8999,8999,Card
+INV-00937,14/11/2024,Kolhapur,Redmi 13C,Mobiles,1,8999,"₹8,999.00",UPI
+INV-00938,14/11/2024,Nashik,Earbuds,Accessories,1,1499,"₹1,499.00",UPI
+INV-00939,14/11/2024,Pune - Hinjewadi,Galaxy M15,Mobiles,1,12999,"₹12,999.00",UPI
+INV-00940,14/11/2024,Nagpur,Redmi 13C,Mobiles,2,8999,"₹17,998.00",UPI
+INV-00941,15/11/2024,Nashik,Earbuds,Accessories,1,1499,"₹1,499.00",UPI
+INV-00942,15/11/2024,Nagpur,Phone Cover,Accessories,1,299,₹299.00,Card
+INV-00943,15/11/2024,Kolhapur,Redmi 13C,Mobiles,1,8999,"₹8,999.00",Cash
+INV-00944,15/11/2024,Pune - FC Road,Galaxy M15,Mobiles,1,12999,"₹12,999.00",UPI
+INV-00945,16/11/2024,Pune - Hinjewadi,Nord CE4,Mobiles,1,24999,"₹24,999.00",UPI
+INV-00946,16/11/2024,Nashik,Redmi 13C,Mobiles,1,8999,8999,UPI
+INV-00947,16/11/2024,Nashik,Earbuds,Accessories,2,1499,2998,UPI
+INV-00948,16/11/2024,Pune - Hinjewadi,IdeaPad Slim 3,Laptops,1,38990,"₹38,990.00",UPI
+INV-00949,16/11/2024,Nashik,IdeaPad Slim 3,Laptops,1,38990,"₹38,990.00",UPI
+INV-00950,16/11/2024,Pune - FC Road,Nord CE4,Mobiles,2,24999,"₹49,998.00",UPI
+INV-00951,17/11/2024,Pune - Hinjewadi,Redmi 13C,Mobiles,1,8999,"₹8,999.00",Cash
+INV-00952,17/11/2024,Nagpur,Nord CE4,Mobiles,1,24999,24999,UPI
+INV-00953,17/11/2024,Pune - FC Road,Redmi 13C,Mobiles,1,8999,"₹8,999.00",UPI
+INV-00954,17/11/2024,Nashik,Redmi 13C,Mobiles,1,8999,"₹8,999.00",Card
+INV-00955,17/11/2024,Pune - Hinjewadi,Galaxy M15,Mobiles,1,12999,12999,Card
+INV-00956,17/11/2024,Pune - Hinjewadi,Phone Cover,Accessories,1,299,299,UPI
+INV-00957,17/11/2024,Pune - FC Road,Charger 33W,Accessories,1,899,₹899.00,UPI
+INV-00958,18/11/2024,Kolhapur,IdeaPad Slim 3,Laptops,1,38990,"₹38,990.00",UPI
+INV-00959,18/11/2024,Pune - FC Road,Nord CE4,Mobiles,1,24999,"₹24,999.00",UPI
+INV-00960,18/11/2024,Pune - FC Road,Vivobook 15,Laptops,1,42990,42990,Card
+INV-00961,18/11/2024,Nagpur,Phone Cover,Accessories,1,299,₹299.00,UPI
+INV-00962,18/11/2024,Pune - FC Road,Redmi 13C,Mobiles,1,8999,"₹8,999.00",Cash
+INV-00963,18/11/2024,Pune - FC Road,Nord CE4,Mobiles,1,24999,"₹24,999.00",UPI
+INV-00964,18/11/2024,Pune - Hinjewadi,Vivobook 15,Laptops,1,42990,42990,UPI
+INV-00965,18/11/2024,Pune - FC Road,Phone Cover,Accessories,1,299,₹299.00,Card
+INV-00966,18/11/2024,Pune - FC Road,Galaxy M15,Mobiles,1,12999,"₹12,999.00",UPI
+INV-00967,18/11/2024,Pune - Hinjewadi,Nord CE4,Mobiles,1,24999,"₹24,999.00",Cash
+INV-00968,18/11/2024,Nagpur,Phone Cover,Accessories,1,299,₹299.00,UPI
+INV-00969,19/11/2024,Pune - Hinjewadi,Charger 33W,Accessories,1,899,₹899.00,Cash
+INV-00970,19/11/2024,Pune - FC Road,IdeaPad Slim 3,Laptops,1,38990,"₹38,990.00",Card
+INV-00971,19/11/2024,Nagpur,Charger 33W,Accessories,2,899,"₹1,798.00",UPI
+INV-00972,19/11/2024,Nagpur,IdeaPad Slim 3,Laptops,1,38990,"₹38,990.00",Card
+INV-00973,19/11/2024,Pune - Hinjewadi,Galaxy M15,Mobiles,1,12999,"₹12,999.00",UPI
+INV-00974,19/11/2024,Pune - FC Road,Phone Cover,Accessories,1,299,₹299.00,Card
+INV-00975,19/11/2024,Pune - FC Road,Nord CE4,Mobiles,1,24999,24999,UPI
+INV-00976,19/11/2024,Nagpur,Phone Cover,Accessories,1,299,₹299.00,UPI
+INV-00977,20/11/2024,Nagpur,Nord CE4,Mobiles,1,24999,"₹24,999.00",Cash
+INV-00978,20/11/2024,Pune - FC Road,Charger 33W,Accessories,1,899,₹899.00,Cash
+INV-00979,20/11/2024,Pune - FC Road,Galaxy M15,Mobiles,1,12999,"₹12,999.00",Card
+INV-00980,20/11/2024,Pune - Hinjewadi,Galaxy M15,Mobiles,1,12999,"₹12,999.00",Cash
+INV-00981,20/11/2024,Nashik,Galaxy M15,Mobiles,2,12999,"₹25,998.00",UPI
+INV-00982,20/11/2024,Nashik,Vivobook 15,Laptops,1,42990,42990,UPI
+INV-00983,20/11/2024,Nashik,Nord CE4,Mobiles,1,24999,24999,UPI
+INV-00984,20/11/2024,Nashik,Nord CE4,Mobiles,1,24999,"₹24,999.00",UPI
+INV-00985,21/11/2024,Pune - Hinjewadi,Charger 33W,Accessories,1,899,₹899.00,Card
+INV-00986,21/11/2024,Nashik,Redmi 13C,Mobiles,3,8999,"₹26,997.00",UPI
+INV-00987,21/11/2024,Pune - FC Road,Nord CE4,Mobiles,1,24999,24999,Card
+INV-00988,21/11/2024,Pune - Hinjewadi,Earbuds,Accessories,1,1499,"₹1,499.00",Cash
+INV-00989,21/11/2024,Nashik,Vivobook 15,Laptops,1,42990,"₹42,990.00",UPI
+INV-00990,21/11/2024,Pune - FC Road,Earbuds,Accessories,2,1499,2998,Card
+INV-00991,22/11/2024,Kolhapur,Charger 33W,Accessories,1,899,899,UPI
+INV-00992,22/11/2024,Kolhapur,Phone Cover,Accessories,1,299,₹299.00,UPI
+INV-00993,22/11/2024,Nashik,Earbuds,Accessories,1,1499,"₹1,499.00",Cash
+INV-00994,22/11/2024,Pune - Hinjewadi,Vivobook 15,Laptops,1,42990,"₹42,990.00",UPI
+INV-00995,22/11/2024,Nagpur,IdeaPad Slim 3,Laptops,1,38990,"₹38,990.00",Card
+INV-00996,22/11/2024,Pune - FC Road,Earbuds,Accessories,3,1499,"₹4,497.00",UPI
+INV-00997,22/11/2024,Pune - Hinjewadi,Charger 33W,Accessories,1,899,₹899.00,UPI
+INV-00998,23/11/2024,Pune - FC Road,Nord CE4,Mobiles,3,24999,74997,UPI
+INV-00999,23/11/2024,Nashik,Phone Cover,Accessories,2,299,₹598.00,Card
+INV-01000,23/11/2024,Pune - FC Road,Nord CE4,Mobiles,1,24999,"₹24,999.00",UPI
+INV-01001,23/11/2024,Pune - Hinjewadi,Phone Cover,Accessories,1,299,₹299.00,Card
+INV-01002,23/11/2024,Kolhapur,Vivobook 15,Laptops,1,42990,"₹42,990.00",Cash
+INV-01003,24/11/2024,Kolhapur,Earbuds,Accessories,1,1499,1499,Cash
+INV-01004,24/11/2024,Pune - Hinjewadi,Charger 33W,Accessories,1,899,₹899.00,Cash
+INV-01005,24/11/2024,Nashik,IdeaPad Slim 3,Laptops,2,38990,"₹77,980.00",UPI
+INV-01006,24/11/2024,Kolhapur,Redmi 13C,Mobiles,1,8999,"₹8,999.00",Card
+INV-01007,24/11/2024,Kolhapur,Earbuds,Accessories,1,1499,"₹1,499.00",UPI
+INV-01008,24/11/2024,Pune - Hinjewadi,Redmi 13C,Mobiles,1,8999,"₹8,999.00",Card
+INV-01009,24/11/2024,Nagpur,Earbuds,Accessories,1,1499,1499,Card
+INV-01010,25/11/2024,Pune - FC Road,Charger 33W,Accessories,1,899,899,UPI
+INV-01011,25/11/2024,Pune - FC Road,Charger 33W,Accessories,1,899,₹899.00,UPI
+INV-01012,25/11/2024,Pune - Hinjewadi,Charger 33W,Accessories,2,899,"₹1,798.00",Cash
+INV-01013,25/11/2024,Kolhapur,Phone Cover,Accessories,1,299,₹299.00,Cash
+INV-01014,25/11/2024,Pune - FC Road,Redmi 13C,Mobiles,1,8999,"₹8,999.00",UPI
+INV-01015,25/11/2024,Pune - Hinjewadi,Redmi 13C,Mobiles,1,8999,"₹8,999.00",UPI
+INV-01016,25/11/2024,Nagpur,Nord CE4,Mobiles,1,24999,24999,Cash
+INV-01017,26/11/2024,Kolhapur,Galaxy M15,Mobiles,1,12999,"₹12,999.00",Card
+INV-01018,26/11/2024,Pune - FC Road,IdeaPad Slim 3,Laptops,1,38990,"₹38,990.00",UPI
+INV-01019,26/11/2024,Pune - Hinjewadi,Nord CE4,Mobiles,1,24999,24999,UPI
+INV-01020,26/11/2024,Pune - FC Road,Nord CE4,Mobiles,1,24999,"₹24,999.00",Card
+INV-01021,26/11/2024,Nashik,Nord CE4,Mobiles,1,24999,"₹24,999.00",UPI
+INV-01022,26/11/2024,Pune - FC Road,Nord CE4,Mobiles,1,24999,24999,UPI
+INV-01023,26/11/2024,Nagpur,Earbuds,Accessories,1,1499,1499,Cash
+INV-01024,26/11/2024,Kolhapur,Earbuds,Accessories,3,1499,4497,UPI
+INV-01025,26/11/2024,Pune - Hinjewadi,Galaxy M15,Mobiles,3,12999,"₹38,997.00",Cash
+INV-01026,27/11/2024,Nagpur,Galaxy M15,Mobiles,1,12999,"₹12,999.00",UPI
+INV-01027,27/11/2024,Pune - Hinjewadi,Nord CE4,Mobiles,1,24999,24999,UPI
+INV-01028,27/11/2024,Pune - FC Road,Redmi 13C,Mobiles,2,8999,"₹17,998.00",UPI
+INV-01029,27/11/2024,Nagpur,Vivobook 15,Laptops,1,42990,"₹42,990.00",UPI
+INV-01030,27/11/2024,Pune - FC Road,Redmi 13C,Mobiles,2,8999,"₹17,998.00",Cash
+INV-01031,27/11/2024,Nagpur,Redmi 13C,Mobiles,1,8999,"₹8,999.00",Cash
+INV-01032,27/11/2024,Nashik,IdeaPad Slim 3,Laptops,2,38990,"₹77,980.00",UPI
+INV-01033,28/11/2024,Nashik,Phone Cover,Accessories,1,299,299,UPI
+INV-01034,28/11/2024,Nashik,Galaxy M15,Mobiles,2,12999,"₹25,998.00",UPI
+INV-01035,28/11/2024,Pune - FC Road,Galaxy M15,Mobiles,1,12999,"₹12,999.00",Cash
+INV-01036,28/11/2024,Pune - Hinjewadi,Vivobook 15,Laptops,2,42990,"₹85,980.00",UPI
+INV-01037,28/11/2024,Nagpur,Redmi 13C,Mobiles,1,8999,"₹8,999.00",UPI
+INV-01038,28/11/2024,Nashik,Vivobook 15,Laptops,1,42990,"₹42,990.00",Card
+INV-01039,28/11/2024,Pune - FC Road,Earbuds,Accessories,1,1499,"₹1,499.00",Card
+INV-01040,29/11/2024,Pune - FC Road,Phone Cover,Accessories,2,299,598,Card
+INV-01041,29/11/2024,Pune - Hinjewadi,Nord CE4,Mobiles,1,24999,"₹24,999.00",UPI
+INV-01042,29/11/2024,Pune - FC Road,Vivobook 15,Laptops,1,42990,"₹42,990.00",UPI
+INV-01043,29/11/2024,Pune - Hinjewadi,Nord CE4,Mobiles,1,24999,"₹24,999.00",Card
+INV-01044,29/11/2024,Pune - Hinjewadi,Nord CE4,Mobiles,1,24999,"₹24,999.00",UPI
+INV-01045,29/11/2024,Kolhapur,Vivobook 15,Laptops,2,42990,85980,Cash
+INV-01046,30/11/2024,Pune - FC Road,Redmi 13C,Mobiles,1,8999,8999,Card
+INV-01047,30/11/2024,Pune - Hinjewadi,Charger 33W,Accessories,1,899,₹899.00,Card
+INV-01048,30/11/2024,Pune - FC Road,Nord CE4,Mobiles,1,24999,24999,Cash
+INV-01049,01/12/2024,Pune - Hinjewadi,Redmi 13C,Mobiles,1,8999,"₹8,999.00",UPI
+INV-01050,01/12/2024,Pune - FC Road,Redmi 13C,Mobiles,1,8999,"₹8,999.00",UPI
+INV-01051,02/12/2024,Pune - Hinjewadi,Redmi 13C,Mobiles,1,8999,"₹8,999.00",Card
+INV-01052,02/12/2024,Pune - Hinjewadi,Charger 33W,Accessories,1,899,₹899.00,UPI
+INV-01053,03/12/2024,Nashik,Vivobook 15,Laptops,1,42990,"₹42,990.00",UPI
+INV-01054,03/12/2024,Kolhapur,Vivobook 15,Laptops,1,42990,"₹42,990.00",Card
+INV-01055,04/12/2024,Pune - FC Road,Galaxy M15,Mobiles,1,12999,"₹12,999.00",UPI
+INV-01056,04/12/2024,Pune - FC Road,Galaxy M15,Mobiles,1,12999,12999,Cash
+INV-01057,04/12/2024,Nagpur,Nord CE4,Mobiles,1,24999,"₹24,999.00",UPI
+INV-01058,05/12/2024,Pune - FC Road,Nord CE4,Mobiles,2,24999,"₹49,998.00",Cash
+INV-01059,05/12/2024,Pune - Hinjewadi,Earbuds,Accessories,1,1499,"₹1,499.00",Card
+INV-01060,05/12/2024,Pune - FC Road,Charger 33W,Accessories,1,899,899,Card
+INV-01061,06/12/2024,Nagpur,Galaxy M15,Mobiles,2,12999,25998,UPI
+INV-01062,06/12/2024,Pune - FC Road,Phone Cover,Accessories,2,299,598,Cash
+INV-01063,07/12/2024,Pune - Hinjewadi,Phone Cover,Accessories,2,299,₹598.00,Cash
+INV-01064,07/12/2024,Nashik,Galaxy M15,Mobiles,1,12999,"₹12,999.00",Cash
+INV-01065,07/12/2024,Pune - FC Road,Redmi 13C,Mobiles,1,8999,"₹8,999.00",Cash
+INV-01066,07/12/2024,Kolhapur,Charger 33W,Accessories,1,899,899,Card
+INV-01067,07/12/2024,Nashik,Redmi 13C,Mobiles,1,8999,8999,Card
+INV-01068,08/12/2024,Nagpur,Phone Cover,Accessories,1,299,₹299.00,UPI
+INV-01069,08/12/2024,Pune - Hinjewadi,Earbuds,Accessories,1,1499,1499,UPI
+INV-01070,08/12/2024,Nashik,Charger 33W,Accessories,1,899,899,Card
+INV-01071,09/12/2024,Nagpur,Charger 33W,Accessories,1,899,₹899.00,UPI
+INV-01072,09/12/2024,Pune - Hinjewadi,Vivobook 15,Laptops,1,42990,"₹42,990.00",UPI
+INV-01073,09/12/2024,Pune - Hinjewadi,Earbuds,Accessories,1,1499,"₹1,499.00",UPI
+INV-01074,09/12/2024,Pune - FC Road,Vivobook 15,Laptops,1,42990,"₹42,990.00",Card
+INV-01075,10/12/2024,Kolhapur,Vivobook 15,Laptops,1,42990,"₹42,990.00",Cash
+INV-01076,10/12/2024,Pune - Hinjewadi,Nord CE4,Mobiles,1,24999,"₹24,999.00",UPI
+INV-01077,11/12/2024,Pune - FC Road,Nord CE4,Mobiles,2,24999,"₹49,998.00",Cash
+INV-01078,11/12/2024,Pune - FC Road,Galaxy M15,Mobiles,1,12999,"₹12,999.00",UPI
+INV-01079,11/12/2024,Pune - Hinjewadi,Redmi 13C,Mobiles,1,8999,"₹8,999.00",UPI
+INV-01080,11/12/2024,Pune - Hinjewadi,Nord CE4,Mobiles,1,24999,"₹24,999.00",Cash
+INV-01081,12/12/2024,Pune - FC Road,IdeaPad Slim 3,Laptops,2,38990,"₹77,980.00",UPI
+INV-01082,12/12/2024,Pune - FC Road,IdeaPad Slim 3,Laptops,1,38990,"₹38,990.00",Card
+INV-01083,12/12/2024,Nashik,Galaxy M15,Mobiles,1,12999,"₹12,999.00",UPI
+INV-01084,14/12/2024,Pune - Hinjewadi,Nord CE4,Mobiles,1,24999,"₹24,999.00",Card
+INV-01085,14/12/2024,Nashik,Nord CE4,Mobiles,2,24999,49998,UPI
+INV-01086,14/12/2024,Pune - Hinjewadi,IdeaPad Slim 3,Laptops,1,38990,"₹38,990.00",UPI
+INV-01087,14/12/2024,Nagpur,Vivobook 15,Laptops,1,42990,"₹42,990.00",UPI
+INV-01088,14/12/2024,Kolhapur,Vivobook 15,Laptops,1,42990,"₹42,990.00",UPI
+INV-01089,15/12/2024,Kolhapur,IdeaPad Slim 3,Laptops,1,38990,"₹38,990.00",UPI
+INV-01090,15/12/2024,Nashik,Nord CE4,Mobiles,1,24999,"₹24,999.00",Card
+INV-01091,15/12/2024,Pune - Hinjewadi,Nord CE4,Mobiles,1,24999,24999,Card
+INV-01092,16/12/2024,Pune - FC Road,Charger 33W,Accessories,1,899,₹899.00,Card
+INV-01093,16/12/2024,Pune - Hinjewadi,Redmi 13C,Mobiles,2,8999,"₹17,998.00",UPI
+INV-01094,17/12/2024,Nashik,Phone Cover,Accessories,1,299,₹299.00,Card
+INV-01095,17/12/2024,Kolhapur,Nord CE4,Mobiles,1,24999,"₹24,999.00",Card
+INV-01096,17/12/2024,Pune - Hinjewadi,Vivobook 15,Laptops,1,42990,"₹42,990.00",UPI
+INV-01097,17/12/2024,Nashik,Earbuds,Accessories,1,1499,"₹1,499.00",Cash
+INV-01098,18/12/2024,Pune - Hinjewadi,Galaxy M15,Mobiles,1,12999,12999,UPI
+INV-01099,18/12/2024,Nagpur,Earbuds,Accessories,1,1499,"₹1,499.00",UPI
+INV-01100,18/12/2024,Pune - FC Road,Redmi 13C,Mobiles,1,8999,"₹8,999.00",Card
+INV-01101,19/12/2024,Pune - FC Road,Vivobook 15,Laptops,1,42990,"₹42,990.00",Cash
+INV-01102,19/12/2024,Pune - Hinjewadi,Phone Cover,Accessories,1,299,₹299.00,UPI
+INV-01103,19/12/2024,Pune - FC Road,Galaxy M15,Mobiles,1,12999,"₹12,999.00",UPI
+INV-01104,19/12/2024,Nashik,Galaxy M15,Mobiles,1,12999,12999,UPI
+INV-01105,20/12/2024,Pune - FC Road,Charger 33W,Accessories,1,899,₹899.00,Card
+INV-01106,20/12/2024,Pune - FC Road,Earbuds,Accessories,1,1499,"₹1,499.00",Cash
+INV-01107,20/12/2024,Pune - FC Road,IdeaPad Slim 3,Laptops,1,38990,"₹38,990.00",Cash
+INV-01108,21/12/2024,Pune - FC Road,Phone Cover,Accessories,1,299,₹299.00,Cash
+INV-01109,21/12/2024,Pune - FC Road,Charger 33W,Accessories,1,899,₹899.00,Cash
+INV-01110,22/12/2024,Pune - Hinjewadi,Galaxy M15,Mobiles,1,12999,"₹12,999.00",Card
+INV-01111,22/12/2024,Pune - FC Road,Galaxy M15,Mobiles,1,12999,12999,UPI
+INV-01112,23/12/2024,Pune - FC Road,Earbuds,Accessories,1,1499,"₹1,499.00",UPI
+INV-01113,23/12/2024,Pune - Hinjewadi,Redmi 13C,Mobiles,2,8999,"₹17,998.00",Cash
+INV-01114,23/12/2024,Pune - FC Road,IdeaPad Slim 3,Laptops,2,38990,"₹77,980.00",Card
+INV-01115,24/12/2024,Nagpur,Redmi 13C,Mobiles,1,8999,8999,Cash
+INV-01116,24/12/2024,Nagpur,Nord CE4,Mobiles,2,24999,49998,UPI
+INV-01117,24/12/2024,Nagpur,Vivobook 15,Laptops,1,42990,"₹42,990.00",Card
+INV-01118,24/12/2024,Pune - FC Road,Phone Cover,Accessories,1,299,₹299.00,Card
+INV-01119,25/12/2024,Pune - FC Road,Earbuds,Accessories,1,1499,"₹1,499.00",Cash
+INV-01120,25/12/2024,Nagpur,Nord CE4,Mobiles,2,24999,"₹49,998.00",Cash
+INV-01121,25/12/2024,Pune - FC Road,IdeaPad Slim 3,Laptops,1,38990,"₹38,990.00",Card
+INV-01122,25/12/2024,Pune - FC Road,IdeaPad Slim 3,Laptops,1,38990,"₹38,990.00",UPI
+INV-01123,26/12/2024,Nashik,Redmi 13C,Mobiles,1,8999,"₹8,999.00",Cash
+INV-01124,26/12/2024,Nagpur,Nord CE4,Mobiles,1,24999,"₹24,999.00",Cash
+INV-01125,26/12/2024,Nashik,Galaxy M15,Mobiles,1,12999,"₹12,999.00",Card
+INV-01126,26/12/2024,Nagpur,Redmi 13C,Mobiles,1,8999,"₹8,999.00",Cash
+INV-01127,26/12/2024,Pune - Hinjewadi,Galaxy M15,Mobiles,3,12999,"₹38,997.00",UPI
+INV-01128,26/12/2024,Nashik,Nord CE4,Mobiles,1,24999,24999,UPI
+INV-01129,27/12/2024,Pune - Hinjewadi,Galaxy M15,Mobiles,3,12999,38997,UPI
+INV-01130,27/12/2024,Nashik,Nord CE4,Mobiles,1,24999,"₹24,999.00",UPI
+INV-01131,27/12/2024,Pune - FC Road,Phone Cover,Accessories,1,299,₹299.00,UPI
+INV-01132,28/12/2024,Pune - FC Road,Galaxy M15,Mobiles,1,12999,"₹12,999.00",Cash
+INV-01133,28/12/2024,Pune - FC Road,Charger 33W,Accessories,1,899,₹899.00,UPI
+INV-01134,28/12/2024,Nashik,Earbuds,Accessories,1,1499,"₹1,499.00",Card
+INV-01135,28/12/2024,Pune - Hinjewadi,Galaxy M15,Mobiles,3,12999,38997,UPI
+INV-01136,29/12/2024,Nagpur,IdeaPad Slim 3,Laptops,1,38990,38990,Cash
+INV-01137,29/12/2024,Kolhapur,Phone Cover,Accessories,1,299,299,Cash
+INV-01138,29/12/2024,Nagpur,Galaxy M15,Mobiles,1,12999,"₹12,999.00",UPI
+INV-01139,29/12/2024,Pune - Hinjewadi,Charger 33W,Accessories,1,899,₹899.00,Cash
+INV-01140,30/12/2024,Pune - Hinjewadi,Redmi 13C,Mobiles,2,8999,17998,Cash
+INV-01141,30/12/2024,Pune - Hinjewadi,Redmi 13C,Mobiles,1,8999,"₹8,999.00",Card
+INV-01142,30/12/2024,Pune - FC Road,Nord CE4,Mobiles,1,24999,"₹24,999.00",Cash
+INV-01143,31/12/2024,Pune - FC Road,Redmi 13C,Mobiles,1,8999,"₹8,999.00",Cash
+INV-01144,31/12/2024,Pune - FC Road,Nord CE4,Mobiles,3,24999,"₹74,997.00",Card
+INV-01145,31/12/2024,Pune - FC Road,Phone Cover,Accessories,1,299,₹299.00,UPI
+INV-01146,31/12/2024,Nashik,Redmi 13C,Mobiles,1,8999,"₹8,999.00",UPI
+INV-01147,01/01/2025,Pune - Hinjewadi,Redmi 13C,Mobiles,1,8999,"₹8,999.00",UPI
+INV-01148,01/01/2025,Nagpur,Phone Cover,Accessories,1,299,₹299.00,Cash
+INV-01149,01/01/2025,Pune - Hinjewadi,Earbuds,Accessories,2,1499,"₹2,998.00",UPI
+INV-01150,02/01/2025,Nagpur,Charger 33W,Accessories,1,899,₹899.00,UPI
+INV-01151,02/01/2025,Pune - Hinjewadi,Galaxy M15,Mobiles,1,12999,12999,UPI
+INV-01152,02/01/2025,Pune - Hinjewadi,Galaxy M15,Mobiles,1,12999,"₹12,999.00",UPI
+INV-01153,02/01/2025,Pune - Hinjewadi,Nord CE4,Mobiles,1,24999,"₹24,999.00",Cash
+INV-01154,02/01/2025,Pune - Hinjewadi,Redmi 13C,Mobiles,2,8999,17998,UPI
+INV-01155,03/01/2025,Nagpur,Phone Cover,Accessories,3,299,₹897.00,Cash
+INV-01156,03/01/2025,Nashik,Phone Cover,Accessories,1,299,299,UPI
+INV-01157,03/01/2025,Pune - Hinjewadi,IdeaPad Slim 3,Laptops,1,38990,38990,UPI
+INV-01158,03/01/2025,Nagpur,IdeaPad Slim 3,Laptops,1,38990,38990,UPI
+INV-01159,03/01/2025,Kolhapur,Redmi 13C,Mobiles,1,8999,"₹8,999.00",Card
+INV-01160,04/01/2025,Nagpur,Redmi 13C,Mobiles,1,8999,"₹8,999.00",Card
+INV-01161,04/01/2025,Nashik,IdeaPad Slim 3,Laptops,1,38990,38990,Card
+INV-01162,04/01/2025,Kolhapur,Nord CE4,Mobiles,2,24999,"₹49,998.00",UPI
+INV-01163,04/01/2025,Nashik,Phone Cover,Accessories,1,299,₹299.00,UPI
+INV-01164,04/01/2025,Nashik,Nord CE4,Mobiles,2,24999,"₹49,998.00",UPI
+INV-01165,04/01/2025,Pune - FC Road,Earbuds,Accessories,2,1499,"₹2,998.00",Card
+INV-01166,05/01/2025,Pune - Hinjewadi,Galaxy M15,Mobiles,1,12999,"₹12,999.00",Card
+INV-01167,05/01/2025,Kolhapur,Phone Cover,Accessories,1,299,₹299.00,UPI
+INV-01168,05/01/2025,Nagpur,Earbuds,Accessories,1,1499,"₹1,499.00",Card
+INV-01169,06/01/2025,Pune - FC Road,Redmi 13C,Mobiles,1,8999,"₹8,999.00",Cash
+INV-01170,06/01/2025,Nashik,Redmi 13C,Mobiles,1,8999,"₹8,999.00",Card
+INV-01171,06/01/2025,Nashik,Charger 33W,Accessories,1,899,₹899.00,UPI
+INV-01172,06/01/2025,Pune - FC Road,Charger 33W,Accessories,2,899,"₹1,798.00",Cash
+INV-01173,06/01/2025,Nagpur,Nord CE4,Mobiles,2,24999,49998,Card
+INV-01174,07/01/2025,Kolhapur,IdeaPad Slim 3,Laptops,1,38990,38990,UPI
+INV-01175,07/01/2025,Nashik,Nord CE4,Mobiles,1,24999,"₹24,999.00",UPI
+INV-01176,07/01/2025,Nagpur,Vivobook 15,Laptops,1,42990,42990,UPI
+INV-01177,08/01/2025,Pune - Hinjewadi,Earbuds,Accessories,1,1499,1499,UPI
+INV-01178,08/01/2025,Pune - Hinjewadi,IdeaPad Slim 3,Laptops,1,38990,"₹38,990.00",Cash
+INV-01179,08/01/2025,Nashik,Vivobook 15,Laptops,1,42990,"₹42,990.00",Cash
+INV-01180,08/01/2025,Nagpur,Nord CE4,Mobiles,2,24999,49998,Cash
+INV-01181,08/01/2025,Pune - FC Road,IdeaPad Slim 3,Laptops,1,38990,"₹38,990.00",UPI
+INV-01182,09/01/2025,Nashik,Nord CE4,Mobiles,1,24999,"₹24,999.00",Card
+INV-01183,09/01/2025,Pune - Hinjewadi,Galaxy M15,Mobiles,1,12999,"₹12,999.00",UPI
+INV-01184,09/01/2025,Pune - FC Road,Vivobook 15,Laptops,1,42990,"₹42,990.00",Cash
+INV-01185,09/01/2025,Nashik,Vivobook 15,Laptops,3,42990,128970,Cash
+INV-01186,09/01/2025,Pune - FC Road,Nord CE4,Mobiles,1,24999,24999,UPI
+INV-01187,09/01/2025,Nagpur,Phone Cover,Accessories,1,299,299,Cash
+INV-01188,10/01/2025,Nagpur,Charger 33W,Accessories,1,899,₹899.00,UPI
+INV-01189,10/01/2025,Kolhapur,Galaxy M15,Mobiles,2,12999,25998,UPI
+INV-01190,10/01/2025,Pune - FC Road,Earbuds,Accessories,1,1499,"₹1,499.00",Card
+INV-01191,10/01/2025,Pune - FC Road,Redmi 13C,Mobiles,1,8999,8999,UPI
+INV-01192,11/01/2025,Pune - Hinjewadi,Earbuds,Accessories,1,1499,"₹1,499.00",UPI
+INV-01193,11/01/2025,Nagpur,Galaxy M15,Mobiles,3,12999,38997,Card
+INV-01194,11/01/2025,Nashik,Charger 33W,Accessories,1,899,₹899.00,UPI
+INV-01195,11/01/2025,Nashik,Charger 33W,Accessories,1,899,899,Cash
+INV-01196,11/01/2025,Pune - Hinjewadi,IdeaPad Slim 3,Laptops,1,38990,38990,Card
+INV-01197,12/01/2025,Nashik,Vivobook 15,Laptops,1,42990,"₹42,990.00",UPI
+INV-01198,12/01/2025,Pune - FC Road,Redmi 13C,Mobiles,1,8999,8999,Card
+INV-01199,12/01/2025,Nashik,Charger 33W,Accessories,1,899,₹899.00,UPI
+INV-01200,13/01/2025,Pune - FC Road,Galaxy M15,Mobiles,2,12999,"₹25,998.00",UPI
+INV-01201,13/01/2025,Nagpur,Phone Cover,Accessories,1,299,299,Card
+INV-01202,13/01/2025,Pune - FC Road,Redmi 13C,Mobiles,1,8999,"₹8,999.00",UPI
+INV-01203,13/01/2025,Pune - Hinjewadi,Galaxy M15,Mobiles,1,12999,12999,UPI
+INV-01204,14/01/2025,Nagpur,Earbuds,Accessories,2,1499,2998,UPI
+INV-01205,14/01/2025,Kolhapur,Galaxy M15,Mobiles,1,12999,12999,UPI
+INV-01206,14/01/2025,Nagpur,Charger 33W,Accessories,3,899,2697,Cash
+INV-01207,15/01/2025,Nagpur,IdeaPad Slim 3,Laptops,2,38990,77980,UPI
+INV-01208,15/01/2025,Nashik,Earbuds,Accessories,2,1499,"₹2,998.00",Cash
+INV-01209,15/01/2025,Kolhapur,Phone Cover,Accessories,1,299,₹299.00,UPI
+INV-01210,16/01/2025,Nagpur,IdeaPad Slim 3,Laptops,1,38990,38990,Card
+INV-01211,16/01/2025,Pune - FC Road,Earbuds,Accessories,1,1499,"₹1,499.00",UPI
+INV-01212,16/01/2025,Nashik,IdeaPad Slim 3,Laptops,1,38990,"₹38,990.00",UPI
+INV-01213,16/01/2025,Nagpur,Phone Cover,Accessories,1,299,299,UPI
+INV-01214,16/01/2025,Pune - FC Road,IdeaPad Slim 3,Laptops,1,38990,38990,Cash
+INV-01215,16/01/2025,Pune - Hinjewadi,Vivobook 15,Laptops,3,42990,"₹128,970.00",UPI
+INV-01216,16/01/2025,Pune - FC Road,Charger 33W,Accessories,1,899,₹899.00,UPI
+INV-01217,17/01/2025,Kolhapur,Galaxy M15,Mobiles,1,12999,"₹12,999.00",UPI
+INV-01218,17/01/2025,Pune - Hinjewadi,Galaxy M15,Mobiles,1,12999,"₹12,999.00",Card
+INV-01219,17/01/2025,Pune - Hinjewadi,Redmi 13C,Mobiles,1,8999,"₹8,999.00",UPI
+INV-01220,17/01/2025,Pune - FC Road,Phone Cover,Accessories,1,299,₹299.00,UPI
+INV-01221,17/01/2025,Pune - FC Road,Charger 33W,Accessories,1,899,₹899.00,Cash
+INV-01222,18/01/2025,Nagpur,Galaxy M15,Mobiles,3,12999,"₹38,997.00",UPI
+INV-01223,18/01/2025,Nashik,Charger 33W,Accessories,1,899,899,Cash
+INV-01224,19/01/2025,Pune - FC Road,Phone Cover,Accessories,3,299,897,UPI
+INV-01225,20/01/2025,Nashik,Earbuds,Accessories,1,1499,"₹1,499.00",Cash
+INV-01226,20/01/2025,Nashik,Redmi 13C,Mobiles,1,8999,8999,Cash
+INV-01227,20/01/2025,Pune - FC Road,Galaxy M15,Mobiles,1,12999,"₹12,999.00",Cash
+INV-01228,20/01/2025,Pune - FC Road,Charger 33W,Accessories,1,899,₹899.00,Card
+INV-01229,20/01/2025,Pune - FC Road,Earbuds,Accessories,2,1499,"₹2,998.00",Card
+INV-01230,21/01/2025,Nashik,Earbuds,Accessories,1,1499,"₹1,499.00",UPI
+INV-01231,21/01/2025,Nashik,Phone Cover,Accessories,2,299,₹598.00,UPI
+INV-01232,21/01/2025,Pune - FC Road,Charger 33W,Accessories,1,899,899,Cash
+INV-01233,22/01/2025,Pune - Hinjewadi,Vivobook 15,Laptops,1,42990,"₹42,990.00",UPI
+INV-01234,22/01/2025,Pune - Hinjewadi,Earbuds,Accessories,1,1499,"₹1,499.00",UPI
+INV-01235,22/01/2025,Pune - FC Road,Galaxy M15,Mobiles,1,12999,"₹12,999.00",UPI
+INV-01236,22/01/2025,Pune - Hinjewadi,Earbuds,Accessories,1,1499,"₹1,499.00",Card
+INV-01237,22/01/2025,Pune - FC Road,Galaxy M15,Mobiles,1,12999,"₹12,999.00",UPI
+INV-01238,23/01/2025,Nagpur,Redmi 13C,Mobiles,1,8999,8999,UPI
+INV-01239,23/01/2025,Kolhapur,Earbuds,Accessories,2,1499,"₹2,998.00",Cash
+INV-01240,23/01/2025,Kolhapur,Vivobook 15,Laptops,1,42990,"₹42,990.00",UPI
+INV-01241,23/01/2025,Kolhapur,Phone Cover,Accessories,2,299,598,UPI
+INV-01242,23/01/2025,Pune - Hinjewadi,IdeaPad Slim 3,Laptops,1,38990,"₹38,990.00",UPI
+INV-01243,24/01/2025,Nagpur,Earbuds,Accessories,1,1499,"₹1,499.00",Cash
+INV-01244,24/01/2025,Nashik,Vivobook 15,Laptops,1,42990,"₹42,990.00",Card
+INV-01245,25/01/2025,Pune - FC Road,Earbuds,Accessories,1,1499,"₹1,499.00",Card
+INV-01246,25/01/2025,Pune - FC Road,Galaxy M15,Mobiles,1,12999,"₹12,999.00",UPI
+INV-01247,25/01/2025,Pune - Hinjewadi,Galaxy M15,Mobiles,1,12999,"₹12,999.00",UPI
+INV-01248,25/01/2025,Pune - FC Road,Phone Cover,Accessories,1,299,299,Cash
+INV-01249,26/01/2025,Pune - FC Road,Nord CE4,Mobiles,1,24999,"₹24,999.00",UPI
+INV-01250,26/01/2025,Kolhapur,IdeaPad Slim 3,Laptops,1,38990,"₹38,990.00",Card
+INV-01251,26/01/2025,Nashik,Phone Cover,Accessories,3,299,₹897.00,UPI
+INV-01252,26/01/2025,Kolhapur,Redmi 13C,Mobiles,1,8999,"₹8,999.00",UPI
+INV-01253,27/01/2025,Pune - FC Road,Vivobook 15,Laptops,1,42990,"₹42,990.00",Cash
+INV-01254,27/01/2025,Pune - FC Road,Nord CE4,Mobiles,2,24999,"₹49,998.00",Card
+INV-01255,28/01/2025,Pune - Hinjewadi,Vivobook 15,Laptops,1,42990,"₹42,990.00",Cash
+INV-01256,28/01/2025,Pune - Hinjewadi,Earbuds,Accessories,1,1499,"₹1,499.00",UPI
+INV-01257,28/01/2025,Kolhapur,Charger 33W,Accessories,1,899,899,UPI
+INV-01258,29/01/2025,Pune - Hinjewadi,Redmi 13C,Mobiles,1,8999,"₹8,999.00",UPI
+INV-01259,29/01/2025,Pune - FC Road,Galaxy M15,Mobiles,1,12999,"₹12,999.00",UPI
+INV-01260,30/01/2025,Nagpur,Vivobook 15,Laptops,1,42990,"₹42,990.00",UPI
+INV-01261,30/01/2025,Kolhapur,IdeaPad Slim 3,Laptops,1,38990,38990,UPI
+INV-01262,31/01/2025,Pune - Hinjewadi,Earbuds,Accessories,1,1499,1499,Cash
+INV-01263,31/01/2025,Pune - FC Road,Earbuds,Accessories,2,1499,2998,Card
+INV-01264,31/01/2025,Kolhapur,Redmi 13C,Mobiles,1,8999,8999,UPI
+INV-01265,01/02/2025,Pune - Hinjewadi,Galaxy M15,Mobiles,1,12999,"₹12,999.00",Card
+INV-01266,01/02/2025,Pune - Hinjewadi,Earbuds,Accessories,1,1499,1499,Card
+INV-01267,01/02/2025,Pune - FC Road,Redmi 13C,Mobiles,1,8999,8999,UPI
+INV-01268,01/02/2025,Nagpur,Redmi 13C,Mobiles,1,8999,"₹8,999.00",Cash
+INV-01269,02/02/2025,Nashik,Nord CE4,Mobiles,1,24999,"₹24,999.00",UPI
+INV-01270,02/02/2025,Nagpur,Phone Cover,Accessories,1,299,₹299.00,UPI
+INV-01271,02/02/2025,Nashik,Redmi 13C,Mobiles,1,8999,"₹8,999.00",UPI
+INV-01272,02/02/2025,Nagpur,Vivobook 15,Laptops,1,42990,42990,Card
+INV-01273,02/02/2025,Pune - FC Road,IdeaPad Slim 3,Laptops,1,38990,"₹38,990.00",UPI
+INV-01274,02/02/2025,Pune - FC Road,Redmi 13C,Mobiles,1,8999,8999,UPI
+INV-01275,02/02/2025,Nagpur,Redmi 13C,Mobiles,1,8999,"₹8,999.00",UPI
+INV-01276,03/02/2025,Pune - FC Road,Nord CE4,Mobiles,2,24999,"₹49,998.00",Card
+INV-01277,03/02/2025,Pune - FC Road,Phone Cover,Accessories,1,299,₹299.00,UPI
+INV-01278,03/02/2025,Pune - Hinjewadi,Redmi 13C,Mobiles,1,8999,8999,Card
+INV-01279,03/02/2025,Nashik,Redmi 13C,Mobiles,1,8999,"₹8,999.00",UPI
+INV-01280,04/02/2025,Nashik,Galaxy M15,Mobiles,1,12999,"₹12,999.00",Card
+INV-01281,04/02/2025,Pune - FC Road,Nord CE4,Mobiles,2,24999,"₹49,998.00",UPI
+INV-01282,04/02/2025,Pune - Hinjewadi,Nord CE4,Mobiles,1,24999,"₹24,999.00",Card
+INV-01283,04/02/2025,Pune - Hinjewadi,IdeaPad Slim 3,Laptops,1,38990,"₹38,990.00",UPI
+INV-01284,05/02/2025,Kolhapur,Galaxy M15,Mobiles,1,12999,12999,Cash
+INV-01285,05/02/2025,Pune - FC Road,Redmi 13C,Mobiles,1,8999,"₹8,999.00",Cash
+INV-01286,06/02/2025,Pune - Hinjewadi,Galaxy M15,Mobiles,1,12999,"₹12,999.00",UPI
+INV-01287,06/02/2025,Pune - FC Road,Phone Cover,Accessories,1,299,299,Cash
+INV-01288,06/02/2025,Kolhapur,Vivobook 15,Laptops,1,42990,"₹42,990.00",Card
+INV-01289,06/02/2025,Pune - FC Road,Phone Cover,Accessories,1,299,₹299.00,Card
+INV-01290,06/02/2025,Nashik,Galaxy M15,Mobiles,1,12999,"₹12,999.00",Card
+INV-01291,07/02/2025,Nashik,Galaxy M15,Mobiles,1,12999,12999,UPI
+INV-01292,07/02/2025,Pune - FC Road,Galaxy M15,Mobiles,1,12999,"₹12,999.00",Cash
+INV-01293,07/02/2025,Nagpur,Redmi 13C,Mobiles,1,8999,"₹8,999.00",UPI
+INV-01294,08/02/2025,Nagpur,Galaxy M15,Mobiles,1,12999,"₹12,999.00",Cash
+INV-01295,08/02/2025,Nagpur,Redmi 13C,Mobiles,2,8999,17998,Card
+INV-01296,08/02/2025,Nagpur,IdeaPad Slim 3,Laptops,1,38990,"₹38,990.00",UPI
+INV-01297,08/02/2025,Pune - FC Road,IdeaPad Slim 3,Laptops,2,38990,77980,UPI
+INV-01298,09/02/2025,Pune - FC Road,Vivobook 15,Laptops,2,42990,"₹85,980.00",UPI
+INV-01299,09/02/2025,Nashik,Phone Cover,Accessories,1,299,₹299.00,Cash
+INV-01300,09/02/2025,Kolhapur,Phone Cover,Accessories,1,299,₹299.00,Cash
+INV-01301,09/02/2025,Pune - Hinjewadi,Earbuds,Accessories,1,1499,"₹1,499.00",Card
+INV-01302,10/02/2025,Nagpur,Galaxy M15,Mobiles,1,12999,"₹12,999.00",Cash
+INV-01303,10/02/2025,Nagpur,Redmi 13C,Mobiles,1,8999,8999,UPI
+INV-01304,10/02/2025,Nashik,Vivobook 15,Laptops,1,42990,"₹42,990.00",UPI
+INV-01305,11/02/2025,Pune - Hinjewadi,Charger 33W,Accessories,2,899,"₹1,798.00",Card
+INV-01306,11/02/2025,Nashik,Charger 33W,Accessories,2,899,"₹1,798.00",Card
+INV-01307,11/02/2025,Pune - FC Road,Nord CE4,Mobiles,2,24999,"₹49,998.00",UPI
+INV-01308,11/02/2025,Nagpur,Redmi 13C,Mobiles,1,8999,"₹8,999.00",Cash
+INV-01309,11/02/2025,Pune - FC Road,Nord CE4,Mobiles,2,24999,49998,UPI
+INV-01310,12/02/2025,Nashik,Galaxy M15,Mobiles,1,12999,12999,Cash
+INV-01311,12/02/2025,Pune - FC Road,Phone Cover,Accessories,1,299,₹299.00,UPI
+INV-01312,12/02/2025,Nagpur,Phone Cover,Accessories,1,299,₹299.00,UPI
+INV-01313,12/02/2025,Pune - FC Road,Nord CE4,Mobiles,2,24999,49998,UPI
+INV-01314,13/02/2025,Pune - FC Road,Nord CE4,Mobiles,1,24999,"₹24,999.00",Cash
+INV-01315,13/02/2025,Pune - FC Road,IdeaPad Slim 3,Laptops,1,38990,"₹38,990.00",UPI
+INV-01316,13/02/2025,Nagpur,Galaxy M15,Mobiles,1,12999,"₹12,999.00",Cash
+INV-01317,13/02/2025,Nashik,Vivobook 15,Laptops,1,42990,42990,UPI
+INV-01318,14/02/2025,Pune - Hinjewadi,Earbuds,Accessories,2,1499,"₹2,998.00",UPI
+INV-01319,14/02/2025,Pune - Hinjewadi,Nord CE4,Mobiles,1,24999,"₹24,999.00",UPI
+INV-01320,14/02/2025,Kolhapur,Galaxy M15,Mobiles,2,12999,25998,UPI
+INV-01321,14/02/2025,Nagpur,Phone Cover,Accessories,1,299,₹299.00,UPI
+INV-01322,15/02/2025,Pune - FC Road,Charger 33W,Accessories,1,899,₹899.00,Card
+INV-01323,15/02/2025,Kolhapur,Redmi 13C,Mobiles,1,8999,"₹8,999.00",Cash
+INV-01324,16/02/2025,Pune - Hinjewadi,IdeaPad Slim 3,Laptops,1,38990,"₹38,990.00",Cash
+INV-01325,16/02/2025,Pune - FC Road,Phone Cover,Accessories,1,299,₹299.00,UPI
+INV-01326,16/02/2025,Kolhapur,Charger 33W,Accessories,1,899,₹899.00,UPI
+INV-01327,16/02/2025,Pune - FC Road,IdeaPad Slim 3,Laptops,2,38990,"₹77,980.00",Card
+INV-01328,16/02/2025,Nagpur,Galaxy M15,Mobiles,1,12999,12999,UPI
+INV-01329,16/02/2025,Kolhapur,IdeaPad Slim 3,Laptops,1,38990,38990,UPI
+INV-01330,17/02/2025,Kolhapur,Charger 33W,Accessories,1,899,899,UPI
+INV-01331,17/02/2025,Pune - Hinjewadi,Nord CE4,Mobiles,1,24999,24999,Cash
+INV-01332,17/02/2025,Nashik,Galaxy M15,Mobiles,1,12999,"₹12,999.00",Card
+INV-01333,18/02/2025,Pune - FC Road,Galaxy M15,Mobiles,1,12999,"₹12,999.00",UPI
+INV-01334,18/02/2025,Nagpur,Vivobook 15,Laptops,1,42990,42990,UPI
+INV-01335,18/02/2025,Pune - FC Road,Phone Cover,Accessories,1,299,₹299.00,UPI
+INV-01336,19/02/2025,Nagpur,Phone Cover,Accessories,1,299,299,Card
+INV-01337,19/02/2025,Pune - Hinjewadi,Vivobook 15,Laptops,1,42990,"₹42,990.00",UPI
+INV-01338,19/02/2025,Kolhapur,Vivobook 15,Laptops,1,42990,42990,UPI
+INV-01339,20/02/2025,Pune - FC Road,Redmi 13C,Mobiles,1,8999,8999,Cash
+INV-01340,20/02/2025,Pune - FC Road,Vivobook 15,Laptops,2,42990,85980,UPI
+INV-01341,21/02/2025,Pune - Hinjewadi,Galaxy M15,Mobiles,1,12999,"₹12,999.00",UPI
+INV-01342,21/02/2025,Nagpur,Charger 33W,Accessories,1,899,₹899.00,Cash
+INV-01343,21/02/2025,Pune - FC Road,Phone Cover,Accessories,1,299,299,UPI
+INV-01344,21/02/2025,Kolhapur,Charger 33W,Accessories,1,899,₹899.00,UPI
+INV-01345,22/02/2025,Pune - FC Road,Nord CE4,Mobiles,1,24999,24999,UPI
+INV-01346,22/02/2025,Pune - Hinjewadi,Redmi 13C,Mobiles,3,8999,"₹26,997.00",Card
+INV-01347,22/02/2025,Nashik,Galaxy M15,Mobiles,1,12999,"₹12,999.00",UPI
+INV-01348,22/02/2025,Pune - FC Road,Nord CE4,Mobiles,1,24999,"₹24,999.00",UPI
+INV-01349,22/02/2025,Nashik,Phone Cover,Accessories,2,299,₹598.00,UPI
+INV-01350,23/02/2025,Pune - FC Road,IdeaPad Slim 3,Laptops,1,38990,38990,UPI
+INV-01351,23/02/2025,Kolhapur,Vivobook 15,Laptops,1,42990,"₹42,990.00",Card
+INV-01352,23/02/2025,Pune - FC Road,IdeaPad Slim 3,Laptops,1,38990,38990,UPI
+INV-01353,24/02/2025,Pune - FC Road,Redmi 13C,Mobiles,1,8999,"₹8,999.00",Card
+INV-01354,24/02/2025,Pune - Hinjewadi,Nord CE4,Mobiles,1,24999,"₹24,999.00",Cash
+INV-01355,24/02/2025,Nagpur,Earbuds,Accessories,1,1499,1499,UPI
+INV-01356,25/02/2025,Nashik,IdeaPad Slim 3,Laptops,1,38990,38990,Card
+INV-01357,25/02/2025,Nashik,Vivobook 15,Laptops,1,42990,"₹42,990.00",UPI
+INV-01358,25/02/2025,Nashik,Redmi 13C,Mobiles,1,8999,"₹8,999.00",UPI
+INV-01359,26/02/2025,Nagpur,Nord CE4,Mobiles,1,24999,"₹24,999.00",Card
+INV-01360,26/02/2025,Pune - Hinjewadi,Earbuds,Accessories,1,1499,1499,Card
+INV-01361,26/02/2025,Nagpur,Charger 33W,Accessories,1,899,899,Card
+INV-01362,26/02/2025,Pune - FC Road,IdeaPad Slim 3,Laptops,1,38990,"₹38,990.00",UPI
+INV-01363,26/02/2025,Nagpur,Phone Cover,Accessories,2,299,₹598.00,UPI
+INV-01364,26/02/2025,Pune - Hinjewadi,Charger 33W,Accessories,1,899,₹899.00,UPI
+INV-01365,27/02/2025,Nagpur,Vivobook 15,Laptops,1,42990,"₹42,990.00",Card
+INV-01366,27/02/2025,Nagpur,Charger 33W,Accessories,2,899,1798,UPI
+INV-01367,27/02/2025,Pune - FC Road,Vivobook 15,Laptops,1,42990,"₹42,990.00",UPI
+INV-01368,28/02/2025,Pune - Hinjewadi,Galaxy M15,Mobiles,1,12999,12999,UPI
+INV-01369,28/02/2025,Pune - FC Road,Phone Cover,Accessories,1,299,₹299.00,Card
+INV-01370,28/02/2025,Pune - FC Road,Phone Cover,Accessories,1,299,₹299.00,UPI
+INV-01371,28/02/2025,Nashik,Charger 33W,Accessories,1,899,899,UPI
+INV-01372,01/03/2025,Pune - FC Road,Earbuds,Accessories,1,1499,"₹1,499.00",Card
+INV-01373,01/03/2025,Nagpur,Phone Cover,Accessories,1,299,299,Cash
+INV-01374,01/03/2025,Nagpur,Galaxy M15,Mobiles,1,12999,"₹12,999.00",UPI
+INV-01375,02/03/2025,Nagpur,Redmi 13C,Mobiles,1,8999,8999,Cash
+INV-01376,02/03/2025,Pune - FC Road,IdeaPad Slim 3,Laptops,2,38990,"₹77,980.00",UPI
+INV-01377,02/03/2025,Pune - Hinjewadi,Galaxy M15,Mobiles,1,12999,"₹12,999.00",UPI
+INV-01378,02/03/2025,Pune - Hinjewadi,Earbuds,Accessories,1,1499,1499,UPI
+INV-01379,03/03/2025,Pune - FC Road,IdeaPad Slim 3,Laptops,1,38990,"₹38,990.00",UPI
+INV-01380,03/03/2025,Nashik,Redmi 13C,Mobiles,1,8999,8999,Cash
+INV-01381,03/03/2025,Pune - FC Road,Galaxy M15,Mobiles,1,12999,"₹12,999.00",Card
+INV-01382,03/03/2025,Nagpur,Phone Cover,Accessories,1,299,₹299.00,UPI
+INV-01383,03/03/2025,Pune - FC Road,Nord CE4,Mobiles,1,24999,"₹24,999.00",Card
+INV-01384,04/03/2025,Kolhapur,Earbuds,Accessories,3,1499,"₹4,497.00",Cash
+INV-01385,04/03/2025,Pune - Hinjewadi,Earbuds,Accessories,1,1499,1499,UPI
+INV-01386,04/03/2025,Kolhapur,Charger 33W,Accessories,1,899,899,UPI
+INV-01387,04/03/2025,Pune - Hinjewadi,Charger 33W,Accessories,1,899,899,Card
+INV-01388,04/03/2025,Nagpur,Galaxy M15,Mobiles,2,12999,"₹25,998.00",Card
+INV-01389,04/03/2025,Pune - FC Road,IdeaPad Slim 3,Laptops,2,38990,"₹77,980.00",UPI
+INV-01390,05/03/2025,Nashik,Charger 33W,Accessories,1,899,899,Card
+INV-01391,06/03/2025,Pune - FC Road,Phone Cover,Accessories,1,299,₹299.00,UPI
+INV-01392,06/03/2025,Nashik,Phone Cover,Accessories,1,299,₹299.00,UPI
+INV-01393,06/03/2025,Pune - Hinjewadi,Earbuds,Accessories,2,1499,"₹2,998.00",Cash
+INV-01394,06/03/2025,Pune - FC Road,Earbuds,Accessories,1,1499,"₹1,499.00",Cash
+INV-01395,07/03/2025,Nashik,Vivobook 15,Laptops,1,42990,"₹42,990.00",Cash
+INV-01396,07/03/2025,Pune - Hinjewadi,Earbuds,Accessories,1,1499,1499,UPI
+INV-01397,07/03/2025,Nagpur,Earbuds,Accessories,1,1499,"₹1,499.00",Cash
+INV-01398,07/03/2025,Pune - FC Road,Earbuds,Accessories,1,1499,"₹1,499.00",UPI
+INV-01399,08/03/2025,Nagpur,Charger 33W,Accessories,1,899,899,Card
+INV-01400,09/03/2025,Pune - FC Road,Galaxy M15,Mobiles,1,12999,"₹12,999.00",UPI
+INV-01401,09/03/2025,Nagpur,Nord CE4,Mobiles,1,24999,24999,Cash
+INV-01402,09/03/2025,Pune - Hinjewadi,Phone Cover,Accessories,3,299,₹897.00,Cash
+INV-01403,10/03/2025,Kolhapur,Galaxy M15,Mobiles,1,12999,12999,UPI
+INV-01404,10/03/2025,Nagpur,Nord CE4,Mobiles,1,24999,24999,Cash
+INV-01405,10/03/2025,Pune - FC Road,Phone Cover,Accessories,1,299,₹299.00,Card
+INV-01406,11/03/2025,Nashik,Vivobook 15,Laptops,1,42990,"₹42,990.00",Card
+INV-01407,11/03/2025,Nashik,Galaxy M15,Mobiles,2,12999,"₹25,998.00",UPI
+INV-01408,11/03/2025,Nagpur,IdeaPad Slim 3,Laptops,1,38990,"₹38,990.00",Cash
+INV-01409,11/03/2025,Pune - FC Road,Vivobook 15,Laptops,1,42990,42990,UPI
+INV-01410,11/03/2025,Nagpur,Charger 33W,Accessories,1,899,899,Cash
+INV-01411,12/03/2025,Nagpur,IdeaPad Slim 3,Laptops,1,38990,"₹38,990.00",UPI
+INV-01412,12/03/2025,Pune - FC Road,Charger 33W,Accessories,2,899,"₹1,798.00",Card
+INV-01413,13/03/2025,Nagpur,IdeaPad Slim 3,Laptops,1,38990,38990,UPI
+INV-01414,13/03/2025,Pune - Hinjewadi,Redmi 13C,Mobiles,1,8999,"₹8,999.00",Card
+INV-01415,13/03/2025,Nashik,Earbuds,Accessories,1,1499,1499,UPI
+INV-01416,13/03/2025,Nashik,Nord CE4,Mobiles,1,24999,"₹24,999.00",Card
+INV-01417,14/03/2025,Pune - Hinjewadi,Phone Cover,Accessories,1,299,₹299.00,UPI
+INV-01418,14/03/2025,Nagpur,Charger 33W,Accessories,1,899,899,UPI
+INV-01419,14/03/2025,Pune - Hinjewadi,Phone Cover,Accessories,1,299,₹299.00,Card
+INV-01420,14/03/2025,Pune - FC Road,IdeaPad Slim 3,Laptops,1,38990,"₹38,990.00",Cash
+INV-01421,15/03/2025,Pune - Hinjewadi,Galaxy M15,Mobiles,1,12999,"₹12,999.00",Cash
+INV-01422,15/03/2025,Nashik,Nord CE4,Mobiles,1,24999,24999,UPI
+INV-01423,15/03/2025,Nashik,Charger 33W,Accessories,1,899,₹899.00,Card
+INV-01424,16/03/2025,Pune - Hinjewadi,Galaxy M15,Mobiles,1,12999,"₹12,999.00",Cash
+INV-01425,16/03/2025,Pune - Hinjewadi,Galaxy M15,Mobiles,1,12999,"₹12,999.00",UPI
+INV-01426,16/03/2025,Pune - Hinjewadi,Charger 33W,Accessories,1,899,₹899.00,UPI
+INV-01427,16/03/2025,Nagpur,Redmi 13C,Mobiles,1,8999,"₹8,999.00",Cash
+INV-01428,17/03/2025,Nashik,Redmi 13C,Mobiles,3,8999,"₹26,997.00",UPI
+INV-01429,17/03/2025,Nashik,Galaxy M15,Mobiles,1,12999,12999,UPI
+INV-01430,17/03/2025,Nagpur,Earbuds,Accessories,1,1499,1499,UPI
+INV-01431,17/03/2025,Pune - FC Road,Redmi 13C,Mobiles,1,8999,"₹8,999.00",UPI
+INV-01432,18/03/2025,Pune - FC Road,IdeaPad Slim 3,Laptops,2,38990,77980,UPI
+INV-01433,18/03/2025,Pune - Hinjewadi,Redmi 13C,Mobiles,1,8999,"₹8,999.00",UPI
+INV-01434,18/03/2025,Nashik,Charger 33W,Accessories,1,899,₹899.00,UPI
+INV-01435,19/03/2025,Nagpur,Galaxy M15,Mobiles,1,12999,12999,UPI
+INV-01436,20/03/2025,Nagpur,Nord CE4,Mobiles,1,24999,"₹24,999.00",UPI
+INV-01437,20/03/2025,Pune - FC Road,Phone Cover,Accessories,2,299,₹598.00,Card
+INV-01438,20/03/2025,Nagpur,Phone Cover,Accessories,1,299,₹299.00,Cash
+INV-01439,21/03/2025,Kolhapur,Nord CE4,Mobiles,1,24999,"₹24,999.00",UPI
+INV-01440,21/03/2025,Pune - Hinjewadi,Galaxy M15,Mobiles,1,12999,"₹12,999.00",UPI
+INV-01441,21/03/2025,Nagpur,IdeaPad Slim 3,Laptops,2,38990,"₹77,980.00",UPI
+INV-01442,21/03/2025,Pune - Hinjewadi,Redmi 13C,Mobiles,1,8999,8999,UPI
+INV-01443,22/03/2025,Pune - FC Road,Vivobook 15,Laptops,1,42990,"₹42,990.00",UPI
+INV-01444,22/03/2025,Nashik,Galaxy M15,Mobiles,1,12999,12999,UPI
+INV-01445,22/03/2025,Pune - FC Road,Earbuds,Accessories,1,1499,"₹1,499.00",UPI
+INV-01446,23/03/2025,Nagpur,Phone Cover,Accessories,1,299,₹299.00,Card
+INV-01447,23/03/2025,Kolhapur,IdeaPad Slim 3,Laptops,1,38990,"₹38,990.00",Cash
+INV-01448,23/03/2025,Pune - FC Road,Earbuds,Accessories,1,1499,1499,UPI
+INV-01449,24/03/2025,Nashik,IdeaPad Slim 3,Laptops,1,38990,38990,UPI
+INV-01450,24/03/2025,Nagpur,Earbuds,Accessories,1,1499,"₹1,499.00",UPI
+INV-01451,24/03/2025,Pune - FC Road,Vivobook 15,Laptops,1,42990,42990,UPI
+INV-01452,24/03/2025,Kolhapur,Redmi 13C,Mobiles,2,8999,"₹17,998.00",Cash
+INV-01453,24/03/2025,Pune - FC Road,Earbuds,Accessories,1,1499,"₹1,499.00",UPI
+INV-01454,24/03/2025,Nagpur,Galaxy M15,Mobiles,1,12999,12999,UPI
+INV-01455,25/03/2025,Nashik,Earbuds,Accessories,1,1499,"₹1,499.00",Cash
+INV-01456,25/03/2025,Pune - FC Road,Vivobook 15,Laptops,1,42990,"₹42,990.00",Card
+INV-01457,25/03/2025,Pune - FC Road,Nord CE4,Mobiles,1,24999,"₹24,999.00",Card
+INV-01458,25/03/2025,Nagpur,Redmi 13C,Mobiles,1,8999,"₹8,999.00",Card
+INV-01459,25/03/2025,Pune - FC Road,Charger 33W,Accessories,1,899,899,UPI
+INV-01460,26/03/2025,Kolhapur,Redmi 13C,Mobiles,3,8999,"₹26,997.00",UPI
+INV-01461,26/03/2025,Kolhapur,Redmi 13C,Mobiles,1,8999,"₹8,999.00",UPI
+INV-01462,26/03/2025,Pune - FC Road,Vivobook 15,Laptops,2,42990,"₹85,980.00",Cash
+INV-01463,26/03/2025,Pune - Hinjewadi,Earbuds,Accessories,1,1499,"₹1,499.00",Card
+INV-01464,27/03/2025,Nagpur,Vivobook 15,Laptops,1,42990,"₹42,990.00",Card
+INV-01465,27/03/2025,Nashik,Vivobook 15,Laptops,1,42990,"₹42,990.00",UPI
+INV-01466,27/03/2025,Nashik,Vivobook 15,Laptops,1,42990,42990,Card
+INV-01467,27/03/2025,Nagpur,Earbuds,Accessories,1,1499,"₹1,499.00",UPI
+INV-01468,28/03/2025,Pune - FC Road,Galaxy M15,Mobiles,1,12999,12999,Cash
+INV-01469,28/03/2025,Nashik,Nord CE4,Mobiles,3,24999,"₹74,997.00",UPI
+INV-01470,28/03/2025,Pune - Hinjewadi,Vivobook 15,Laptops,1,42990,42990,Cash
+INV-01471,28/03/2025,Nashik,Phone Cover,Accessories,1,299,₹299.00,UPI
+INV-01472,28/03/2025,Pune - Hinjewadi,Galaxy M15,Mobiles,1,12999,12999,Cash
+INV-01473,29/03/2025,Pune - FC Road,Earbuds,Accessories,1,1499,1499,Card
+INV-01474,29/03/2025,Pune - Hinjewadi,Nord CE4,Mobiles,1,24999,"₹24,999.00",Cash
+INV-01475,29/03/2025,Pune - Hinjewadi,Earbuds,Accessories,2,1499,2998,Card
+INV-01476,29/03/2025,Nashik,IdeaPad Slim 3,Laptops,1,38990,38990,UPI
+INV-01477,30/03/2025,Pune - Hinjewadi,Phone Cover,Accessories,2,299,₹598.00,UPI
+INV-01478,30/03/2025,Nagpur,Charger 33W,Accessories,1,899,₹899.00,UPI
+INV-01479,30/03/2025,Pune - FC Road,Galaxy M15,Mobiles,1,12999,12999,Cash
+INV-01480,30/03/2025,Pune - FC Road,Charger 33W,Accessories,1,899,899,UPI
+INV-01481,31/03/2025,Kolhapur,Redmi 13C,Mobiles,1,8999,8999,UPI
+INV-01482,31/03/2025,Pune - FC Road,Charger 33W,Accessories,1,899,₹899.00,UPI
+INV-01483,31/03/2025,Nagpur,Redmi 13C,Mobiles,1,8999,8999,Card
+INV-01484,31/03/2025,Pune - FC Road,Redmi 13C,Mobiles,3,8999,"₹26,997.00",UPI
+INV-01485,31/03/2025,Nagpur,Galaxy M15,Mobiles,1,12999,"₹12,999.00",UPI
+Grand Total,,,,,,,"₹26,397,446.00",

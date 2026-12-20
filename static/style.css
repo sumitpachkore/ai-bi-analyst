@@ -85,3 +85,37 @@ table#table { border-collapse: collapse; width: 100%; font-size: 0.8rem; }
   .top, .work { padding: 1.25rem; }
   .ask .row:first-of-type { flex-direction: column; align-items: stretch; }
 }
+
+/* ---- data bar, upload and column check ---- */
+.databar { display: flex; align-items: center; gap: 0.7rem; flex-wrap: wrap; padding: 0.7rem 2rem; border-bottom: 1px solid var(--line); background: var(--panel); font-size: 0.9rem; }
+.databar .spacer { flex: 1; }
+.label.inline { display: inline; margin: 0; }
+button.small { padding: 0.4rem 0.75rem; font-size: 0.8rem; }
+button.primary.small { padding: 0.45rem 0.9rem; }
+button.danger:hover { border-color: var(--alert); color: var(--alert); }
+.notice { margin-bottom: 1rem; border: 1px solid var(--line2); border-left: 2px solid var(--accent); padding: 0.7rem 1rem; color: var(--ash); }
+.panel { max-width: 62rem; }
+.panel-title { font-size: 1.25rem; letter-spacing: -0.01em; text-transform: none; color: var(--text); font-weight: 600; margin-bottom: 0.4rem; }
+.panel-title:focus { outline: none; }
+.panel h3.label { margin-top: 1.5rem; }
+.drop { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 0.35rem; margin-top: 1rem; min-height: 10rem; border: 1px dashed var(--line2); background: var(--panel); cursor: pointer; text-align: center; padding: 1.5rem; }
+.drop:hover, .drop.over, .drop:focus-within { border-color: var(--accent); }
+.drop input { position: absolute; width: 1px; height: 1px; opacity: 0; }
+.drop-main { font-size: 1.05rem; }
+.privacy { margin: 1rem 0 0; padding-left: 1.1rem; display: grid; gap: 0.35rem; line-height: 1.45; }
+.panel a { color: var(--accent); }
+.actions { display: flex; gap: 0.6rem; margin-top: 1.25rem; }
+.notes-list { margin: 0.8rem 0 0; padding-left: 1.1rem; color: var(--ash); font-size: 0.88rem; display: grid; gap: 0.3rem; }
+table.cols, #previewTable { border-collapse: collapse; width: 100%; font-size: 0.82rem; }
+table.cols th, table.cols td, #previewTable th, #previewTable td { padding: 0.5rem 0.8rem; border-bottom: 1px solid var(--line); text-align: left; vertical-align: middle; }
+table.cols thead th, #previewTable th { position: sticky; top: 0; background: var(--panel); color: var(--muted); font-weight: 500; white-space: nowrap; }
+table.cols tbody th { font-weight: 600; color: var(--text); white-space: nowrap; }
+table.cols td.examples { color: var(--ash); max-width: 18rem; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+#previewTable td { white-space: nowrap; }
+#previewTable td.num { text-align: right; }
+select { background: var(--bg); color: var(--text); border: 1px solid var(--line2); padding: 0.4rem 0.5rem; font: inherit; font-size: 0.82rem; min-width: 13rem; }
+select:focus { outline: 1px solid var(--accent); border-color: var(--accent); }
+@media (max-width: 800px) {
+  .databar { padding: 0.7rem 1.25rem; }
+  .databar .spacer { display: none; }
+}

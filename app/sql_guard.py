@@ -30,7 +30,7 @@ class UnsafeSQL(ValueError):
     """Raised with a message that is safe to show to the user."""
 
 
-def validate(sql: str) -> str:
+def validate(sql: str, tables: set[str] | frozenset[str] = frozenset(TABLES)) -> str:
     """Return a normalised, limited SELECT, or raise UnsafeSQL explaining why it was refused."""
     sql = (sql or "").strip().rstrip(";").strip()
     if not sql:
@@ -60,8 +60,8 @@ def validate(sql: str) -> str:
         name = table.name.lower()
         if table.args.get("db") or table.args.get("catalog"):
             raise UnsafeSQL("Schema-qualified table names are not allowed.")
-        if name not in TABLES and name not in cte_names:
-            raise UnsafeSQL(f"Unknown table '{table.name}'. Available tables: {', '.join(sorted(TABLES))}.")
+        if name not in tables and name not in cte_names:
+            raise UnsafeSQL(f"Unknown table '{table.name}'. Available tables: {', '.join(sorted(tables))}.")
 
     limit = root.args.get("limit")
     if limit is None:

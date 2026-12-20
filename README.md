@@ -25,6 +25,28 @@ Ask a question about business data in plain English and get back the SQL that an
 - **You can see and edit the SQL** and run your edited version through the same checks.
 - **Scheduled reports:** `report.py` runs the questions in `reports.json` and writes a dated HTML report.
 
+## Your own data: CSV upload
+
+Click **Upload your CSV** and drop in a sales export (Excel, Tally, Vyapar, Shopify…), one row per sale or invoice line.
+
+1. **Read and cleaned.** `app/csv_import.py` handles ₹ signs and Indian commas (`₹1,20,000.50`), `Rs.`, `(1,200)` and `500-` for
+   negatives, day-first dates (`31/03/2025`, with month-first as a fallback), `;` or tab separators, blank lines, Excel's
+   Windows encoding, and a "Total" / "Grand Total" row at the bottom (left out so it isn't counted twice). A few unreadable values
+   in a number column are left out of totals and reported.
+2. **Columns checked.** Each column is read as dates, numbers or text, and the app guesses what it is from its header: date,
+   sale amount, quantity, unit price, invoice number, product, category, city/store, customer. The owner confirms or changes
+   these on a "Check your columns" screen with a preview of the first rows.
+3. **Asked.** Questions run against that file only. Each upload is its own SQLite file with one table, `sales`; the SQL check
+   only allows that table, so a query can't reach the sample data or another upload. Without AI, a rule engine
+   (`app/rules_upload.py`) answers from the confirmed columns; with AI, Gemini gets the column names, meanings and a few example
+   values.
+4. **Deleted.** Uploads are removed after 24 hours (`UPLOAD_TTL_HOURS`), at most 50 are kept (`MAX_STORED_UPLOADS`), and the
+   owner can delete theirs at any time. With AI on, column names, a few example values and each answer's result rows go to
+   Gemini; the page says so before upload. Use a paid Gemini key for real business data.
+
+Limits: 10 MB, 200,000 rows, 50 columns, one file at a time. Try it with `samples/store_sales_example.csv` (made up; regenerate
+with `python samples/make_example_csv.py`), also downloadable from the upload screen.
+
 ## Run it
 
 ```powershell
@@ -68,9 +90,10 @@ or with cron: `0 9 * * 1 cd /path/to/ai-bi-analyst && .venv/bin/python report.py
 .venv\Scripts\python -m pytest -q
 ```
 
-27 tests cover the validator (writes, multiple statements, PRAGMA, ATTACH, system tables, schema-qualified names, extension loading,
+Tests cover the validator (writes, multiple statements, PRAGMA, ATTACH, system tables, schema-qualified names, extension loading,
 limits), the rule engine, chart choice and insight arithmetic, the AI retry and fallback paths (with the model mocked, so no network),
-and the API.
+the API, and CSV upload (messy numbers and dates, column checks, forged or expired upload IDs, and each upload seeing
+only its own table).
 
 ## Data
 
@@ -87,6 +110,9 @@ app/rules.py       rule-based question → SQL
 app/llm.py         optional Gemini / OpenAI calls
 app/analyze.py     chart choice and computed insights
 app/pipeline.py    question → SQL → rows → chart + insights
+app/csv_import.py  reads and cleans uploaded CSVs, detects column types and meanings
+app/datasets.py    sample vs uploaded data, per-upload storage, expiry
+app/rules_upload.py rule-based question → SQL for uploaded files
 app/main.py        FastAPI routes and static UI
 static/            the web page (plain HTML, CSS, JS; charts drawn as SVG)
 report.py          scheduled HTML report

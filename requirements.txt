@@ -1,5 +1,6 @@
 fastapi==0.168.3
 httpx==0.29.0
 pytest==9.2.0
+python-multipart==0.0.37
 sqlglot==30.41.0
 uvicorn==0.58.0

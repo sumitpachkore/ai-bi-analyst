@@ -41,8 +41,11 @@ def _indian(n: float) -> str:
     return sign + s
 
 
-def fmt(v: float, col: str = "") -> str:
-    if "pct" in col or "rate" in col:
+def fmt(v: float, col: str = "", money: set[str] | frozenset[str] = frozenset()) -> str:
+    if col in money:
+        return "₹" + _indian(v)
+    # Shares and rates win over money words: "revenue_share" is a percentage, not rupees.
+    if re.search(r"pct|percent|share|ratio|_rate$|^rate$|_rate_", col):
         return f"{v:.2f}%"
     if any(k in col for k in ("revenue", "value", "price", "sales", "amount")):
         return "₹" + _indian(v)
@@ -78,15 +81,35 @@ def choose_chart(columns: list[str], rows: list[list]) -> dict:
     return {"type": "table"}
 
 
-def insights(columns: list[str], rows: list[list], chart: dict) -> list[str]:
+def formats(columns: list[str], rows: list[list], money: set[str] | frozenset[str] = frozenset()) -> list[str]:
+    """How the page should show each column: money, pct, num or text."""
+    out = []
+    for i, c in enumerate(columns):
+        vals = [r[i] for r in rows if r[i] is not None]
+        if not vals or not all(_is_num(v) for v in vals) or c.lower() in _TIME_NAMES:
+            out.append("text")
+        elif fmt(1.0, c, money).startswith("₹"):
+            out.append("money")
+        elif fmt(1.0, c, money).endswith("%"):
+            out.append("pct")
+        else:
+            out.append("num")
+    return out
+
+
+def insights(columns: list[str], rows: list[list], chart: dict, labels: dict | None = None,
+             money: set[str] | frozenset[str] = frozenset()) -> list[str]:
+    labels = labels or {}
+    name = lambda c: labels.get(c) or label_for(c)  # noqa: E731
+    f = lambda v, c: fmt(v, c, money)  # noqa: E731
     """A few factual sentences about the result. Every number here is computed, never generated."""
     t = chart.get("type")
     if t == "empty":
         return ["The query returned no rows."]
     if t == "stat":
         if "x" in chart:
-            return [f"{rows[0][0]}: {label_for(chart['y']).lower()} of {fmt(rows[0][1], chart['y'])}."]
-        return [f"{label_for(columns[0])}: {fmt(rows[0][0], columns[0])}."]
+            return [f"{rows[0][0]}: {name(chart['y']).lower()} of {f(rows[0][1], chart['y'])}."]
+        return [f"{name(columns[0])}: {f(rows[0][0], columns[0])}."]
     if t not in ("bar", "line"):
         return [f"{len(rows)} rows returned."]
 
@@ -96,7 +119,7 @@ def insights(columns: list[str], rows: list[list], chart: dict) -> list[str]:
     if not pts:
         return ["No numeric values to summarise."]
     y = chart["y"]
-    label = label_for(y).replace(" (%)", "").lower()
+    label = name(y).replace(" (%)", "").lower()
     total = sum(v for _, v in pts)
     hi = max(pts, key=lambda p: p[1])
     lo = min(pts, key=lambda p: p[1])
@@ -104,23 +127,23 @@ def insights(columns: list[str], rows: list[list], chart: dict) -> list[str]:
     out: list[str] = []
 
     if t == "bar":
-        out.append(f"Highest {label}: {hi[0]} at {fmt(hi[1], y)}" + (f" ({hi[1] / total * 100:.1f}% of the total)." if additive and total else "."))
+        out.append(f"Highest {label}: {hi[0]} at {f(hi[1], y)}" + (f" ({hi[1] / total * 100:.1f}% of the total)." if additive and total else "."))
         if len(pts) > 1:
-            out.append(f"Lowest: {lo[0]} at {fmt(lo[1], y)}." + (f" The highest is {hi[1] / lo[1]:.1f}× the lowest." if lo[1] > 0 else ""))
+            out.append(f"Lowest: {lo[0]} at {f(lo[1], y)}." + (f" The highest is {hi[1] / lo[1]:.1f}× the lowest." if lo[1] > 0 else ""))
         if additive and len(pts) > 2:
-            out.append(f"Total across {len(pts)} groups: {fmt(total, y)}.")
+            out.append(f"Total across {len(pts)} groups: {f(total, y)}.")
     else:
         first, last = pts[0], pts[-1]
         if first[1]:
             change = (last[1] - first[1]) / abs(first[1]) * 100
             direction = "up" if change > 0 else "down"
-            out.append(f"{label[:1].upper() + label[1:]} went {direction} {abs(change):.1f}% from {first[0]} ({fmt(first[1], y)}) to {last[0]} ({fmt(last[1], y)}).")
-        out.append(f"Peak: {hi[0]} at {fmt(hi[1], y)}. Lowest: {lo[0]} at {fmt(lo[1], y)}.")
+            out.append(f"{label[:1].upper() + label[1:]} went {direction} {abs(change):.1f}% from {first[0]} ({f(first[1], y)}) to {last[0]} ({f(last[1], y)}).")
+        out.append(f"Peak: {hi[0]} at {f(hi[1], y)}. Lowest: {lo[0]} at {f(lo[1], y)}.")
         # Compare the most recent 3 periods with the 3 before them, when there is enough data.
         if len(pts) >= 6:
             recent = sum(v for _, v in pts[-3:]) / 3
             before = sum(v for _, v in pts[-6:-3]) / 3
             if before:
                 d = (recent - before) / abs(before) * 100
-                out.append(f"Last 3 periods averaged {fmt(recent, y)}, {abs(d):.1f}% {'higher' if d >= 0 else 'lower'} than the 3 before.")
+                out.append(f"Last 3 periods averaged {f(recent, y)}, {abs(d):.1f}% {'higher' if d >= 0 else 'lower'} than the 3 before.")
     return out

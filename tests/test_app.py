@@ -78,6 +78,14 @@ def test_insights_numbers():
     assert "Pune" in text and "75.0%" in text and "3.0×" in text
 
 
+def test_shares_are_percentages_not_money():
+    from app.analyze import fmt
+    assert fmt(2.8, "accessories_revenue_share") == "2.80%"
+    assert fmt(2.8, "return_rate_pct") == "2.80%"
+    assert fmt(1499.0, "rate", money={"rate"}) == "₹1,499"
+    assert fmt(1000.0, "total_revenue") == "₹1,000"
+
+
 def test_two_labels_and_indian_format():
     cols = ["region", "year", "total_revenue"]
     rows = [["Delhi", "2024", 514714.0], ["Delhi", "2025", 821228.0], ["Pune", "2024", 690909.0]]
@@ -93,7 +101,7 @@ def test_two_labels_and_indian_format():
 def test_ai_retry_after_refused_sql(monkeypatch):
     calls = []
 
-    def fake(question, previous_error=None):
+    def fake(question, previous_error=None, system=None):
         calls.append(previous_error)
         return ("DROP TABLE orders", "bad") if previous_error is None else ("SELECT region, SUM(revenue) AS revenue FROM orders GROUP BY region", "ok")
 
@@ -118,7 +126,7 @@ def test_ai_failure_falls_back_to_rules(monkeypatch):
 def test_api():
     assert client.get("/api/status").status_code == 200
     g = client.get("/api/guide").json()
-    assert "Pune" in g["cities"] and g["examples"]
+    assert "Pune" in g["lists"][0]["values"] and g["examples"]
     assert "customer_id" not in str(g) and "order_date" not in str(g)
     r = client.post("/api/ask", json={"question": "Return rate by category", "mode": "rules"})
     assert r.status_code == 200 and r.json()["chart"]["type"] == "bar"
