@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>AI Business Intelligence Analyst</title>
+    <link rel="stylesheet" href="/static/style.css" />
+  </head>
+  <body>
+    <header class="top">
+      <div>
+        <h1>BI Analyst</h1>
+        <p class="sub">Ask a question about the sales data in plain English. You get the SQL, a chart and the key numbers.</p>
+      </div>
+      <span id="status" class="badge">Checking…</span>
+    </header>
+
+    <main class="layout">
+      <aside class="schema" aria-label="Data available">
+        <h2>Data</h2>
+        <div id="schema"></div>
+      </aside>
+
+      <section class="work">
+        <form id="ask" class="ask">
+          <label for="q" class="label">Your question</label>
+          <div class="row">
+            <input id="q" name="q" autocomplete="off" maxlength="300" placeholder="e.g. Which region had the highest revenue in 2025?" />
+            <button type="submit" class="primary">Ask</button>
+          </div>
+          <div class="row small">
+            <div id="examples" class="chips" aria-label="Example questions"></div>
+            <label class="toggle"><input type="checkbox" id="rulesOnly" /> Rules only (no AI)</label>
+          </div>
+        </form>
+
+        <div id="error" class="error" role="alert" hidden></div>
+        <div id="loading" class="muted" role="status" hidden>Working…</div>
+
+        <article id="result" hidden>
+          <div class="result-head">
+            <span id="engine" class="badge"></span>
+            <span id="meta" class="muted"></span>
+          </div>
+          <p id="explanation" class="explanation"></p>
+          <p id="summary" class="summary" hidden></p>
+          <ul id="insights" class="insights"></ul>
+          <div id="notes" class="muted"></div>
+          <figure id="chart" class="chart" aria-label="Chart of the result"></figure>
+
+          <details class="sql" open>
+            <summary>SQL <span class="muted">(validated as a single read-only SELECT; you can edit and re-run it)</span></summary>
+            <textarea id="sql" spellcheck="false" rows="5" aria-label="SQL query"></textarea>
+            <button type="button" id="runSql">Run edited SQL</button>
+          </details>
+
+          <div class="table-wrap"><table id="table"></table></div>
+        </article>
+      </section>
+    </main>
+
+    <footer class="foot muted">Sample data is synthetic (fixed seed): orders from Jan 2024 to Dec 2025 across five Indian cities.</footer>
+    <script src="/static/app.js"></script>
+  </body>
+</html>

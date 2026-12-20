@@ -1,0 +1,9 @@
+{
+  "title": "Weekly sales report",
+  "questions": [
+    "Show the monthly revenue trend",
+    "Revenue by region in 2025",
+    "Return rate by category",
+    "Top 5 products by units sold in 2025"
+  ]
+}
