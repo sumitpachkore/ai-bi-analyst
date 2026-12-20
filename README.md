@@ -6,7 +6,7 @@ Ask a question about business data in plain English and get back the SQL that an
 "Which region had the highest revenue in 2025?"
   → SELECT o.region AS region, ROUND(SUM(o.revenue), 2) AS revenue FROM orders o
     WHERE strftime('%Y', o.order_date) = '2025' GROUP BY region ORDER BY revenue DESC LIMIT 500
-  → bar chart + "Highest revenue: Delhi at ₹… (22.1% of the total)."
+  → bar chart + "Highest revenue: Delhi at ₹3,401,081 (23.7% of the total)."
 ```
 
 ## What it does
