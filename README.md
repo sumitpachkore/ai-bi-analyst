@@ -1,5 +1,7 @@
 # AI Business Intelligence Analyst
 
+[![tests](https://github.com/sumitpachkore/ai-bi-analyst/actions/workflows/tests.yml/badge.svg)](https://github.com/sumitpachkore/ai-bi-analyst/actions/workflows/tests.yml)
+
 Ask a question about business data in plain English and get back the SQL that answers it, a chart, and the key numbers.
 
 ```
